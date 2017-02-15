@@ -5,4 +5,4 @@ This is a place meant to serve as a repository for information about the mechani
 
 Notable pages you might be interested in:
 
-[List of community tested routers](https://www.google.com)
+[List of community tested routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
