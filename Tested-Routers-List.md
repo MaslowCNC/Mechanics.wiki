@@ -11,6 +11,7 @@
 | Shaft connector size          |               |
 | Variable speed (y/n)          |               |
 | Illuminated (y/n)             |               |
+| Dust collector (y/n)          |               |
 
 Pros/Cons, General comments
 
@@ -27,5 +28,8 @@ Pros/Cons, General comments
 | Shaft connector size          |     3/8 in    |
 | Variable speed (y/n)          |     Yes       |
 | Illuminated (y/n)             |     Yes       |
+| Dust collector (y/n)          |     Yes       |
 
-Pros: Easy to find in United States, Used by dev team so well supported/Cons, General comments
+#####**Pros**: Easy to find in United States, Used by dev team so well supported
+#####**Cons**: Slightly expensive. Hard to find outside United States. There is a big hole in the dust collection part which lets dust out.
+#####**General comments**: I've been using mine for about 6 months without any major complaints. It stays cool even on long cuts (6+ hrs). I like the illuminated cutting area.
