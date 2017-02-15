@@ -9,3 +9,9 @@ This is a place meant to serve as a repository for information about the mechani
 Notable pages you might be interested in:
 
 [List of community tested routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+
+[Electronics Wiki page](https://github.com/MaslowCNC/Electronics/wiki)
+
+[Software Wiki page](https://github.com/MaslowCNC/GroundControl/wiki)
+
+[Firmware Wiki page](https://github.com/MaslowCNC/Firmware/wiki)
