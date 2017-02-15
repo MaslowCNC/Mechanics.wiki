@@ -11,4 +11,4 @@
 
 
 Ridgid R22002
-
+![](http://www.homedepot.com/catalog/productImages/1000/d1/d1058507-9a72-402b-814f-03e80d994577_1000.jpg)
