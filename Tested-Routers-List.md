@@ -6,7 +6,7 @@
 | ------------------------------|:-------------:|
 | Model #                       |               |
 | Cost (approx)                 |               |
-| Colet size                    |               |
+| Collet size                   |               |
 | Ease of attaching Z-axis      |               |
 | Shaft connector size          |               |
 | Variable speed (y/n)          |               |
