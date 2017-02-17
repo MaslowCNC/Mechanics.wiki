@@ -42,9 +42,9 @@ I am NOT recommending this router, but it will be used soon.
 | ------------------------------|:-------------:|
 | Model #                       |   GOF 2000C   |
 | Cost (approx)                 | $485.35 USD   |
-| Collet size                   |     8mm       |
+| Collet size                   |     12mm      |
 | Ease of attaching Z-axis      |     Tight     |
-| Shaft connector size          |     12mm      |
+| Shaft connector size          |     8mm       |
 | Variable speed (y/n)          |     Yes       |
 | Illuminated (y/n)             |     No        |
 | Dust collector (y/n)          |     Yes       |
