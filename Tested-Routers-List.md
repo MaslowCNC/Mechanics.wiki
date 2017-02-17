@@ -50,6 +50,7 @@ I am NOT recommending this router, but it will be used soon.
 | Dust collector (y/n)          |     Yes       |
 
 ![](https://dl.dropboxusercontent.com/s/oob02zhsb7ec6oq/GOF2000CE.jpg)
+
 Z-Axis depth	60-65 mm
 Weight 		6 KG
 Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
