@@ -33,3 +33,47 @@ Pros/Cons, General comments
 #####**Pros**: Easy to find in United States, Used by dev team so well supported
 #####**Cons**: Slightly expensive. Hard to find outside United States. There is a big hole in the dust collection part which lets dust out.
 #####**General comments**: I've been using mine for about 6 months without any major complaints. It stays cool even on long cuts (6+ hrs). I like the illuminated cutting area.
+
+By GeroBH
+! This router is NOT tested on the Maslow !
+I am NOT recommending this router, but it will be used soon.
+
+Feature 			Value
+Model # 			Bossh GOF 2000 CE	
+Cost (approx)			485.35 $ in Bahrain	
+Collet size 			12 mm
+Ease of attaching Z-axis 	looks tight, diameter of the coupler please!
+Shaft connector size 		8 mm
+Variable speed (y/n) 		yes, 8000-21000 rpm
+Illuminated (y/n) 		no
+Dust collector (y/n) 		yes
+
+![](https://dl.dropboxusercontent.com/s/oob02zhsb7ec6oq/GOF2000CE.jpg)
+Z-Axis depth	60-65 mm
+Weight 		6 KG
+Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
+2000 W		2.682044 hp			2.680965 hp
+
+Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/
+Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle
+
+Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
+![](https://dl.dropboxusercontent.com/s/f0nhdxajssb0e3f/lock-depth-stop.jpg)
+The knob on the shaft is "press-fit". It took a 6mm steel rod and hammering to get it off.
+![](https://dl.dropboxusercontent.com/s/5gciafoxkbdm5tw/take-apart.jpg)
+The space for coupler and motor mount is tight.
+![](https://dl.dropboxusercontent.com/s/79lusln1wofhk7m/tight.jpg)
+The lock that needs to be tightened is in the way of the z-motor mount. Opening one screw and turning it solved that issue.
+![](https://dl.dropboxusercontent.com/s/70xoap3ibe5zje9/Spinel-top.jpg)
+The "Power On" is on the right handle and can be locked. Not ideal but I will have one or more "Emergency Stop" somewhere.
+![](https://dl.dropboxusercontent.com/s/icgfsll0k34i1dd/power.jpg)
+The depth for Z is given with 65mm, I measure 60mm
+![](https://dl.dropboxusercontent.com/s/cxpjnvic7yvs161/Z-depth.jpg)
+6 speeds to choose from
+![](https://dl.dropboxusercontent.com/s/ppfbe1ysjvbnshg/specs.jpg)
+The dust collector has an inner part that can be taken out for "Big Tools"
+![](https://dl.dropboxusercontent.com/s/alsyaefpnuaynny/dust-collector.jpg)
+The base plate
+![](https://dl.dropboxusercontent.com/s/kk6opku3hj20t4u/base-plate.jpg)
+
+Web details: http://www.bosch-professional.com/za/en/router-gof-2000-ce-131483-0601619703.html
