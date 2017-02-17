@@ -37,15 +37,17 @@ Pros/Cons, General comments
 By GeroBH
 ! This router is NOT tested on the Maslow !
 I am NOT recommending this router, but it will be used soon.
-Feature 	Value
-Model # 	GOF 2000 CE
-Cost (approx)	485.35 $ in Bahrain
-Collet size 	12 mm
-Ease of attaching Z-axis 	looks tight
-Shaft connector size 	8 mm
-Variable speed (y/n) 	yes, 8000-21000 rpm
-Illuminated (y/n) 	no
-Dust collector (y/n) 	yes
+
+| Feature                       | Value         |
+| ------------------------------|:-------------:|
+| Model #                       |   GOF 2000C   |
+| Cost (approx)                 | $485.35 USD   |
+| Collet size                   |     8mm       |
+| Ease of attaching Z-axis      |     Tight     |
+| Shaft connector size          |     12mm      |
+| Variable speed (y/n)          |     Yes       |
+| Illuminated (y/n)             |     No        |
+| Dust collector (y/n)          |     Yes       |
 
 ![](https://dl.dropboxusercontent.com/s/oob02zhsb7ec6oq/GOF2000CE.jpg)
 Z-Axis depth	60-65 mm
