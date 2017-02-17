@@ -33,10 +33,14 @@ Pros/Cons, General comments
 #####**Pros**: Easy to find in United States, Used by dev team so well supported
 #####**Cons**: Slightly expensive. Hard to find outside United States. There is a big hole in the dust collection part which lets dust out.
 #####**General comments**: I've been using mine for about 6 months without any major complaints. It stays cool even on long cuts (6+ hrs). I like the illuminated cutting area.
-
-By GeroBH
-! This router is NOT tested on the Maslow !
-I am NOT recommending this router, but it will be used soon.
+  
+ 
+  
+***  
+## Bosch GOF 2000 C
+#####By GeroBH
+#####! This router is NOT tested on the Maslow !
+#####I am NOT recommending this router, but it will be used soon.
 
 | Feature                       | Value         |
 | ------------------------------|:-------------:|
@@ -56,10 +60,10 @@ Weight 		6 KG
 Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
 2000 W		2.682044 hp			2.680965 hp
 
-Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/
-Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle
+#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/
+#####Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle
 
-Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
+#####Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
 ![](https://dl.dropboxusercontent.com/s/f0nhdxajssb0e3f/lock-depth-stop.jpg)
 
 The knob on the shaft is "press-fit". It took a 6mm steel rod and hammering to get it off.
@@ -87,3 +91,7 @@ The base plate
 ![](https://dl.dropboxusercontent.com/s/kk6opku3hj20t4u/base-plate.jpg)
 
 Web details: http://www.bosch-professional.com/za/en/router-gof-2000-ce-131483-0601619703.html
+  
+  
+***  
+  
