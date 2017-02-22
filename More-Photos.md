@@ -1,0 +1,23 @@
+The knob on the shaft is "press-fit". It took a 6mm steel rod and hammering to get it off.
+![](https://dl.dropboxusercontent.com/s/5gciafoxkbdm5tw/take-apart.jpg)
+
+The space for coupler and motor mount is tight.
+![](https://dl.dropboxusercontent.com/s/79lusln1wofhk7m/tight.jpg)
+
+The lock that needs to be tightened is in the way of the z-motor mount. Opening one screw and turning it solved that issue.
+![](https://dl.dropboxusercontent.com/s/70xoap3ibe5zje9/Spinel-top.jpg)
+
+The "Power On" is on the right handle and can be locked. Not ideal but I will have one or more "Emergency Stop" somewhere.
+![](https://dl.dropboxusercontent.com/s/icgfsll0k34i1dd/power.jpg)
+
+The depth for Z is given with 65mm, I measure 60mm
+![](https://dl.dropboxusercontent.com/s/cxpjnvic7yvs161/Z-depth.jpg)
+
+6 speeds to choose from
+![](https://dl.dropboxusercontent.com/s/ppfbe1ysjvbnshg/specs.jpg)
+
+The dust collector has an inner part that can be taken out for "Big Tools"
+![](https://dl.dropboxusercontent.com/s/alsyaefpnuaynny/dust-collector.jpg)
+
+The base plate
+![](https://dl.dropboxusercontent.com/s/kk6opku3hj20t4u/base-plate.jpg)
