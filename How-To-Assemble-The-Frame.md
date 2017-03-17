@@ -39,8 +39,8 @@ None of these lengths is a critical dimension. The design does not rely on the e
 
 These pieces will form the legs of the machine like this:
 
-{Picture of leg}
+![leg diagram](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/LegDiagram.JPG)
 
 We recommend cutting each of the ten foot 2x4s like this:
 
-{Picture of cut lengths}
+![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
