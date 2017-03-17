@@ -44,3 +44,71 @@ These pieces will form the legs of the machine like this:
 We recommend cutting both ten foot 2x4s like this:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
+
+### Step 5: Get the 3 Hardware Bags
+You will need the parts in these bags for Steps 6-x
+
+(insert photo of large hardware bag)
+
+### Step 6: Create temporary motor mounting points
+Attach the approximately 10.5 inch (27cm) pieces left from the cutting process to the upper corners of the plywood using the provided short wood screws. If you have access to a drill, drilling pilot holes for the screws can help prevent the wood from splitting.
+
+{picture of block in place}
+
+### Step 7: Attach the motor bracket
+Attach the motor brackets to the 2x4s in the upper corners of the sheet of plywood using the wood screws provided. The front of the bracket should be flush with the sheet of plywood.
+
+{picture of bracket in place}
+
+### Step 8: Attach the motors
+Attach the motors to the brackets using the small screws. Note that each screw comes with a compression washer.
+
+{picture of motor mounted with screw}
+
+### Step 9: Attach the sprockets
+Attach the sprocket using the set screw and the included Allen wrench.
+
+(picture of sprocket attach with Bar holding sprocket, set screw, and allen wrench next to it)
+
+First complete Steps 10-17 on the left side of your sheet of plywood, then the right.
+
+### Step 10: Attach Cup Hook to top of Plywood Sheet
+Attach 1 Cup Hook (found in the Small Hardware Bag) to the top left corner of the sheet of plywood. The cup hook needs to be placed just to the right of being in line with the motor shaft so as not to interfere with the movement of the chain on the Motor Sprocket.
+
+(insert photo of cup hook attached to top corner)
+
+### Step 11: Attach 2 Cup Hooks to bottom of Plywood Sheet
+Place one in the corner and the other roughly 3 inches (7 centimeters) to the right of the first.
+
+(insert photo of 2 bottom cup hooks)
+
+### Step 12: Get a Chain from you Kit and Measure the Chain
+Measure in approximately 27 inches (68 centimeters) from the end of the chain then attach 1 of the circular cotter pins to that point in the chain. The circular cotter pins can be found in the Medium Hardware Bag.
+
+(insert photo of cotter pin attached to the chain laying on the ground)
+
+### Step 13: Attach your chain to the top Motor Sprocket & Cup Hook
+Hook the circular cotter pin on the top cup hook with the longer segment of chain hanging to the left side of the cup hook. Let the left side of the chain hang down approximately 2 feet and then loop it back up to wrap over the Motor Sprocket.
+
+(insert close up of of chain hanging on cup hook with cotter pin. Insert second photo from far back of chain hanging on entire section)
+
+### Step 14: Place Chain Sprocket, S-Hook, and Pulley into the Chain
+Place the Chain Sprocket into the left hanging side of the chain, then place the S-hook through the hole in the sprocket. Finally, place the pulley on the lower segment of the S-Hook. All of these items can be found in the Small Hardware Bag.
+
+(insert photo of three pieces appropriately attached the chain)
+
+### Step 15: Tie the Stretchy String
+Measure approximately 21 inches (53 centimeters) from one end of your Stretchy String. Fold the Stretchy String over at this point and tie a basic knot, leaving a loop (photo shown below)
+
+(insert photo of knot)
+
+### Step 16: Place Pulley on the inner bottom Cup Hook
+
+(insert photo of cable pulley on inner bottom cup hook)
+
+### Step 17: Attach the Stretchy String at all points
+Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the longer end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this Cup Hook with only a couple inches remaining untaught.
+
+(insert 4 photos)
+
+## Start part two
