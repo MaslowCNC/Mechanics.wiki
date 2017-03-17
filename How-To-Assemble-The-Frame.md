@@ -41,6 +41,6 @@ These pieces will form the legs of the machine like this:
 
 ![leg diagram](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/LegDiagram.JPG)
 
-We recommend cutting each of the ten foot 2x4s like this:
+We recommend cutting both ten foot 2x4s like this:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
