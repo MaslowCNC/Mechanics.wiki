@@ -1,4 +1,4 @@
-**Note: These instructions are a work in progress. My plan is to write a complete set of instructions today, then follow the instructions tomorrow to make sure they are correct. This note will be removed once I have confirmed that the instructions work.**
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work.**
 
 # Why A Self Assembling Design
 
@@ -7,7 +7,7 @@ One of the main goals of the Maslow project is to make a CNC router which is aff
 # How The Process Works
 It’s actually pretty simple (and you know how we love simple). You attach the motors to the corners of a sheet of plywood. Attach the chains to the handles of your router and you have a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
 
-{photo of frame here}
+![temp frame overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
 # Assembling The Frame
 
@@ -19,7 +19,7 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s
 ### Step 2: Collect Tools
 To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary.
 
-{picture of tools}
+![tools](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tools.jpg)
 
 ### Step 3: Set aside parts we don't need now
 Set aside one sheet of plywood, one 10' 2x4, and both bricks. We will need these parts later, but for now they are in the way.
@@ -46,46 +46,46 @@ We recommend cutting both ten foot 2x4s like this:
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
 ### Step 5: Get the 3 Hardware Bags
-You will need the parts in these bags for Steps 6-x
+You will need the parts in these bags.
 
-(insert photo of large hardware bag)
+(insert photo of hardware bag)
 
 ### Step 6: Create temporary motor mounting points
 Attach the approximately 10.5 inch (27cm) pieces left from the cutting process to the upper corners of the plywood using the provided short wood screws. If you have access to a drill, drilling pilot holes for the screws can help prevent the wood from splitting.
 
-{picture of block in place}
+![temp motor mount](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mount%20Point.jpg)
 
 ### Step 7: Attach the motor bracket
 Attach the motor brackets to the 2x4s in the upper corners of the sheet of plywood using the wood screws provided. The front of the bracket should be flush with the sheet of plywood.
 
-{picture of bracket in place}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Bracket.jpg)
 
 ### Step 8: Attach the motors
 Attach the motors to the brackets using the small screws. Note that each screw comes with a compression washer.
 
-{picture of motor mounted with screw}
+![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
 ### Step 9: Attach the sprockets
 Attach the sprocket using the set screw and the included Allen wrench.
 
-(picture of sprocket attach with Bar holding sprocket, set screw, and allen wrench next to it)
+![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
 First complete Steps 10-17 on the left side of your sheet of plywood, then the right.
 
 ### Step 10: Attach Cup Hook to top of Plywood Sheet
-Attach 1 Cup Hook (found in the Small Hardware Bag) to the top left corner of the sheet of plywood. The cup hook needs to be placed just to the right of being in line with the motor shaft so as not to interfere with the movement of the chain on the Motor Sprocket.
+Attach 1 Cup Hook (found in the Small Hardware Bag) to the top left corner of the sheet of plywood below and slightly to the right of the motor shaft.
 
-(insert photo of cup hook attached to top corner)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20top%20cup%20hook.jpg)
 
 ### Step 11: Attach 2 Cup Hooks to bottom of Plywood Sheet
 Place one in the corner and the other roughly 3 inches (7 centimeters) to the right of the first.
 
-(insert photo of 2 bottom cup hooks)
+![adding bottom cup hooks](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Cup%20Hooks.jpg)
 
-### Step 12: Get a Chain from you Kit and Measure the Chain
-Measure in approximately 27 inches (68 centimeters) from the end of the chain then attach 1 of the circular cotter pins to that point in the chain. The circular cotter pins can be found in the Medium Hardware Bag.
+### Step 12: Shorten Chain
+Because we are building a smaller version of the machine, we don't want to use the full chain length. Measure in approximately 27 inches (68 centimeters) from the end of the chain then attach 1 of the circular cotter pins to that point in the chain. The circular cotter pins can be found in the Medium Hardware Bag.
 
-(insert photo of cotter pin attached to the chain laying on the ground)
+![measuring chain](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20Chain.jpg)
 
 ### Step 13: Attach your chain to the top Motor Sprocket & Cup Hook
 Hook the circular cotter pin on the top cup hook with the longer segment of chain hanging to the left side of the cup hook. Let the left side of the chain hang down approximately 2 feet and then loop it back up to wrap over the Motor Sprocket.
