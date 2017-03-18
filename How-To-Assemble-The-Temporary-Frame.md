@@ -1,4 +1,4 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work.**
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. These instructions were done using OSB because we had the sheet, regular plywood is preferred**
 
 # Why A Self Assembling Design
 
