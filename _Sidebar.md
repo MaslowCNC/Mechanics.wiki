@@ -1,4 +1,4 @@
-### [How To Assemble The Frame](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
+### [How To Assemble The Temporary Frame]https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
 ### [Tested Routers List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 
