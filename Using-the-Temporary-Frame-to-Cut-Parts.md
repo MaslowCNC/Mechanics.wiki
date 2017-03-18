@@ -34,3 +34,6 @@ Because we have built a smaller version of the machine than normal, we need to u
 ### Step 9: Center the machine
 The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
 
+You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine.
+
+### ...to be continued...
