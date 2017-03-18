@@ -10,7 +10,7 @@ In Ground Control, click **Actions -> Ports**. Select your machine then click **
 ![connect](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Connect.JPG)
 
 ### Step 4: Attach chains
-The machine needs to know the lengths of the chains accurately, however the encoders measure changes in the chain length. To make accurate cuts the machine needs to know the length of the chains, and the easiest way to do this is to start with a length of zero.
+The machine needs to know the lengths of the chains accurately, however the encoders measure changes in the chain length. To make accurate cuts the machine needs to know the length of the chains, and the easiest way to do this is to start with a length of zero. Hook the first link of each chain over the sprocket in the 12:00 o'clock position.
 
 ![chain on top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Hooking%20chain%20on%20top.jpg)
 
