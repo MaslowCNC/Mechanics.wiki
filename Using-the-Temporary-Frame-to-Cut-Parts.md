@@ -1,28 +1,36 @@
-## Start part two
+We will now use this temporary frame to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
 ### Step 1: If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
 
 ### Step 2: Open Ground Control.
 
-### Step 3: Place your chains on the Motor Sprocket such that the very end of the chain is at the very top of the Sprocket (see photo below)
+### Step 3: Connect to the machine
+In Ground Control, click **Actions -> Ports**. Select your machine then click **Connect**. The port will look different on different computer types. On Linux and Mac computers it will say something like 'dev/tty/...". 
 
-(insert photo of end of chain placed on top of sprocket)
+![connect](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Connect.JPG)
 
-### Step 4: In Ground Control, click Actions -> Ports. Select your machine then click Connect.
+### Step 4: Attach chains
+The machine needs to know the lengths of the chains accurately, however the encoders measure changes in the chain length. To make accurate cuts the machine needs to know the length of the chains, and the easiest way to do this is to start with a length of zero.
 
-(insert screen shots)
+![chain on top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Hooking%20chain%20on%20top.jpg)
 
 ### Step 5: Measure correct chain lengths
-**Note: when doing this step the chain may get caught on the sprocket and become tangled because it has no load. Gently pulling it can prevent this.** In Ground Control click Actions -> Calibrate Chain Lengths
+**Note: when doing this step the chain may get caught on the sprocket and become tangled because it has no load. Gently pulling it can prevent this.** In Ground Control click Actions -> Calibrate Chain Lengths. This will measure out a known length of chain. It will do this on the left motor first, and then on the right. Keep an eye on the chains during this process to ensure that they don't become tangled.
 
 ### Step 6: Attach 2 circular cotter rings
-Place one cotter ring on one end of each chain.
+Place one cotter ring on one end of each chain. These cotter rings are used only while building the parts for the rest of the machine. They aren't as heavy duty as I would like so treat them with care. They will be replaced with heavier duty ones as soon as we start to construct the full size machine.
 
-(insert photo of cotter rings on chains)
+![adding cotter pins](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cotter%20pins%20to%20chain.jpg)
 
 ### Step 7: Attach chains to your router
 Using the Cotter Rings and Zip Ties, attach the chains, one to each handle of your router. Be sure that there are no twists in your chains before attaching them to the router.
 
-(insert photo of chains attached to router)
+![attaching chains to router](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20chains%20to%20router.jpg)
 
-### Step 8: 
+### Step 8: Update Machine Dimensions
+Because we have built a smaller version of the machine than normal, we need to update the machine settings. Do this by clicking the **Settings** button in Ground Control. Update the settings for your router, or simply copy the ones shown below. Be careful with using 0 as a value because it can cause strange behavior with the machine's internal calculations.
+![update settings](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Settings.JPG)
+
+### Step 9: Center the machine
+The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
+
