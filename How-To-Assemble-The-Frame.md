@@ -87,56 +87,35 @@ Because we are building a smaller version of the machine, we don't want to use t
 
 ![measuring chain](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20Chain.jpg)
 
-### Step 13: Attach your chain to the top Motor Sprocket & Cup Hook
-Hook the circular cotter pin on the top cup hook with the longer segment of chain hanging to the left side of the cup hook. Let the left side of the chain hang down approximately 2 feet and then loop it back up to wrap over the Motor Sprocket.
+### Step 13: Attach chain
+Hook the circular cotter pin in the chain on the top cup hook with the longer segment of chain hanging to the left side of the cup hook. Let the left side of the chain hang down approximately 2 feet and then loop it back up to wrap over the Motor Sprocket.
 
-(insert close up of of chain hanging on cup hook with cotter pin. Insert second photo from far back of chain hanging on entire section)
+![chain top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20closeup%20of%20top.jpg)
 
-### Step 14: Place Chain Sprocket, S-Hook, and Pulley into the Chain
+![chain overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20overview.jpg)
+
+### Step 14: Assemble chain tensioner
 Place the Chain Sprocket into the left hanging side of the chain, then place the S-hook through the hole in the sprocket. Finally, place the pulley on the lower segment of the S-Hook. All of these items can be found in the Small Hardware Bag.
 
-(insert photo of three pieces appropriately attached the chain)
+![chain tensioner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner.jpg)
 
 ### Step 15: Tie the Stretchy String
-Measure approximately 21 inches (53 centimeters) from one end of your Stretchy String. Fold the Stretchy String over at this point and tie a basic knot, leaving a loop (photo shown below)
+Because we are building a smaller version of the full machine we will need to shorten the bungee. Measure approximately 21 inches (53 centimeters) from one end of your Stretchy String. Fold the Stretchy String over at this point and tie a basic knot, leaving a loop (photo shown below). Note, you will need to untie this knot later to use the full bungee so don't tie it too tight.
 
-(insert photo of knot)
+![shortening bungee ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20bungee.jpg)
 
 ### Step 16: Place Pulley on the inner bottom Cup Hook
+The bungee will run over this pulley to tension the chain.
 
-(insert photo of cable pulley on inner bottom cup hook)
+![tie knot](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20bungee.jpg)
 
 ### Step 17: Attach the Stretchy String at all points
-Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the longer end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this Cup Hook with only a couple inches remaining untaught.
+Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the longer end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this cup hook. 
 
-(insert 4 photos)
+![bungee tied top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20hooked%20top.jpg)
+![chain tension bungee](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner%20bungee.jpg)
+![bungee tied](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20tied.jpg)
+![system overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20system%20overview.jpg)
 
-## Start part two
 
-### Step 1: If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
-
-### Step 2: Open Ground Control.
-
-### Step 3: Place your chains on the Motor Sprocket such that the very end of the chain is at the very top of the Sprocket (see photo below)
-
-(insert photo of end of chain placed on top of sprocket)
-
-### Step 4: In Ground Control, click Actions -> Ports. Select your machine then click Connect.
-
-(insert screen shots)
-
-### Step 5: Measure correct chain lengths
-**Note: when doing this step the chain may get caught on the sprocket and become tangled because it has no load. Gently pulling it can prevent this.** In Ground Control click Actions -> Calibrate Chain Lengths
-
-### Step 6: Attach 2 circular cotter rings
-Place one cotter ring on one end of each chain.
-
-(insert photo of cotter rings on chains)
-
-### Step 7: Attach chains to your router
-Using the Cotter Rings and Zip Ties, attach the chains, one to each handle of your router. Be sure that there are no twists in your chains before attaching them to the router.
-
-(insert photo of chains attached to router)
-
-### Step 8: 
-
+You have now completed building the basic version of the machine. In the next step we will use it to cut out parts for the full version.
