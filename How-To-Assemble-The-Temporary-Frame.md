@@ -107,7 +107,7 @@ Because we are building a smaller version of the full machine we will need to sh
 ### Step 16: Place Pulley on the inner bottom Cup Hook
 The bungee will run over this pulley to tension the chain.
 
-![tie knot](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20bungee.jpg)
+![add cable pully](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
 
 ### Step 17: Attach the Stretchy String at all points
 Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the longer end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this cup hook. 
