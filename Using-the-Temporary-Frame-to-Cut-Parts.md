@@ -41,6 +41,7 @@ You have now built a primitive form of your Maslow machine just good enough to c
 
 ### Step 10: Open The Sled Gcode
 Little bit stuck here. This step needs to be about downloading the gcode for the sled from https://github.com/MaslowCNC/Mechanics/tree/master/Gcode but GitHub doesn't make it easy to download just one file. Maybe in the morning I will be able to find an easier way.
+If you are using a quarter inch bit this is the file you want to download and use https://raw.githubusercontent.com/MaslowCNC/Mechanics/master/Gcode/Sled-QuarterInchBit.nc
 
 ### Step 11: Cut the sled
 Because it can be difficult to hold the router and operate Ground Control, this step is easier with the help of a friend.
