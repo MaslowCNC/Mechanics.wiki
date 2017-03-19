@@ -1,4 +1,4 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. These instructions were done using OSB because we had the sheet, regular plywood is preferred**
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. The photos in these instructions currently show the machine being built from OSB (oriented strand board) instead of regular plywood. This is because I want to work out the process once with a piece of wood which doesn't matter, then go back and take the pictures again with regular plywood.**
 
 # Why A Self Assembling Design
 
@@ -14,7 +14,7 @@ It’s actually pretty simple (and you know how we love simple). You attach the 
 ### Step 1: Buy Parts
 Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s. The dimensions of these parts are not critical. We understand that the weight of bricks and dimensions of lumber can very significantly from one part of the world to another so we've done our best to create a design which works with those constraints.
 
-{picture of 2x4s and plywood at hardware store}
+![parts to buy](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts.jpg)
 
 ### Step 2: Collect Tools
 To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary.
