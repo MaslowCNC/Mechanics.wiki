@@ -1,6 +1,7 @@
 We will now use this temporary frame to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
-### Step 1: If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
+### Step 1: Reconnect electronics.
+If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
 
 ### Step 2: Open Ground Control.
 
@@ -34,6 +35,14 @@ Because we have built a smaller version of the machine than normal, we need to u
 ### Step 9: Center the machine
 The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
 
-You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine.
+![overview picture](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
+
+You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Until we build a proper sled, you will probably have to hold the router with your hands to make it sit flat on the surface of the plywood. Be sure to follow all of the safety instructions which came with your router while operating it. 
+
+### Step 10: Open The Sled Gcode
+Little bit stuck here. This step needs to be about downloading the gcode for the sled from https://github.com/MaslowCNC/Mechanics/tree/master/Gcode but GitHub doesn't make it easy to download just one file. Maybe in the morning I will be able to find an easier way.
+
+### Step 11: Cut the sled
+Because it can be difficult to hold the router and operate Ground Control, this step is easier with the help of a friend.
 
 ### ...to be continued...
