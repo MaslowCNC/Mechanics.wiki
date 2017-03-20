@@ -65,7 +65,7 @@ Attach the top brace to the sheet of plywood with approximately a 12in (30cm) ga
 ### Step 7: Stand it up
 Stand the sheet of plywood vertically so that the 2x4 assembly is on top. This is much easier with the help of a second person.
 
-{get a photo of this}
+{insert photo of frame stood vertically}
 
 ### Step 7: Attach the motor bracket
 Attach the motor brackets to the 2x4s in the upper corners using the wood screws provided. The front of the bracket should be flush with and parallel to the 2x4.
