@@ -9,7 +9,7 @@ One of the main goals of the Maslow project is to make a CNC router which is aff
 # How The Process Works
 It’s actually pretty simple (and you know how we love simple). You attach the motors to the corners of a sheet of plywood. Attach the chains to the handles of your router and you have a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
 
-{add new photo of temporary frame assembled}
+![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
 # Assembling The Frame
 
@@ -84,7 +84,9 @@ Attach the motor to the bracket using the small screws. Note that each screw com
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
 ### Step 9: Attach the sprocket
-Attach the sprocket using the set screw and the included Allen wrench. [Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is VERY strongly recommended for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening.
+Attach the sprocket using the set screw and the included Allen wrench. 
+
+[Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is a good idea metal-to-metal connections that 'move,' to prevent loosening by vibration and motion over time. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening. It might be a good idea to wait until building the final version of the frame to add Loctite if you are going to.
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
@@ -99,15 +101,13 @@ Place one in the corner and the other roughly 3 inches (7 centimeters) to the ri
 
 ![adding bottom cup hooks](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Cup%20Hooks.jpg)
 
-### Step 12: Shorten Chain
-Because we are building a smaller version of the machine, we don't want to use the full chain length. Measure in approximately 27 inches (68 centimeters) from the end of the chain then attach 1 of the circular cotter pins to that point in the chain. The circular cotter pins can be found in the Medium Hardware Bag.
+### Step 12: Attach circular cotter pin
+Add one of the circular cotter pins to one end of the chain. The circular cotter pins can be found in the Medium Hardware Bag.
 
 ![measuring chain](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20Chain.jpg)
 
 ### Step 13: Attach chain
-Hook the circular cotter pin in the chain on the top cup hook with the longer segment of chain hanging to the left side of the cup hook. Let the left side of the chain hang down approximately 2 feet and then loop it back up to wrap over the Motor Sprocket.
-
-![chain top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20closeup%20of%20top.jpg)
+Hook the circular cotter pin on the chain on the top cup hook. Let the left side of the chain hang down and then loop it back up to wrap over the Motor Sprocket. The white paper is only added to make the chain more visible.
 
 ![chain overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20overview.jpg)
 
@@ -116,10 +116,12 @@ Place the Chain Sprocket into the left hanging side of the chain, then place the
 
 ![chain tensioner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner.jpg)
 
-### Step 15: Tie the Stretchy String
-Because we are building a smaller version of the full machine we will need to shorten the bungee. Measure approximately 21 inches (53 centimeters) from one end of your Stretchy String. Fold the Stretchy String over at this point and tie a basic knot, leaving a loop (photo shown below). Note, you will need to untie this knot later to use the full bungee so don't tie it too tight.
+### Step 15: Tie loops in stretchy string
 
-![shortening bungee ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20bungee.jpg)
+Tie a small loop in each end of the stretchy string such that it can be hooked onto the cup hooks.
+
+{add picture of string loop}
+
 
 ### Step 16: Place Pulley on the inner bottom Cup Hook
 The bungee will run over this pulley to tension the chain.
@@ -127,7 +129,7 @@ The bungee will run over this pulley to tension the chain.
 ![add cable pully](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
 
 ### Step 17: Attach the Stretchy String at all points
-Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the longer end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this cup hook. 
+Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the other end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this cup hook. 
 
 ![bungee tied top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20hooked%20top.jpg)
 ![chain tension bungee](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner%20bungee.jpg)
@@ -138,6 +140,8 @@ Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plyw
 
 Repeat steps #7-#17 symmetrically on the right side of the machine.
 
-{Picture of complete assembly}
+Note, I attached the ends of the chains together for this picture, just to make it more clear how they are routed.
+
+![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
 You have now completed building the basic version of the machine. In the next step we will use it to cut out parts for the full version.
