@@ -82,7 +82,7 @@ Attach the motor to the bracket using the small screws. Note that each screw com
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
 ### Step 9: Attach the sprocket
-Attach the sprocket using the set screw and the included Allen wrench.
+Attach the sprocket using the set screw and the included Allen wrench. [Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is VERY strongly recommended for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening.
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
