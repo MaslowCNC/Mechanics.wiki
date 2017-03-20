@@ -58,7 +58,7 @@ Attach two 25in (63.5cm) 2x4 sections to the 10 foot 2x4 approximately 32 inches
 ![top brace together ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20together.jpg)
 
 ### Step 6: Attach top brace to plywood
-Attach the top brace to the sheet of plywood with approximately a 12in (30cm) gap between the top of the plywood and the bottom of the 2x4 using six of the short wood screws provided. 
+Attach the top brace to the sheet of plywood with approximately a 12in (30cm) gap between the top of the plywood and the bottom of the 2x4 using ten of the short wood screws provided. 
 
 ![top bar mounted](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20in%20place.jpg)
 
