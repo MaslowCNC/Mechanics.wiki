@@ -1,4 +1,4 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. The photos in these instructions currently show the machine being built from OSB (oriented strand board) instead of regular plywood. This is because I want to work out the process once with a piece of wood which doesn't matter, then go back and take the pictures again with regular plywood.**
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. Update: after following these instructions I've decided that this approach isn't very easy and I think there is a better way. I'm not going to take this page down, but please know that these instructions will be completely replaced very soon.**
 
 # Why A Self Assembling Design
 
