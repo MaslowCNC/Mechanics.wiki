@@ -1,5 +1,7 @@
 **Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. Update: after following these instructions I've decided that this approach isn't very easy and I think there is a better way. I'm not going to take this page down, but please know that these instructions will be completely replaced very soon.**
 
+Note, if you are looking for the part of the instructions that just disappeared you can find them [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame---Old). I appologize for changing the plan midway in. I know a lot of you are already in progress, but I think I went a little too gung-ho on the whole "self assembling robot" thing and should have started off a little more old school construction, at least for the first few steps. Thank you for the feedback and ideas about how to make the process easier. 
+
 # Why A Self Assembling Design
 
 One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on the one tool we know you have which is Maslow itself. Maslow has to build itself. 3D printers have been self replicating for years, we took it one step further and made Maslow build itself from scratch (with some help from you). 
@@ -7,7 +9,7 @@ One of the main goals of the Maslow project is to make a CNC router which is aff
 # How The Process Works
 It’s actually pretty simple (and you know how we love simple). You attach the motors to the corners of a sheet of plywood. Attach the chains to the handles of your router and you have a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
 
-![temp frame overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
+{add new photo of temporary frame assembled}
 
 # Assembling The Frame
 
@@ -21,10 +23,8 @@ To assemble your machine you will need a Philips screwdriver, a saw capable of c
 
 ![tools](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tools.jpg)
 
-### Step 3: Set aside parts we don't need now
-Set aside one sheet of plywood, one 10' 2x4, and both bricks. We will need these parts later, but for now they are in the way.
 
-### Step 4: Cut 2x4s
+### Step 3: Cut 2x4s
 Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will need to make pieces of the following lengths. 
 
 | Number Needed | Length (cm) | Length Inches | 
@@ -45,20 +45,32 @@ We recommend cutting both ten foot 2x4s like this:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
-### Step 5: Get the 3 Hardware Bags
+![parts cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts%20cut.jpg)
+
+### Step 4: Get the 3 Hardware Bags
 You will need the parts in these bags.
 
 (insert photo of hardware bag)
 
-### Step 6: Create temporary motor mounting points
-Attach the approximately 10.5 inch (27cm) pieces left from the cutting process to the upper corners of the plywood using the provided short wood screws. If you have access to a drill, drilling pilot holes for the screws can help prevent the wood from splitting.
+### Step 5: Create top brace
+Attach two 25in (63.5cm) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes are a good idea. The exact dimension is not critical, but try to make it even.
 
-![temp motor mount](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mount%20Point.jpg)
+![top brace together ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20together.jpg)
+
+### Step 6: Attach top brace to plywood
+Attach the top brace to the sheet of plywood with approximately a 12in (30cm) gap between the top of the plywood and the bottom of the 2x4 using six of the short wood screws provided. 
+
+![top bar mounted](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20in%20place.jpg)
+
+### Step 7: Stand it up.
+sheet of plywood up vertically so that the 2x4 assembly is on top. 
 
 ### Step 7: Attach the motor bracket
-Attach the motor brackets to the 2x4s in the upper corners of the sheet of plywood using the wood screws provided. The front of the bracket should be flush with the sheet of plywood.
+Attach the motor brackets to the 2x4s in the upper corners using the wood screws provided. The front of the bracket should be flush with and parallel to the 2x4.
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Bracket.jpg)
+![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
+
+**This is as far as I have gotten on my second pass through the instructions. I will keep going tomorrow morning. The process will be largely the same with two exceptions. The chains will probably not need to be shortened, and the dimensions entered in the Ground Control settings will be different.**
 
 ### Step 8: Attach the motors
 Attach the motors to the brackets using the small screws. Note that each screw comes with a compression washer.
