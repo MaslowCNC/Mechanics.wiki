@@ -19,7 +19,7 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s
 ![parts to buy](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts.jpg)
 
 ### Step 2: Collect Tools
-To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary.
+To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary. If you have a drill, pilot holes for all of your screws will help to reduce the chance of the 2x4 splitting and make assembly easier.
 
 ![tools](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tools.jpg)
 
@@ -72,19 +72,18 @@ Attach the motor brackets to the 2x4s in the upper corners using the wood screws
 
 ![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
 
-**This is as far as I have gotten on my second pass through the instructions. I will keep going tomorrow morning. The process will be largely the same with two exceptions. The chains will probably not need to be shortened, and the dimensions entered in the Ground Control settings will be different.**
+**This is as far as I have gotten on my second pass through the instructions. I will keep going tomorrow morning. The process will be largely the same as what is described below with two exceptions. The chains will probably not need to be shortened, and the dimensions entered in the Ground Control settings will be different.**
 
-### Step 8: Attach the motors
-Attach the motors to the brackets using the small screws. Note that each screw comes with a compression washer.
+### Step 8: Attach the motor
+Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer.
 
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
-### Step 9: Attach the sprockets
+### Step 9: Attach the sprocket
 Attach the sprocket using the set screw and the included Allen wrench.
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
-First complete Steps 10-17 on the left side of your sheet of plywood, then the right.
 
 ### Step 10: Attach Cup Hook to top of Plywood Sheet
 Attach 1 Cup Hook (found in the Small Hardware Bag) to the top left corner of the sheet of plywood below and slightly to the right of the motor shaft.
@@ -131,5 +130,10 @@ Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plyw
 ![bungee tied](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20tied.jpg)
 ![system overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20system%20overview.jpg)
 
+### Step 18: Repeat
+
+Repeat steps #7-#17 symmetrically on the right side of the machine.
+
+{Picture of complete assembly}
 
 You have now completed building the basic version of the machine. In the next step we will use it to cut out parts for the full version.
