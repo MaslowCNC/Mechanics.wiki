@@ -1,6 +1,4 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. Update: after following these instructions I've decided that this approach isn't very easy and I think there is a better way. I'm not going to take this page down, but please know that these instructions are in teh process of being re-written so there is a disconnect in the middle between my first and second take on writing them.**
-
-Note, if you are looking for the part of the instructions that just disappeared you can find them [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame---Old). I apologize for changing the plan midway in, I know a lot of you are already in progress.
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. I apologize for changing the plan midway in, I know a lot of you are already in progress.**
 
 # Why A Self Assembling Design
 
