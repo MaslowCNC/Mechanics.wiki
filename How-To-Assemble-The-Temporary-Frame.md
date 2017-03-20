@@ -20,7 +20,9 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s
 
 ### Step 2: Collect Tools
 To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary.
-If you have a drill, pilot holes for all of your screws is very strongly recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole)
+
+If you have a drill, pilot holes for all of your screws is very strongly recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
+
 Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 
 ![tools](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tools.jpg)
