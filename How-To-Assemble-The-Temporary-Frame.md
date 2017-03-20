@@ -1,6 +1,6 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. Update: after following these instructions I've decided that this approach isn't very easy and I think there is a better way. I'm not going to take this page down, but please know that these instructions will be completely replaced very soon.**
+**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. Update: after following these instructions I've decided that this approach isn't very easy and I think there is a better way. I'm not going to take this page down, but please know that these instructions are in teh process of being re-written so there is a disconnect in the middle between my first and second take on writing them.**
 
-Note, if you are looking for the part of the instructions that just disappeared you can find them [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame---Old). I appologize for changing the plan midway in. I know a lot of you are already in progress, but I think I went a little too gung-ho on the whole "self assembling robot" thing and should have started off a little more old school construction, at least for the first few steps. Thank you for the feedback and ideas about how to make the process easier. 
+Note, if you are looking for the part of the instructions that just disappeared you can find them [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame---Old). I apologize for changing the plan midway in, I know a lot of you are already in progress.
 
 # Why A Self Assembling Design
 
