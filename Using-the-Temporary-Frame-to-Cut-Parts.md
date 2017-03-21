@@ -20,33 +20,26 @@ The machine needs to know the lengths of the chains accurately, however the enco
 ### Step 5: Measure correct chain lengths
 **Note: when doing this step the chain may get caught on the sprocket and become tangled because it has no load. Gently pulling it can prevent this.** In Ground Control click Actions -> Calibrate Chain Lengths. This will measure out a known length of chain. It will do this on the left motor first, and then on the right. Keep an eye on the chains during this process to ensure that they don't become tangled.
 
-### Step 6: Attach 2 circular cotter rings
-Place one cotter ring on one end of each chain. These cotter rings are used only while building the parts for the rest of the machine. They aren't as heavy duty as I would like so treat them with care. They will be replaced with heavier duty ones as soon as we start to construct the full size machine.
+### Step 6: Build a temporary sled
+This part is still a little fuzzy. You will want to construct a temporary sled as described in this [forum thread](http://www.maslowcnc.com/forums/#!/general:starter-sled) . Detailed instructions and PDF plans download coming soon.
 
-![adding cotter pins](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cotter%20pins%20to%20chain.jpg)
-
-### Step 7: Attach chains to your router
-Using the Cotter Rings and Zip Ties, attach the chains, one to each handle of your router. Be sure that there are no twists in your chains before attaching them to the router.
-
-![attaching chains to router](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20chains%20to%20router.jpg)
-
-### Step 8: Update Machine Dimensions
+### Step 7: Update Machine Dimensions
 Because we have built a smaller version of the machine than normal, we need to update the machine settings. Do this by clicking the **Settings** button in Ground Control. Update the settings for your router, or simply copy the ones shown below. Be careful with using 0 as a value because it can cause strange behavior with the machine's internal calculations.
 ![update settings](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Settings.JPG)
 
-### Step 9: Center the machine
+### Step 8: Center the machine
 The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
 
 ![overview picture](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
 You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Until we build a proper sled, you will probably have to hold the router with your hands to make it sit flat on the surface of the plywood. Be sure to follow all of the safety instructions which came with your router while operating it. 
 
-### Step 10: Open The Sled Gcode
+### Step 9: Open The Sled Gcode
 Little bit stuck here. This step needs to be about downloading the gcode for the sled from https://github.com/MaslowCNC/Mechanics/tree/master/Gcode but GitHub doesn't make it easy to download just one file. Maybe in the morning I will be able to find an easier way.
 
 If you are using a quarter inch bit this is the file you want to download and use https://raw.githubusercontent.com/MaslowCNC/Mechanics/master/Gcode/Sled-QuarterInchBit.nc
 
 ### Step 11: Cut the sled
-Because it can be difficult to hold the router and operate Ground Control, this step is easier with the help of a friend.
+
 
 ### ...to be continued...
