@@ -30,7 +30,7 @@ Because we have built a smaller version of the machine than normal, we need to u
 ### Step 8: Center the machine
 The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
 
-![overview picture](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
+
 
 You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Until we build a proper sled, you will probably have to hold the router with your hands to make it sit flat on the surface of the plywood. Be sure to follow all of the safety instructions which came with your router while operating it. 
 
