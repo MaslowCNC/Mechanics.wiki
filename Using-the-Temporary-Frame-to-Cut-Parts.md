@@ -6,6 +6,7 @@ We will now use this temporary frame to cut the parts for the larger final frame
 If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
 
 ### Step 2: Open Ground Control.
+Launch the Ground Control program
 
 ### Step 3: Connect to the machine
 In Ground Control, click **Actions -> Ports**. Select your machine then click **Connect**. The port will look different on different computer types. On Linux and Mac computers it will say something like 'dev/tty/...". 
