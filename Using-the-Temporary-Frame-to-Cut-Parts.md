@@ -32,7 +32,7 @@ The machine will now use update dimensions to calculate it's position. Clicking 
 
 
 
-You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Until we build a proper sled, you will probably have to hold the router with your hands to make it sit flat on the surface of the plywood. Be sure to follow all of the safety instructions which came with your router while operating it. 
+You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Be sure to follow all of the safety instructions which came with your router while operating it. 
 
 ### Step 9: Open The Sled Gcode
 Little bit stuck here. This step needs to be about downloading the gcode for the sled from https://github.com/MaslowCNC/Mechanics/tree/master/Gcode but GitHub doesn't make it easy to download just one file. Maybe in the morning I will be able to find an easier way.
