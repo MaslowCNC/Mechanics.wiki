@@ -22,7 +22,7 @@ The machine needs to know the lengths of the chains accurately, however the enco
 **Note: when doing this step the chain may get caught on the sprocket and become tangled because it has no load. Gently pulling it can prevent this.** In Ground Control click Actions -> Calibrate Chain Lengths. This will measure out a known length of chain. It will do this on the left motor first, and then on the right. Keep an eye on the chains during this process to ensure that they don't become tangled.
 
 ### Step 6: Build a temporary sled
-This part is still a little fuzzy. You will want to construct a temporary sled as described in this [forum thread](http://www.maslowcnc.com/forums/#!/general:starter-sled) . Detailed instructions and PDF plans download coming soon.
+This part is still a little fuzzy. You will want to construct a temporary sled as described in this [forum thread](http://www.maslowcnc.com/forums/#!/general:starter-sled) . Detailed instructions and PDF plans download coming soon. You can find a my temporary draft of a printable template [here](https://github.com/MaslowCNC/Mechanics/blob/add-temp-sled/tempSled.pdf).
 
 ### Step 7: Update Machine Dimensions
 Because we have built a smaller version of the machine than normal, we need to update the machine settings. Do this by clicking the **Settings** button in Ground Control. Update the settings for your router, or simply copy the ones shown below. Be careful with using 0 as a value because it can cause strange behavior with the machine's internal calculations.
@@ -31,7 +31,7 @@ Because we have built a smaller version of the machine than normal, we need to u
 ### Step 8: Center the machine
 The machine will now use update dimensions to calculate it's position. Clicking the **Home** button repeatedly will allow the machine to center itself. Note the large position error ring which shrinks as the machine gets closer to the correct location.
 
-
+![Centering the machine](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/temp%20sled.jpg)
 
 You have now built a primitive form of your Maslow machine just good enough to cut out the parts to build the full machine. Be sure to follow all of the safety instructions which came with your router while operating it. 
 
