@@ -77,7 +77,7 @@ Attach the motor brackets to the 2x4s in the upper corners using the wood screws
 **This is as far as I have gotten on my second pass through the instructions. I will keep going tomorrow morning. The process will be largely the same as what is described below with two exceptions. The chains will probably not need to be shortened, and the dimensions entered in the Ground Control settings will be different.**
 
 ### Step 8: Attach the motor
-Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer.
+Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer. The two motors are identical.
 
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
