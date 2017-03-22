@@ -5,7 +5,7 @@
 One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on the one tool we know you have which is Maslow itself. Maslow has to build itself. 3D printers have been self replicating for years, we took it one step further and made Maslow build itself from scratch (with some help from you). 
 
 # How The Process Works
-It’s actually pretty simple (and you know how we love simple). You attach the motors to the corners of a sheet of plywood. Attach the chains to the handles of your router and you have a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
+It’s actually pretty simple (and you know how we love simple). You construct a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
