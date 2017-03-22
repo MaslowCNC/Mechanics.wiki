@@ -17,7 +17,7 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s
 ![parts to buy](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts.jpg)
 
 ### Step 2: Collect Tools
-To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers. A power drill is nice, but not necessary.
+To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers or a set of wrenches. A power drill is nice, but not necessary.
 
 If you have a drill, pilot holes for all of your screws is very strongly recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
 
@@ -47,6 +47,8 @@ We recommend cutting both ten foot 2x4s like this:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
+You may want to number these parts to make it easier to tell them apart later.
+
 ![parts cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts%20cut.jpg)
 
 ### Step 4: Get the 3 Hardware Bags
@@ -55,7 +57,7 @@ You will need the parts in these bags.
 (insert photo of hardware bag)
 
 ### Step 5: Create top brace
-Attach two 25in (63.5cm) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes are a good idea. The exact dimension is not critical, but try to make it even.
+Attach the two 25in (63.5cm)(Leg Piece #4) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes are a good idea. The exact dimension is not critical, but try to make it even.
 
 ![top brace together ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20together.jpg)
 
@@ -137,6 +139,10 @@ Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plyw
 ### Step 18: Repeat
 
 Repeat steps #7-#17 symmetrically on the right side of the machine.
+![Upper Right Corner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Upper%20Right%20Corner.jpg)
+![Lower Right Corner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Lower%20Right%20Corner.jpg)
+
+
 
 Note, I attached the ends of the chains together for this picture, just to make it more clear how they are routed.
 
