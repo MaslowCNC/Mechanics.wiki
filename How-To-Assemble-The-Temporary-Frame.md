@@ -31,11 +31,11 @@ Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will
 
 | Number Needed | Length (cm) | Length Inches | 
 |---------------|:-----------:|:-------------:|
-|       2       |     26.5    |      10.4     |
+|       2       |     26.5    |     10-1/2    |
 |       2       |     63.5    |       25      |
-|       2       |    146.5    |     57.75     |
-|       2       |    41.25    |     16.25     |
-|       2       |    ~27.0    |     ~10.5     |
+|       2       |    146.5    |     57-3/4    |
+|       2       |    41.25    |     16-1/4    |
+|       2       |    ~27.0    |    ~10-1/2    |
 
 None of these lengths is a critical dimension. The design does not rely on the ends of the cuts being perfectly square. The dimensions of the piece left at the end of cutting are particularly non-critical.
 
