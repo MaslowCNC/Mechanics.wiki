@@ -29,13 +29,13 @@ Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 ### Step 3: Cut 2x4s
 Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will need to make pieces of the following lengths. 
 
-| Number Needed | Length (cm) | Length Inches | 
-|---------------|:-----------:|:-------------:|
-|       2       |     26.5    |     10-1/2    |
-|       2       |     63.5    |       25      |
-|       2       |    146.5    |     57-3/4    |
-|       2       |    41.25    |     16-1/4    |
-|       2       |    ~27.0    |    ~10-1/2    |
+| Number Needed | Length (cm) | Length Inches |   Part #   |
+|---------------|:-----------:|:-------------:|:----------:|
+|       2       |    ~27.0    |    ~10-1/2    |Leg Piece #1|
+|       2       |    146.5    |     57-3/4    |Leg Piece #2|
+|       2       |     26.5    |     10-1/2    |Leg Piece #3|
+|       2       |     63.5    |       25      |Leg Piece #4|
+|       2       |    41.25    |     16-1/4    |Leg Piece #5|
 
 None of these lengths is a critical dimension. The design does not rely on the ends of the cuts being perfectly square. The dimensions of the piece left at the end of cutting are particularly non-critical.
 
