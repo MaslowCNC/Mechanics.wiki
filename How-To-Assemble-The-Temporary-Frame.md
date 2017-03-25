@@ -29,15 +29,17 @@ Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 ### Step 3: Cut 2x4s
 Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will need to make pieces of the following lengths. 
 
-| Number Needed | Length (cm) | Length Inches |   Part #   |
-|---------------|:-----------:|:-------------:|:----------:|
-|       2       |    ~27.0    |    ~10-1/2    |Leg Piece #1|
-|       2       |    146.5    |     57-3/4    |Leg Piece #2|
-|       2       |     26.5    |     10-1/2    |Leg Piece #3|
-|       2       |     63.5    |       25      |Leg Piece #4|
-|       2       |    41.25    |     16-1/4    |Leg Piece #5|
+|    Part #    | Number Needed |  Length (cm)  | Length (inches) |
+|:------------:|:-------------:|:-------------:|:---------------:|
+| Leg Piece #1 |       2       |    ~27.0cm    |     ~10-1/2"    |
+| Leg Piece #2 |       2       |    146.5cm    |      57-3/4"    |
+| Leg Piece #3 |       2       |     26.5cm    |      10-1/2"    |
+| Leg Piece #4 |       2       |     63.5cm    |      25"        |
+| Leg Piece #5 |       2       |     41.25cm   |      16-1/4"    |
 
-None of these lengths is a critical dimension. The design does not rely on the ends of the cuts being perfectly square. The dimensions of the piece left at the end of cutting are particularly non-critical.
+None of these lengths is a critical dimension.
+The design does not rely on the ends of the cuts being perfectly square.
+The length of the piece left at the end of cutting are particularly non-critical.
 
 These pieces will form the legs of the machine like this:
 
@@ -57,7 +59,7 @@ You will need the parts in these bags.
 (insert photo of hardware bag)
 
 ### Step 5: Create top brace
-Attach the two 25in (63.5cm)(Leg Piece #4) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes are a good idea. The exact dimension is not critical, but try to make it even.
+Attach the two 25in (63.5cm)(Leg Piece #4) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes is a good idea. The exact dimension is not critical, but try to make it even.
 
 ![top brace together ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20together.jpg)
 
@@ -148,4 +150,4 @@ Note, I attached the ends of the chains together for this picture, just to make 
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
-You have now completed building the basic version of the machine. In the next step we will use it to cut out parts for the full version.
+Congratulations! You have now completed building the basic version of the Maslow CNC machine! In the next step we will use it to cut out parts for the full version.
