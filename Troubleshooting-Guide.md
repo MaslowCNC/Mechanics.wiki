@@ -1,3 +1,5 @@
+This guide is a starting place to identify and solve issues with your machine. If you encounter and solve an issue which not covered here, and you think you could save some time for the next person please add it!
+
 |                        Issue                          |                         Try:                                |
 | ------------------------------------------------------|------------------------------------------------------------:|
 | Motors don't move                                     |  Run **Actions->Test Motors**                               |
