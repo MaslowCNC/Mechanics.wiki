@@ -93,8 +93,8 @@ Attach the sprocket using the set screw and the included Allen wrench.
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
 
-### Step 10: Attach Cup Hook to top of Plywood Sheet
-Attach 1 Cup Hook (found in the Small Hardware Bag) to the top left corner of the sheet of plywood below and slightly to the right of the motor shaft.
+### Step 10: Attach Cup Hook to motor arm
+Attach 1 Cup Hook (found in the Small Hardware Bag) to the motor arm below and slightly to the right of the motor shaft.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20top%20cup%20hook.jpg)
 
