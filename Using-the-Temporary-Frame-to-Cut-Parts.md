@@ -25,7 +25,7 @@ The machine needs to know the lengths of the chains accurately, however the enco
 This part is still a little fuzzy. You will want to construct a temporary sled as described in this [forum thread](http://www.maslowcnc.com/forums/#!/general:starter-sled) . Detailed instructions and PDF plans download coming soon. You can find a my temporary draft of a printable template [here](https://github.com/MaslowCNC/Mechanics/blob/add-temp-sled/tempSled.pdf).
 
 ### Step 7: Update Machine Dimensions
-Because we have built a smaller version of the machine than normal, we need to update the machine settings. Do this by clicking the **Settings** button in Ground Control. Update the settings for your router, or simply copy the ones shown below. Be careful with using 0 as a value because it can cause strange behavior with the machine's internal calculations.
+Because we have built a smaller version of the machine than normal, we need to update the machine settings. Do this by clicking the **Settings** button in Ground Control. Update the settings for your router, do not copy the ones shown below exactly because they may not match your machine's real  world dimensions. Be careful with using 0 as a value because it can cause strange behavior with the machine's internal calculations.
 ![update settings](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Settings.JPG)
 
 ### Step 8: Center the machine
