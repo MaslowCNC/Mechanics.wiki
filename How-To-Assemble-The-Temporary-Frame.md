@@ -1,4 +1,3 @@
-**Note: These instructions are a work in progress. This note will be removed once I have confirmed that the instructions work. I apologize for changing the plan midway in, I know a lot of you are already in progress.**
 
 # Why A Self Assembling Design
 
@@ -9,7 +8,7 @@ It’s actually pretty simple (and you know how we love simple). You construct a
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
-# Assembling The Frame
+# Assembling The Temporary Frame
 
 ### Step 1: Buy Parts
 Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s. The dimensions of these parts are not critical. We understand that the weight of bricks and dimensions of lumber can very significantly from one part of the world to another so we've done our best to create a design which works with those constraints.
@@ -78,8 +77,6 @@ Attach the motor brackets to the 2x4s in the upper corners using the wood screws
 
 ![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
 
-**This is as far as I have gotten on my second pass through the instructions. I will keep going tomorrow morning. The process will be largely the same as what is described below with two exceptions. The chains will probably not need to be shortened, and the dimensions entered in the Ground Control settings will be different.**
-
 ### Step 8: Attach the motor
 Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer. The two motors are identical.
 
@@ -98,7 +95,11 @@ Attach 1 Cup Hook (found in the Small Hardware Bag) to the motor arm below and s
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20top%20cup%20hook.jpg)
 
-### Step 11: Attach 2 Cup Hooks to bottom of Plywood Sheet
+### Step 11: Attach lower arms
+Attach the 26.5 cm or 10-1/2 inch pieces of 2x4 (Leg Piece #3) in the lower corner of the plywood using the short wood screws.
+![attach lower arms](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Arms.jpg)
+
+### Step 12: Attach 2 Cup Hooks to bottom of Plywood Sheet
 Place one in the corner and the other roughly 3 inches (7 centimeters) to the right of the first.
 
 ![adding bottom cup hooks](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Cup%20Hooks.jpg)
@@ -106,7 +107,7 @@ Place one in the corner and the other roughly 3 inches (7 centimeters) to the ri
 ### Step 12: Attach circular cotter pin
 Add one of the circular cotter pins to one end of the chain. The circular cotter pins can be found in the Medium Hardware Bag.
 
-![measuring chain](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Shortening%20Chain.jpg)
+![measuring chain](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Cotter%20Ring%20To%20Chain.jpg)
 
 ### Step 13: Attach chain
 Hook the circular cotter pin on the chain on the top cup hook. Let the left side of the chain hang down and then loop it back up to wrap over the Motor Sprocket. The white paper is only added to make the chain more visible.
@@ -122,7 +123,7 @@ Place the Chain Sprocket into the left hanging side of the chain, then place the
 
 Tie a small loop in each end of the stretchy string such that it can be hooked onto the cup hooks.
 
-{add picture of string loop}
+![string loop](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Loops.jpg)
 
 
 ### Step 16: Place Pulley on the inner bottom Cup Hook
@@ -133,7 +134,6 @@ The bungee will run over this pulley to tension the chain.
 ### Step 17: Attach the Stretchy String at all points
 Hook the tied loop of the Stretchy String to the Cup Hook at the top of the plywood. Pull the other end down toward the inner bottom Cup Hook. Wrap the Stretchy String around the Pulley on the inner bottom Cup Hook. Loop the Stretchy String back up to the Pulley on the S-Hook. Loop the Stretchy String over the Pulley on the S-Hook, then pull the Stretchy String to the outer bottom Cup Hook and tie it to this cup hook. 
 
-![bungee tied top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20hooked%20top.jpg)
 ![chain tension bungee](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner%20bungee.jpg)
 ![bungee tied](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20tied.jpg)
 ![system overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20system%20overview.jpg)
@@ -145,9 +145,8 @@ Repeat steps #7-#17 symmetrically on the right side of the machine.
 ![Lower Right Corner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Lower%20Right%20Corner.jpg)
 
 
-
 Note, I attached the ends of the chains together for this picture, just to make it more clear how they are routed.
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
-Congratulations! You have now completed building the basic version of the Maslow CNC machine! In the next step we will use it to cut out parts for the full version.
+Congratulations! You have now completed building the basic version of the Maslow CNC machine! In the next step built a temporary sled to attach to the frame.
