@@ -1,6 +1,4 @@
-**Note: I'm not super pleased with how attaching the chains to the router directly works, I think we can do better. aalbinger had a great idea in this [forum thread](http://www.maslowcnc.com/forums/#!/general:starter-sled) that I think outlines a better approach. This page will probably be updated tomorrow to use his approach.**
-
-We will now use this temporary frame to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
+We will now use the temporary frame and temporary sled to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
 ### Step 1: Reconnect electronics.
 If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
