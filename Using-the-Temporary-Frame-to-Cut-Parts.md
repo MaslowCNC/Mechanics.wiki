@@ -23,15 +23,15 @@ The first step is to open the machine settings and enter your machine's dimensio
 
 Maslow needs to know how long it's chains are when you first set it up. Rather than ask you to measure the chains directly which could be difficult, Maslow will measure it's own chains. To do this hook the first link of each chain on to the motor sprockets in the twelve o'clock position. Then click **Actions->Calibrate Chain Lengths**. 
 
-{picture of chain on top of motor}
+![hook chain on top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Chains%20Setup.jpg)
 
-{picture of calibrating chain lengths}
+![calibrate chain lenths button](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Chain%20Lengths%20Menu.JPG)
 
 ### Step 6: Load second sheet of plywood to cut
 
 Attach the second sheet of plywood to the frame, ready to cut. This can be done with 'C' clamps or wood screws in the corners.
 
-{picture of plywood attached}
+![Load plywood to cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Load%20Plywood%20To%20Cut.jpg)
 
 ### Step 7: Attach Sled
 
@@ -43,17 +43,17 @@ Attach the temporary sled to the chains using the large cotter pins. Clicking th
 
 Maslow needs to calibrate it's motors to the weight of your router and sled. It to start the automatic calibration process click **Actions -> Calibrate Motors**.
 
-{calibrate motors picture}
+![Calibrate motors ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Motors.JPG)
 
 ### Step 9: Download the sled files
 
-Download the Gcode files for the sled here. Unzip the folder and open the gcode file for the size of bit you are using to cut your sled. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
+Download the Gcode files for the sled [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and open the gcode file for the size of bit you are using to cut your sled. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
 ### Step 10: Open the sled gcode
 
 Open the Gcode file in Ground Control by clicking **Actions -> Open File**. It should look like this: 
 
-{picture of sled in GC}
+![Sled Gcode in GC](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20in%20GC.JPG)
 
 ### Step 11: Cut the sled
 
