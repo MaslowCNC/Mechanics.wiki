@@ -1,5 +1,7 @@
 ### [How To Assemble The Temporary Frame](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
+### [How To Assemble The Temporary Sled](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
+
 ### [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
 
 ### [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
