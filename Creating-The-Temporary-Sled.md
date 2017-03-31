@@ -52,3 +52,5 @@ Attach the temporary sled to the chains on your temporary frame using the cotter
 
 ![Sled Hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
 
+In the next step we will set up and calibrate the machine, then use the temporary sled to cut the full size sled.
+
