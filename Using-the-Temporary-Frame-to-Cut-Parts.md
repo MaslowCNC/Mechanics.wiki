@@ -21,7 +21,25 @@ The first step is to open the machine settings and enter your machine's dimensio
 
 ### Step 5: Calibrate chain lengths
 
-Maslow needs to know how long it's chains are when you first set it up. Rather than ask you to measure the chains directly which could be difficult, Maslow will measure it's own chains. To do this hook the first link of each chain on to the motor sprockets in the twelve o'clock position. Then click *Actions->Calibrate Chain Lengths*
+Maslow needs to know how long it's chains are when you first set it up. Rather than ask you to measure the chains directly which could be difficult, Maslow will measure it's own chains. To do this hook the first link of each chain on to the motor sprockets in the twelve o'clock position. Then click **Actions->Calibrate Chain Lengths**. 
+
+{picture of chain on top of motor}
+
+{picture of calibrating chain lengths}
+
+### Step 6: Attach Sled
+
+Attach the temporary sled to the chains using the large cotter pins. Clicking the 'Home' repeatedly in Ground Control will return the sled to the center of the plywood sheet.
+
+![sled hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
+
+### Step 7: Calibrate motors
+
+Maslow needs to calibrate it's motors to the weight of your router and sled. It to start the automatic calibration process click **Actions -> Calibrate Motors**.
+
+{calibrate motors picture}
+
+### Step 8: Open the sled Gcode
 
 
 
