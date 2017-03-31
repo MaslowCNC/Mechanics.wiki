@@ -57,4 +57,4 @@ Open the Gcode file in Ground Control by clicking **Actions -> Open File**. It s
 
 ### Step 11: Cut the sled
 
-You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. Feel free to do a practice run before cutting the sled with the router off to get a feel for the process. 
+You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the sled with the router off to get a feel for the process, or cut a practice sled from some scrap wood.
