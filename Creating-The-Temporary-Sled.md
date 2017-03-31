@@ -1,13 +1,14 @@
 Now that we have a temporary frame for the machine, we need to build a temporary sled to hold our router. This sled needs only work well enough to be used to cut the real sled, in the same way that the temporary frame will soon replace itself with the final frame.
 
 ### Step 1: Print the temporary sled template
-We've created a printable template of the temporary sled which can guide you in the cutting process. You can download and print the temporary sled PDF here {ADD LINK}. The dimensions of the print will vary slightly on different printers and paper sizes. That is OK. The dimensions of this temporary sled are not critical.
-{PICTURE OF TEMP SLED TEMPLATE}
+We've created a printable template of the temporary sled which can guide you in the cutting process. You can download and print the temporary sled PDF [here](https://github.com/MaslowCNC/Mechanics/blob/master/tempSled.pdf). The dimensions of the print will vary slightly on different printers and paper sizes. That is OK. The dimensions of this temporary sled are not critical.
+
+![temp sled picture](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/TempSled.JPG)
 
 ### Step 2: Attach the template
 Attach the paper template to the sheet of plywood not used for the frame with a glue-stick or other temporary glue. If you do not have a glue-stick, the pattern on the template can be traced onto the wood. We recommend cutting the temporary sled in the corner of the plywood to use as little wood as possible.
 
-{Picture of template attached to wood}
+![template attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Template%20Attached.jpg)
 
 ### Step 3: Safety
 Familiarize yourself with safe operating procedures for your router. Each router is different and it is important to know how to operate yours safely. The manufacturer will provide you with a safety guide particular to your router. You can find a safety guide with some good guidelines for operating a router safely [here](https://www.woodcraft.com/blog_entries/safety-tips-for-your-router).
@@ -16,38 +17,38 @@ Familiarize yourself with safe operating procedures for your router. Each router
 
 Router the holes for the bolts marked as small black circles on the template. These go all the way through the plywood.
 
-{picture of holes}
+![holes drilled](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Holes%20Drilled.jpg)
 
 ### Step 5: Router bolt head recesses
 
 Set your router depth to 5mm (1/4 in) and router out the inside of the bolt head recesses shown marked as red circles on the template.
 
-{picture of recesses cut}
+![counter sunk](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Counter%20Sunk.jpg)
 
 ### Step 6: Cut out temporary sled.
 
 Cut along the inside of interior circle and along the outside of the blue line which defines the edge of the temporary sled  using your router. The dimensions of the temporary sled are not critical, it is designed to be built by hand. Do your best to follow the lines, but small imperfections won't prevent the temporary sled from working. We know you are not a robot.
 
-{picture of cut router sled}
+![edge cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Edge%20Cut.jpg)
 
 
 ### Step 7: Attach the chain attachment brackets
 Attach the chain brackets using the bolts, washers, and lock-nuts in the hardware bag using the provided Allen wrench.
 
-{Picture of brackets attached, with parts in hand} 
+![brackets attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Brackets%20Attached.jpg)
 
 ### Step 8: Remove your router's base-plate.
 Remove the base-plate that came with your router. On most routers this is done by removing screws from the bottom of the bottom of the base-plate.
 
-{picture of router without baseplate}
+![baseplate removed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Baseplate%20Removed.jpg)
 
 ### Step 9: Attach your router
 Attach the router to the temporary sled where the base-plate used to be. This step may differ from one router design to the next, but the process will be similar. The screws which hold the base-plate to your router may not be long enough, in which case you may need to find longer ones. Using your routers original base plate 
 
-{picture of router attached}
+![Router attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Router%20Attached.jpg)
 
 ### Step 10: Attach your temporary sled to your temporary frame!
 Attach the temporary sled to the chains on your temporary frame using the cotter pins.
 
-{Picture of sled attached}
+![Sled Hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
 
