@@ -27,19 +27,34 @@ Maslow needs to know how long it's chains are when you first set it up. Rather t
 
 {picture of calibrating chain lengths}
 
-### Step 6: Attach Sled
+### Step 6: Load second sheet of plywood to cut
+
+Attach the second sheet of plywood to the frame, ready to cut. This can be done with 'C' clamps or wood screws in the corners.
+
+{picture of plywood attached}
+
+### Step 7: Attach Sled
 
 Attach the temporary sled to the chains using the large cotter pins. Clicking the 'Home' repeatedly in Ground Control will return the sled to the center of the plywood sheet.
 
 ![sled hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
 
-### Step 7: Calibrate motors
+### Step 8: Calibrate motors
 
 Maslow needs to calibrate it's motors to the weight of your router and sled. It to start the automatic calibration process click **Actions -> Calibrate Motors**.
 
 {calibrate motors picture}
 
-### Step 8: Open the sled Gcode
+### Step 9: Download the sled files
 
+Download the Gcode files for the sled here. Unzip the folder and open the gcode file for the size of bit you are using to cut your sled. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
+### Step 10: Open the sled gcode
 
+Open the Gcode file in Ground Control by clicking **Actions -> Open File**. It should look like this: 
+
+{picture of sled in GC}
+
+### Step 11: Cut the sled
+
+You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. Feel free to do a practice run before cutting the sled with the router off to get a feel for the process. 
