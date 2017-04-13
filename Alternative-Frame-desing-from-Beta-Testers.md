@@ -1,5 +1,6 @@
 This page will showcase alternative frame designs from beta testers. 
-![alternative maslow cnc frame design using stock lumber sizes](https://photos.google.com/share/AF1QipNozfEvpeDFFmQjPScMZ8_eropggUl7Cpb02xVvVnPMAjfHwdn3s7bTErerKty_Aw?key=dy1rSERxX25XU2s2Ni1HTm5Ec1c2RWNTWEFzNnhB)
+![alternative maslow frame](https://cloud.githubusercontent.com/assets/27420463/25006434/b6270062-2011-11e7-8288-aff280c43ccb.jpg)
+
 the above frame is made out of the following stock lumber:
 qty 2 of  4x4 x 8
 qty 2 of 2x4  x8 for the left and right sides
