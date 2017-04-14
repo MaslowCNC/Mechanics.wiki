@@ -1,5 +1,5 @@
 This page will showcase alternative frame designs from beta testers. 
-![alternative maslow frame](https://cloud.githubusercontent.com/assets/27420463/25006434/b6270062-2011-11e7-8288-aff280c43ccb.jpg)
+![alternative maslow frame](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Alternative%20Frame%20One.jpg)
 
 the above frame is made out of the following stock lumber:
 * qty 2 of  4x4 x 8
