@@ -4,7 +4,7 @@
 The knob on the shaft is "press-fit". It took a 6mm steel rod and hammering to get it off.
 ![](https://dl.dropboxusercontent.com/s/5gciafoxkbdm5tw/take-apart.jpg)
 
-The space for coupler and motor mount is tight.
+The space for coupler and motor mount is tight but was possible.
 ![](https://dl.dropboxusercontent.com/s/79lusln1wofhk7m/tight.jpg)
 
 The lock that needs to be tightened is in the way of the z-motor mount. Opening one screw and turning it solved that issue.
