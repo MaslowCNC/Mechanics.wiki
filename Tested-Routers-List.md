@@ -60,7 +60,7 @@ Weight 		6 KG
 Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
 2000 W		2.682044 hp			2.680965 hp
 
-#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/. After 5 hours it is still cool.
+#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/. After 5 hours it is still cool.  
 #####Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle. It is high, so a modification of the Z-Axis mount is required.
 
 More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/More-Photos)
