@@ -37,17 +37,17 @@ Pros/Cons, General comments
  
   
 ***  
-## Bosch GOF 2000 C
+## Bosch GOF 2000 CE
 #####By GeroBH
-#####! This router is NOT tested on the Maslow !
-#####I am NOT recommending this router, but it will be used soon.
+#####! This router is being beta-tested since 14th April 2017 on the Maslow !
+#####I am NOT recommending this router, it was what I could find.
 
 | Feature                       | Value         |
 | ------------------------------|:-------------:|
-| Model #                       |   GOF 2000C   |
+| Model #                       |  GOF 2000CE   |
 | Cost (approx)                 | $485.35 USD   |
 | Collet size                   |     12mm      |
-| Ease of attaching Z-axis      |     Tight     |
+| Ease of attaching Z-axis      |   Possible    |
 | Shaft connector size          |     8mm       |
 | Variable speed (y/n)          |     Yes       |
 | Illuminated (y/n)             |     No        |
@@ -60,8 +60,8 @@ Weight 		6 KG
 Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
 2000 W		2.682044 hp			2.680965 hp
 
-#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/
-#####Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle
+#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/. After 5 hours it is still cool.
+#####Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle. It is high, so a modification of the Z-Axis mount is required.
 
 More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/More-Photos)
 
