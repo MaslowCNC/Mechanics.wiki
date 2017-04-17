@@ -16,7 +16,7 @@ The "Power On" is on the right handle and can be locked. Not ideal but I will ha
 The depth for Z is given with 65mm, I measure 60mm
 ![](https://dl.dropboxusercontent.com/s/cxpjnvic7yvs161/Z-depth.jpg)
 
-6 speeds to choose from
+Wheel for speeds is seamless from 1 to 6 so an estimate
 ![](https://dl.dropboxusercontent.com/s/ppfbe1ysjvbnshg/specs.jpg)
 
 The dust collector has an inner part that can be taken out for "Big Tools"
@@ -24,3 +24,8 @@ The dust collector has an inner part that can be taken out for "Big Tools"
 
 The base plate
 ![](https://dl.dropboxusercontent.com/s/kk6opku3hj20t4u/base-plate.jpg)
+
+The router is high, so a quick and dirty fix was found by mounting the brackets on a pice of hard wood. That got rid of my fear that they could twist.
+![](https://dl.dropboxusercontent.com/s/zjgr12p5m859oap/Z1.jpg)
+![](https://dl.dropboxusercontent.com/s/kgjd29sozretsps/Z2.jpg)
+![](https://dl.dropboxusercontent.com/s/fhr1wft1tc9l727/Z3.jpg)
