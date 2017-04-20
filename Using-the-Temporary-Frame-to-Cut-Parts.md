@@ -19,6 +19,8 @@ The first step is to open the machine settings and enter your machine's dimensio
 
 ![settings](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Settings.JPG)
 
+We will test our calibration later on to make sure everything is correct.
+
 ### Step 5: Calibrate chain lengths
 
 Maslow needs to know how long it's chains are when you first set it up. Rather than ask you to measure the chains directly which could be difficult, Maslow will measure it's own chains. To do this hook the first link of each chain on to the motor sprockets in the twelve o'clock position. Then click **Actions->Calibrate Chain Lengths**. 
