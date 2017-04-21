@@ -55,7 +55,7 @@ Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/mast
 
 Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. It should look like this when you open it in Ground Control:
 
-{picture of test part in GC}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Test%20Shape%20in%20GC.JPG)
 
 Next, cut the test shape. You can use a piece of scrap wood if you have one for this. You can start the cutting program by clicking the *Run* button.
 
