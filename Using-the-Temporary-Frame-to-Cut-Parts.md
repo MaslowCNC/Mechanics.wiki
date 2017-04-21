@@ -51,7 +51,7 @@ Maslow needs to calibrate it's motors to the weight of your router and sled. It 
 
 Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and take a look at the files inside. Each file lists a bit size that it is meant to be cut with, this is because gcode takes into account the size of bit you are using to make sure parts are the correct size. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
-### Step 9: Check the calibration
+### Step 10: Check the calibration
 
 Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. It should look like this when you open it in Ground Control:
 
