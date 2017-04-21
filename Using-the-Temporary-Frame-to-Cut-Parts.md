@@ -63,12 +63,34 @@ If when you cut your test part it does not come out perfectly square, we can use
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tuning%20Calibration.jpg)
 
+### Step 10: Plan the layout
+
+Before we start cutting parts, let's think for a second about where we want to cut each part to them to make them all fit.
+
+You can plan to place your parts any way you would like, but I'm going to place mine like this:
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/All%20Parts%20Laid%20Out.JPG)
+
 ### Step 11: Open the sled gcode
 
-Open the Gcode file in Ground Control by clicking **Actions -> Open File**. It should look like this: 
+Open the Gcode file for the size bit you would like to use in Ground Control by clicking **Actions -> Open File**. It should look like this: 
 
 ![Sled Gcode in GC](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20in%20GC.JPG)
 
-### Step 12: Cut the sled
+If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
+
+### Step 12: Move to where you want to cut
+
+Move the router to where you want to begin cutting the sled. Notice that when the sled gcode file loads it is positioned above and to the right of the center of the sheet. Move the router to slightly below and to the left of where you would like to cut the sled using the **arrow buttons**.
+
+### Step 13: Re-position the G-code
+
+Re-position the gcode to the current position of the router by clicking the **Define Origin** button in Ground Control. 
+
+### Step 14: Cut the sled
 
 You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the sled with the router off to get a feel for the process, or cut a practice sled from some scrap wood.
+
+### Step 15: Repeat
+
+Repeat steps 11-15 for each of the parts of the frame.
