@@ -47,16 +47,28 @@ Maslow needs to calibrate it's motors to the weight of your router and sled. It 
 
 ![Calibrate motors ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Motors.JPG)
 
-### Step 9: Download the sled files
+### Step 9: Download the g-code files
 
-Download the Gcode files for the sled [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and open the gcode file for the size of bit you are using to cut your sled. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
+Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and take a look at the files inside. Each file lists a bit size that it is meant to be cut with, this is because gcode takes into account the size of bit you are using to make sure parts are the correct size. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
-### Step 10: Open the sled gcode
+### Step 9: Check the calibration
+
+Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. It should look like this when you open it in Ground Control:
+
+{picture of test part in GC}
+
+Next, cut the test shape. You can use a piece of scrap wood if you have one for this. You can start the cutting program by clicking the *Run* button.
+
+If when you cut your test part it does not come out perfectly square, we can use the information about how it is distorted to dial in the machine calibration. The most critical dimension is the **Distance Between Sled Mounting Points** measurement. If your test shape is tall and narrow, reduce the value entered for the distance between sled mounting points. If it is short and wide, increase the value and try again. It can help to take notes on which values you have tried. Repeat this process until your achieve a square, then we're ready to cut out the temporary sled.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tuning%20Calibration.jpg)
+
+### Step 11: Open the sled gcode
 
 Open the Gcode file in Ground Control by clicking **Actions -> Open File**. It should look like this: 
 
 ![Sled Gcode in GC](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20in%20GC.JPG)
 
-### Step 11: Cut the sled
+### Step 12: Cut the sled
 
 You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the sled with the router off to get a feel for the process, or cut a practice sled from some scrap wood.
