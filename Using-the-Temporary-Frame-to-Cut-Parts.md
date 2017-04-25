@@ -94,3 +94,13 @@ You are now ready to cut your sled. You can begin the cut when you are ready by 
 ### Step 15: Repeat
 
 Repeat steps 11-15 for each of the parts of the frame.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/All%20Parts%20Cut.jpg)
+
+Notes on this process: When I was using the temporary sled and temporary frame to cut parts, the small size of the temporary sled was an ongoing issue that needed attention. When cutting a part close to where another part had been cut the temporary sled had a tendency to want to tilt into the opening, but could be guided by placing both hands on the router handles. I did this process without first attaching the z-axis which was somewhat tedious.
+
+Using the temporary frame and sled, not all of my parts were of the best quality. I would recommend proceeding to constructing the final frame, then re-cutting any parts that you think could be improved. For example, one of the corners of the temporary sled caught while I was cutting this bracket resulting in a large gash. 
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Part%20With%20Gash.jpg)
+
+Now we are ready to proceed to assembling the final frame! Instructions can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame).
