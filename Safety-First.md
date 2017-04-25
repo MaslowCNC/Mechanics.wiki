@@ -7,3 +7,7 @@ Rotary tools like routers can create friction between the cutting bit and the wo
 ### Lift heavy objects like sheets of plywood carefully
 
 Lifting and moving large sheets of plywood can be dangerous, and it's important to do it safely. It's always a good idea to have a partner to move full sheets of plywood.
+
+### Follow your router's safety guide
+
+Every router is different, follow the instructions in the safety guide that came with your router to operate it safely.
