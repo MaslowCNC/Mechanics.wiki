@@ -12,6 +12,10 @@ Lifting and moving large sheets of plywood can be dangerous, and it's important 
 
 Protect your body by wearing appropriate PPE like safety glasses and earplugs. When handling materials, wear gloves and if you've got them, steel toed boots.
 
+### Dust collection done right
+
+It's best to use a router that has an option for dust collection built-in. In addition to keeping the dust out of your lungs, it keeps the work area clean so there's less risk of slipping.
+
 ### Follow your router's safety guide
 
 Every router is different, follow the instructions in the safety guide that came with your router to operate it safely.
