@@ -71,25 +71,26 @@ You can plan to place your parts any way you would like, but I'm going to place 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/All%20Parts%20Laid%20Out.JPG)
 
-### Step 11: Open the sled gcode
+### Step 11: Generate g-code
 
-Open the Gcode file for the size bit you would like to use in Ground Control by clicking **Actions -> Open File**. It should look like this: 
+Next, we need to generate g-code to let us cut the parts for the rest of the machine. We are going to generate gcode for our parts using the website www.MakerCAM.com and the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip). You can find a complete walk through for how to generate gcode for each part [here](https://github.com/MaslowCNC/GroundControl/wiki/Generating-G-Code-Using-www.MakerCAM.com)
 
 ![Sled Gcode in GC](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20in%20GC.JPG)
 
-If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
 ### Step 12: Move to where you want to cut
 
-Move the router to where you want to begin cutting the sled. Notice that when the sled gcode file loads it is positioned above and to the right of the center of the sheet. Move the router to slightly below and to the left of where you would like to cut the sled using the **arrow buttons**.
+Move the router to where you want to begin cutting the part. Notice that when the gcode file loads it is positioned above and to the right of the center of the sheet. Move the router to slightly below and to the left of where you would like to cut the part using the **arrow buttons**.
+
+{Picture of moving router down}
 
 ### Step 13: Re-position the G-code
 
-Re-position the gcode to the current position of the router by clicking the **Define Origin** button in Ground Control. 
+Re-position the gcode to the current position of the router by clicking the **Define Origin** button in Ground Control. Note that the part will now be cut up and to the right of where the router is.
 
-### Step 14: Cut the sled
+### Step 14: Cut the part
 
-You are now ready to cut your sled. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the sled with the router off to get a feel for the process, or cut a practice sled from some scrap wood.
+You are now ready to cut your part. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the part with the router off to get a feel for the process, or cut a practice part from some scrap wood.
 
 ### Step 15: Repeat
 
