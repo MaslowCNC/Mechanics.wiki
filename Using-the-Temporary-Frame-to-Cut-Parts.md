@@ -81,12 +81,13 @@ Next, we need to generate g-code to let us cut the parts for the rest of the mac
 ### Step 12: Move to where you want to cut
 
 Move the router to where you want to begin cutting the part. Notice that when the gcode file loads it is positioned above and to the right of the center of the sheet. Move the router to slightly below and to the left of where you would like to cut the part using the **arrow buttons**.
-
-{Picture of moving router down}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Move%20Machine%20Over.JPG)
 
 ### Step 13: Re-position the G-code
 
 Re-position the gcode to the current position of the router by clicking the **Define Origin** button in Ground Control. Note that the part will now be cut up and to the right of where the router is.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Gcode%20Moved%20Over.JPG)
 
 ### Step 14: Cut the part
 
