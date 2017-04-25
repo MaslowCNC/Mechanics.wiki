@@ -2,4 +2,8 @@ Safety is important. Working with power tools like Maslow to build things can be
 
 ### Never leave your machine running untended
 
+Rotary tools like routers can create friction between the cutting bit and the wood being cut resulting in heat build up. While routers rarely burst in to flame, this heat can build up and start a fire if it is left untended. Always be in the vicinity of your machine while it is running to keep an eye on it.
+
 ### Lift heavy objects like sheets of plywood carefully
+
+Lifting and moving large sheets of plywood can be hard, and it's important to do it safely. It's always a good idea to have a partner to move full sheets of plywood.
