@@ -12,20 +12,20 @@ As I was going through this process I realized that it's easier if leg piece #1 
 
 If you have already cut the leg pieces, cut leg piece #1 into one 12.5cm (5 in) section, and one remainder section which will be leg piece #7.
 
-{picture of cut parts}
+https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Cut%20Part%20%231.jpg
 
 ### Step 3: Collect the leg parts
 
 Collect each of the five lengths of 2x4, and each of the five angle braces that you cut in the last step. You should have two of each length of 2x4 and four of each shape of angle bracket.
 
-{picture of all leg parts}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Gather%20Parts.jpg)
 
 
 ### Step 4: Lay out the 2x4 sections
 
 Lay out the 2x4 sections in the way that they will go together which will be like this:
 
-{picture of parts laid out.
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Place%202x4s.jpg)
 
 ![leg diagram](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/LegDiagram.JPG)
 
@@ -40,17 +40,21 @@ Attach each brace with four of the short wood screws provided. It is a good idea
 
 Note, you may want to use your remaining 10' 2x4 to check that everything lines up. Leg piece #1 does not attach in this step.
 
-{picture of braces attached} 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Place%20Cut%20Parts.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Screw%20Together.jpg)
 
 ### Step 6: Flip and repeat
 
 Flip the leg over, and attach the braces on the back side
 
-{Picture of braces attached on the other side
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/All%20Parts%20Of%20Leg%20Attached.jpg)
 
 ### Step 7: Repeat
 
 Repeat steps 2-5 for the second leg. It can help to build the second on on top of the first one to insure that they are the same.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Second%20Leg%20Attached.jpg)
 
 ### Step 8: Attach leg mounting points
 
@@ -58,7 +62,7 @@ Attach the two remaining 12.5cm (5in) leg piece #1 segments to the back of the 4
 
 The legs will ultimately rest on these mounting points.
 
-{picture of leg mounting points attached}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Leg%20Attachment%20Points.jpg)
 
 ### Step 9: Attach the legs
 
@@ -66,7 +70,7 @@ This step requires two people.
 
 With the legs standing upright, lift the frame and set it on top. Then, using the short wood screws provided, attach the frame to the legs by screwing through the front of the 4x8 sheet and into the legs.
 
-{picture of lifting frame onto legs}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Legs.jpg)
 
 ### Step 9: Construct arms
 
@@ -74,13 +78,13 @@ Screw together the front and back section of each arm.
 
 Don't forget, one arm is the mirror image of the other.
 
-{Picture of arm parts attached}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Build%20Arms.jpg)
 
 ### Step 10: Attach the motor plates
 
 Using the U-bolts, attach the motor mounting plates to the arms
 
-{pictures of plates attached to arms with U-bolts}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Motor%20Plates.jpg)
 
 ### Step 11: Attach motor mounts and motors
 
@@ -88,23 +92,25 @@ Attach the motor mounts to the arms using the short wood screws, then attach the
 
 It is easier to attach the motors while they are low down than to attach them once the arms are in place.
 
-{Picture of motors attached to arms}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Motors.jpg)
 
 ### Step 12: Attach the arms
 
 Attach each of the arms by screwing through the backing of the machine and into the arm.
-
-{Picture of arms attached}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Arms.jpg)
 
 ### Step 13: Attach lower support
 
 Attach the remaining 10 foot 2x4 to the legs below the main work area using the long wood screws provided. Drilling pilot holes is a good idea if you have a drill.
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Bottom%20Board.jpg)
+
 ### Step 14: Place chains
 
 Remove the cotter rings from the ends of each chain. Attach the chains to the motor mounting plates using the large cotter pins, then sting the chain over the motor sprockets.
 
-{Picture of chain in place}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Chain.jpg)
+
 
 Notes to self on things to improve:
      All of the braces should be designed with shapes which are not easily reversed
