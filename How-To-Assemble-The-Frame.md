@@ -62,11 +62,49 @@ The legs will ultimately rest on these mounting points.
 
 ### Step 9: Attach the legs
 
-Attach the legs to the frame 
+This step requires two people. 
+
+With the legs standing upright, lift the frame and set it on top. Then, using the short wood screws provided, attach the frame to the legs by screwing through the front of the 4x8 sheet and into the legs.
+
+{picture of lifting frame onto legs}
 
 ### Step 9: Construct arms
 
-### Step 10: Attach motors
+Screw together the front and back section of each arm.
+
+Don't forget, one arm is the mirror image of the other.
+
+{Picture of arm parts attached}
+
+### Step 10: Attach the motor plates
+
+Using the U-bolts, attach the motor mounting plates to the arms
+
+{pictures of plates attached to arms with U-bolts}
+
+### Step 11: Attach motor mounts and motors
+
+Attach the motor mounts to the arms using the short wood screws, then attach the motors to the motor mounts using the bolts. Attach the sprockets using the set screw and Allen wrench.
+
+It is easier to attach the motors while they are low down than to attach them once the arms are in place.
+
+{Picture of motors attached to arms}
+
+### Step 12: Attach the arms
+
+Attach each of the arms by screwing through the backing of the machine and into the arm.
+
+{Picture of arms attached}
+
+### Step 13: Attach lower support
+
+Attach the remaining 10 foot 2x4 to the legs below the main work area using the long wood screws provided. Drilling pilot holes is a good idea if you have a drill.
+
+### Step 14: Place chains
+
+Remove the cotter rings from the ends of each chain. Attach the chains to the motor mounting plates using the large cotter pins, then sting the chain over the motor sprockets.
+
+{Picture of chain in place}
 
 Notes to self on things to improve:
      All of the braces should be designed with shapes which are not easily reversed
