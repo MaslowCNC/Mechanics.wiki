@@ -53,7 +53,7 @@ Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/mast
 
 ### Step 10: Check the calibration
 
-Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. It should look like this when you open it in Ground Control:
+Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. If you would like to use a different size bit for this step #11 can guide you through the process of generating gcode. It should look like this when you open it in Ground Control:
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Test%20Shape%20in%20GC.JPG)
 
