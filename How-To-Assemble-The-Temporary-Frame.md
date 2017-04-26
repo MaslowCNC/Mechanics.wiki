@@ -32,11 +32,12 @@ Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will
 
 |    Part #    | Number Needed |  Length (cm)  | Length (inches) |
 |:------------:|:-------------:|:-------------:|:---------------:|
-| Leg Piece #1 |       2       |    ~27.0cm    |     ~10-1/2"    |
+| Leg Piece #1 |       2       |     12.5cm    |      5-1/2"     |
 | Leg Piece #2 |       2       |    146.5cm    |      57-3/4"    |
 | Leg Piece #3 |       2       |     26.5cm    |      10-1/2"    |
 | Leg Piece #4 |       2       |     63.5cm    |      25"        |
 | Leg Piece #5 |       2       |     41.25cm   |      16-1/4"    |
+| Leg Piece #6 |       2       |     14.5cm    |      5-3/4"     |
 
 None of these lengths is a critical dimension.
 The design does not rely on the ends of the cuts being perfectly square.
