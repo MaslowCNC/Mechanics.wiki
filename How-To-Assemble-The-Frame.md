@@ -12,7 +12,7 @@ As I was going through this process I realized that it's easier if leg piece #1 
 
 If you have already cut the leg pieces, cut leg piece #1 into one 12.5cm (5 in) section, and one remainder section which will be leg piece #7.
 
-https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Cut%20Part%20%231.jpg
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Cut%20Part%20%231.jpg)
 
 ### Step 3: Collect the leg parts
 
@@ -111,6 +111,32 @@ Remove the cotter rings from the ends of each chain. Attach the chains to the mo
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Chain.jpg)
 
+### Step 15: Attach bungee
+
+Attach the chain tension bungee system which will function the same as on the temporary frame. You can review the complete setup instructions from the temporary frame [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame#step-14-assemble-chain-tensioner)
+
+### Step 16: Re-connect electronics
+
+Reconnect the machine's electronics. You can review the instructions to assemble the electronics [here](https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup)
+
+### Step 17: Round over sled edges
+
+Round over the edges of the sled using either a [round over router bit](http://www.woodmagazine.com/woodworking-tips/techniques/routing/round-over-bits-basics), or any other method you would like.
+
+{Picture of sled with rounded edge}
+
+### Step 18: Attach sled hardware
+
+Attach the hardware to the sled using the provided bolts and nuts. The bricks are held in place with the two long bolts, while the chain brackets will function identically to on the temporary sled.
+
+{Picture of sled with hardware attached}
+
+### Step 19:  Attach the router
+
+Attach your router to the sled by replacing the router base-plate with the sled.
+
+{Picture of router attached} 
 
 Notes to self on things to improve:
      All of the braces should be designed with shapes which are not easily reversed
+     The cutouts to allow the bit to make the inside corners on the tops of the arms where the motors attach need to be bigger
