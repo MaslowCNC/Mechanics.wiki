@@ -137,6 +137,15 @@ Attach your router to the sled by replacing the router base-plate with the sled.
 
 {Picture of router attached} 
 
+### Step 20: Attach bricks
+
+Attach the bricks by using the four long bolts and the wooden brick holders to keep them in place.
+
+{picture of  bricks attached}
+
+You now have a complete machine! It's time to build something amazing!
+
 Notes to self on things to improve:
      All of the braces should be designed with shapes which are not easily reversed
      The cutouts to allow the bit to make the inside corners on the tops of the arms where the motors attach need to be bigger
+     Holes for mounting hardware on sled need to be larger
