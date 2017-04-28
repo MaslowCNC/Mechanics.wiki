@@ -115,6 +115,8 @@ Remove the cotter rings from the ends of each chain. Attach the chains to the mo
 
 Attach the chain tension bungee system which will function the same as on the temporary frame. You can review the complete setup instructions from the temporary frame [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame#step-14-assemble-chain-tensioner)
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Tension%20The%20Chain.jpg)
+
 ### Step 16: Re-connect electronics
 
 Reconnect the machine's electronics. You can review the instructions to assemble the electronics [here](https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup)
@@ -123,19 +125,17 @@ Reconnect the machine's electronics. You can review the instructions to assemble
 
 Round over the edges of the sled using either a [round over router bit](http://www.woodmagazine.com/woodworking-tips/techniques/routing/round-over-bits-basics), or any other method you would like.
 
-{Picture of sled with rounded edge}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Round%20Over%20Sled%20Edge.jpg)
 
 ### Step 18: Attach sled hardware
 
 Attach the hardware to the sled using the provided bolts and nuts. The bricks are held in place with the two long bolts, while the chain brackets will function identically to on the temporary sled.
 
-{Picture of sled with hardware attached}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Hardware.jpg)
 
 ### Step 19:  Attach the router
 
 Attach your router to the sled by replacing the router base-plate with the sled.
-
-{Picture of router attached} 
 
 ### Step 20: Attach bricks
 
