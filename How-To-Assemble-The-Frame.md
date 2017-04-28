@@ -10,7 +10,7 @@ Disassemble the temporary frame. Keep all of the parts, we will need them again.
 
 As I was going through this process I realized that it's easier if leg piece #1 is actually cut into two pieces as shown below. I will go back and rework the directions from the beginning as soon as possible.
 
-If you have already cut the leg pieces, cut leg piece #1 into one 12.5cm (5 in) section, and one remainder section which will be leg piece #7.
+If you have already cut the leg pieces, cut leg piece #1 into one 12.5cm (5 in) section, and one remainder section which will be leg piece #6.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Cut%20Part%20%231.jpg)
 
