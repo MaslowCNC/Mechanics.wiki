@@ -4,6 +4,8 @@
 
 ### [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
 
+### [How To Assemble The Frame](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
+
 ### [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 
 ### [Tested Routers List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
