@@ -97,6 +97,9 @@ It is easier to attach the motors while they are low down than to attach them on
 ### Step 12: Attach the arms
 
 Attach each of the arms by screwing through the backing of the machine and into the arm.
+
+Community note: Attaching these by screwing from the back of the machine through the arm and into the bed of the machine will hide the screw heads.
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Arms.jpg)
 
 ### Step 13: Attach lower support
