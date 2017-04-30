@@ -1,6 +1,6 @@
 Now that we've got all the parts cut, we're ready to take apart the temporary frame and build the final machine!
 
-**(These instructions are in progress)**
+**(These instructions are in progress, your feedback about what we can do to make them better is more than welcome)**
 
 ### Step 1: Dissemble the temporary frame
 
