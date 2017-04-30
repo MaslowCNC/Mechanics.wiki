@@ -10,6 +10,8 @@ The z-axis includes one gearbox/motor/encoder unit with offset output shaft, one
 
 Remove the adjustment knob from your router. On the Ridgid R2200 this is done by removing a torx screw hidden in the recess on the top of the knob
 
+Save this knob in case you want to restore you router to manual control 
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Remove%20Adjustment%20Knob.jpg)
 
 ### Step 3: Mount the motor
@@ -45,3 +47,21 @@ Screw the second mounting bracket to the sled using the small screws in the hard
 Attach the two mounting brackets using the four nuts and four bolts in the hardware bag
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Attach%20Metal%20Parts.jpg)
+
+### Step 8: Strain relief
+
+The end of the cable which plugs into the z-axis motor is in a vulnerable location so it's important to add strain relief to protect it
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Add%20Strain%20Relief.jpg)
+
+### Step 9: Plug z-axis into controller
+
+Plug the other end of the z-axis cable into the controller board
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Plug%20Into%20Controler.jpg)
+
+### Step 10: Enable the z-axis in settings
+
+Enable the z-axis in the settings panel. You may also need to adjust the setting for distance moved per rotation. This distance can easily be found by looking at the markings on the knob removed from your router. It should indicate the distance per-rotation.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Settings.JPG)
