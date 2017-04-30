@@ -144,7 +144,7 @@ Attach your router to the sled by replacing the router base-plate with the sled.
 
 Attach the bricks by using the four long bolts and the wooden brick holders to keep them in place.
 
-{picture of  bricks attached}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Bricks.jpg)
 
 ### You now have a complete machine! It's time to build something amazing!
 
