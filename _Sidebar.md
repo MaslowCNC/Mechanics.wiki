@@ -8,6 +8,8 @@
 
 ### [How To Assemble The Z-Axis](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
 
+### [Safety Guide](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
+
 ### [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 
 ### [Tested Routers List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
