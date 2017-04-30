@@ -146,9 +146,8 @@ Attach the bricks by using the four long bolts and the wooden brick holders to k
 
 {picture of  bricks attached}
 
-You now have a complete machine! It's time to build something amazing!
+### You now have a complete machine! It's time to build something amazing!
 
-Notes to self on things to improve:
-     All of the braces should be designed with shapes which are not easily reversed
-     The cutouts to allow the bit to make the inside corners on the tops of the arms where the motors attach need to be bigger
-     Holes for mounting hardware on sled need to be larger
+Before you start building, be sure to review the [Safety Guide](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First).
+
+If you have a z-axis that you are ready to install, you can find instructions to help with that [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
