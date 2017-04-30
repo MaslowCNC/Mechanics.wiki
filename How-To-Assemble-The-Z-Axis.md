@@ -65,3 +65,10 @@ Plug the other end of the z-axis cable into the controller board
 Enable the z-axis in the settings panel. You may also need to adjust the setting for distance moved per rotation. This distance can easily be found by looking at the markings on the knob removed from your router. It should indicate the distance per-rotation.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Settings.JPG)
+
+### Step 11: Tighten shaft coupler
+
+Tighten any of the set screws or clamping screws on the shaft coupler that you were unable to reach earlier. Rotate the shaft coupler to access them using the z-axis buttons in Ground Control
+
+
+That's it, your ready to start using your new automated z-axis!
