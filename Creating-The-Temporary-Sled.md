@@ -47,6 +47,8 @@ Attach the router to the temporary sled where the base-plate used to be. This st
 
 ![Router attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Router%20Attached.jpg)
 
+_Note: depending on your router and router base-plate, you will probably need to drill holes in the temporary sled to mount your router to it. Use the router's base-plate screw holes as a template for the drill holes. Be sure the holes are in the correct orientation to how you want the router placed on the temporary sled. You may also need to add countersink so that the screw heads are flush with the bottom of the temporary sled._
+
 ### Step 10: Attach your temporary sled to your temporary frame!
 Attach the temporary sled to the chains on your temporary frame using the cotter pins.
 
