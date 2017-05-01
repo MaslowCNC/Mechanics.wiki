@@ -35,6 +35,8 @@ Cut along the inside of interior circle and along the outside of the blue line w
 ### Step 7: Attach the chain attachment brackets
 Attach the chain brackets using the bolts, washers, and lock-nuts in the hardware bag using the provided Allen wrench.
 
+_A combination `9/16"` wrench will make it easier to tighten the lock nuts, but you can get away with just pliers in a pinch._
+
 ![brackets attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Brackets%20Attached.jpg)
 
 ### Step 8: Remove your router's base-plate.
@@ -55,4 +57,3 @@ Attach the temporary sled to the chains on your temporary frame using the cotter
 ![Sled Hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
 
 In the next step we will set up and calibrate the machine, then use the temporary sled to cut the full size sled.
-
