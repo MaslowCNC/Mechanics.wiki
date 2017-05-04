@@ -63,6 +63,8 @@ If when you cut your test part it does not come out perfectly square, we can use
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tuning%20Calibration.jpg)
 
+_Note: If you come back later and re-cut the test shape for calibration and you see distortion when previously you didn't, you may have slipped chain links (i.e. you have different number chain links between your sled and the motor shafts when in sled is in center position). Before you adjust **Distance Between Sled Mounting Points**, re-run through the measuring of chain lengths step!_
+
 ### Step 10: Plan the layout
 
 Before we start cutting parts, let's think for a second about where we want to cut each part to them to make them all fit.
