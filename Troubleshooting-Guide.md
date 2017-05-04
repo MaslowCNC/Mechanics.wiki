@@ -6,3 +6,4 @@ This guide is a starting place to identify and solve issues with your machine. I
 | All motors fail test                                  |  Check power, check that power is plugged into Maslow shield, not the arduino|
 | One motor fails test                                  |  Swap motors to see if problem moves with motor, if not try swapping the motor cables to see if problem moves with cable. Check that motors are in the correct plugs              |
 | Seeing "unable to resolve position" error             |  Run **Actions->Calibrate Chain Lengths**                   |
+| Inaccurate cutting after previously accurate test shape (you may have had subsequent chain slippage) |  Redo **Actions->Calibrate Chain Lengths**                   |
