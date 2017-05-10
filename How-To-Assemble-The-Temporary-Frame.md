@@ -152,4 +152,4 @@ Note, I attached the ends of the chains together for this picture, just to make 
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
-Congratulations! You have now completed building the basic version of the Maslow CNC machine! In the next step built a temporary sled to attach to the frame.
+Congratulations! You have now completed building the basic version of the Maslow CNC machine! In the [next step](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled) you will build a temporary sled to attach to the frame.
