@@ -6,7 +6,5 @@ Tools for carrying large sheets.  Here's a review: <https://granworks.com/which-
 
 Musclechuck: <http://www.musclechuck.com/>
 
-
-
-
+Bitsbits, a source for bits: <https://bitsbits.com/> (also check Amazon)
 
