@@ -8,3 +8,6 @@ Musclechuck: <http://www.musclechuck.com/>
 
 Bitsbits, a source for bits: <https://bitsbits.com/> (also check Amazon)
 
+Composite nails, for securing workpieces.  Won't damage the bit if it hits them.  <https://ancofastenersales.com/product/raptor-f15/>
+
+
