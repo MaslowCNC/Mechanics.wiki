@@ -1,4 +1,6 @@
 
+# Note: This page is being actively updated as part of the instructions re-write before shipping the non-beta kits. Please note that it is in flux at the moment
+
 # Why A Self Assembling Design
 
 One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on the one tool we know you have which is Maslow itself. Maslow has to build itself. 3D printers have been self replicating for years, we took it one step further and made Maslow build itself from scratch (with some help from you). 
@@ -6,19 +8,19 @@ One of the main goals of the Maslow project is to make a CNC router which is aff
 Alternatively there are new beta tester frame designs that use stock lumber sizes to quickly make a permanent frame. [Click here for Alternative Frames page.](https://github.com/MaslowCNC/Mechanics/wiki/Alternative-Frame-design-from-Beta-Testers)
 
 # How The Process Works
-It’s actually pretty simple (and you know how we love simple). You construct a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As far as we know, Maslow is the first machine to work like this. As always, your feedback about what we can do to make the process smoother is welcome.
+It’s actually pretty simple (and you know how we love simple). You construct a primitive version of Maslow, capable of cutting the parts needed to build the rest of the machine. As always, your feedback about what we can do to make the process smoother is welcome.
 
 ![overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Frame%20Overview.jpg)
 
 # Assembling The Temporary Frame
 
 ### Step 1: Buy Parts
-Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and three 10 foot 2x4s. The dimensions of these parts are not critical. We understand that the weight of bricks and dimensions of lumber can very significantly from one part of the world to another so we've done our best to create a design which works with those constraints.
+Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and four 10 foot 2x4s. The dimensions of these parts are not critical. We understand that the weight of bricks and dimensions of lumber can very significantly from one part of the world to another so we've done our best to create a design which works with those constraints.
 
 ![parts to buy](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts.jpg)
 
 ### Step 2: Collect Tools
-To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, and a pair of pliers or a set of wrenches. A power drill is nice, but not necessary.
+To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, a drill and drill bits, and a pair of pliers or a set of wrenches.
 
 If you have a drill, pilot holes for all of your screws is very strongly recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
 
