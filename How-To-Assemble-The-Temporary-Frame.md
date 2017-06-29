@@ -3,7 +3,7 @@
 
 # Why A Self Assembling Design
 
-One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on the one tool we know you have which is Maslow itself. Maslow has to build itself. 3D printers have been self replicating for years, we took it one step further and made Maslow build itself from scratch (with some help from you). 
+One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on the one tool we know you have which is Maslow itself. Maslow has to build itself.
 
 Alternatively there are new beta tester frame designs that use stock lumber sizes to quickly make a permanent frame. [Click here for Alternative Frames page.](https://github.com/MaslowCNC/Mechanics/wiki/Alternative-Frame-design-from-Beta-Testers)
 
@@ -30,12 +30,12 @@ Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 
 
 ### Step 3: Cut 2x4s
-Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will need to make pieces of the following lengths. 
+Cut three of the 10' 2x4s into the correct length segments. From your two 2x4s you will need to make pieces of the following lengths. 
 
 |    Part #    | Number Needed |  Length (cm)  | Length (inches) |
 |:------------:|:-------------:|:-------------:|:---------------:|
 | Leg Piece Type #1 |       2       |    144.75cm    |      57"     |
-| Leg Piece Type #2 |       2       |     135.6cm    |      53"     |
+| Leg Piece Type #2 |       2       |     134.6cm    |      53"     |
 | Leg Piece Type #3 |       2       |     45.75cm    |      18"     |
 | Leg Piece Type #4 |       2       |     15.25cm    |       6"     |
 |       Arm 2x4     |       2       |      100cm     |    39-3/8in" |
@@ -47,7 +47,7 @@ These pieces will form the legs of the machine like this:
 
 ![leg diagram](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/LegDiagram.JPG)
 
-We recommend cutting three of the ten foot 2x4s like this:
+We recommend cutting three of the ten foot 2x4s like this, the fourth 2x4 is left as a single 10' length:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
@@ -58,15 +58,17 @@ You may want to number these parts to make it easier to tell them apart later.
 ### Step 4: Get the 3 Hardware Bags
 You will need the parts in these bags.
 
-(insert photo of hardware bag)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Hardware%20Bags.jpg)
 
-### Step 5: Create top brace
-Attach the two 25in (63.5cm)(Leg Piece #4) 2x4 sections to the 10 foot 2x4 approximately 32 inches in from each end using six of the long wood screws provided. If you have a drill, drilling pilot holes is a good idea. The exact dimension is not critical, but try to make it even.
+### Step 5: Cut motor mounts
 
-![top brace together ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20together.jpg)
+Cut two 14cm (5-1/2 in) squares from one of the sheets of plywood. Drill a hole large enough for the chain to pass through in one corner of each.
 
-### Step 6: Attach top brace to plywood
-Attach the top brace to the sheet of plywood with approximately a 12in (30cm) gap between the top of the plywood and the bottom of the 2x4 using ten of the short wood screws provided. 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mounts.jpg)
+
+### Step 6: Attach Arm 2x4s to plywood sheet
+
+Attach the two arm 2x4s to the complete sheet of plywood
 
 ![top bar mounted](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20in%20place.jpg)
 
