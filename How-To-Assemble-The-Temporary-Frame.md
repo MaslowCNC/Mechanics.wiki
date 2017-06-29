@@ -22,7 +22,7 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and four 10 foot 2x4s.
 ### Step 2: Collect Tools
 To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, a drill and drill bits, and a pair of pliers or a set of wrenches.
 
-If you have a drill, pilot holes for all of your screws is very strongly recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
+If you have a drill, pilot holes for all of your screws is recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
 
 Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 
@@ -34,22 +34,20 @@ Cut the two 10' 2x4s to the correct length segments. From your two 2x4s you will
 
 |    Part #    | Number Needed |  Length (cm)  | Length (inches) |
 |:------------:|:-------------:|:-------------:|:---------------:|
-| Leg Piece #1 |       2       |     12.5cm    |      5-1/2"     |
-| Leg Piece #2 |       2       |    146.5cm    |      57-3/4"    |
-| Leg Piece #3 |       2       |     26.5cm    |      10-1/2"    |
-| Leg Piece #4 |       2       |     63.5cm    |      25"        |
-| Leg Piece #5 |       2       |     41.25cm   |      16-1/4"    |
-| Leg Piece #6 |       2       |     14.5cm    |      5-3/4"     |
+| Leg Piece Type #1 |       2       |    144.75cm    |      57"     |
+| Leg Piece Type #2 |       2       |     135.6cm    |      53"     |
+| Leg Piece Type #3 |       2       |     45.75cm    |      18"     |
+| Leg Piece Type #4 |       2       |     15.25cm    |       6"     |
+|       Arm 2x4     |       2       |      100cm     |    39-3/8in" |
 
 None of these lengths is a critical dimension.
 The design does not rely on the ends of the cuts being perfectly square.
-The length of the piece left at the end of cutting are particularly non-critical.
 
 These pieces will form the legs of the machine like this:
 
 ![leg diagram](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/LegDiagram.JPG)
 
-We recommend cutting both ten foot 2x4s like this:
+We recommend cutting three of the ten foot 2x4s like this:
 
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
