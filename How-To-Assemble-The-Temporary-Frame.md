@@ -90,7 +90,7 @@ Attach the motor to the bracket using the small screws. Note that each screw com
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
 ### Step 10: Attach the sprocket
-Attach the sprocket using the set screw and the included Allen wrench. 
+Slide the sprocket onto the motor output shaft with the sprocket teeth away from the motor.  Rotate the sprocket until the set screw lines up with the flat surface on the motor output shaft.  Tighten the set screw with the included Allen wrench. 
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
