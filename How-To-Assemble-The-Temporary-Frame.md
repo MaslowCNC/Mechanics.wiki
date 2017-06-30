@@ -102,46 +102,52 @@ Attach 1 Cup Hook (found in the Small Hardware Bag) to the motor arm below and s
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20top%20cup%20hook.jpg)
 
-### Step 12: Attach lower arms
+### Step 12: Add chain guide
+
+Attach the nylon chain guide to the chain mounting plate using the long wood screw provided. Tighten the screw enough to hold the nylon guide in place, but not so much that it does not rotate freely.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Chain%20Tensioner.jpg)
+
+### Step 13: Attach lower arms
 Attach the 45.75 cm or 18 inch pieces of 2x4 (Leg Piece #3) in the lower corner of the plywood using the short wood screws. The length that these arms protrude is not critical.
 
 ![attach lower arms](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Arms.jpg)
 
-### Step 13: Attach to lower arm
+### Step 14: Attach to lower arm
 
 Place one cup hook on the left side of the lower arm
 
 ![adding bottom cup hooks](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Bottom%20Cup%20Hooks.jpg)
 
-### Step 14: Attach chain with cotter pin
+### Step 15: Attach chain with cotter pin
 
 Attach one end of the chain to the motor mounts using the cotter pins
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Cotter%20Pin%20To%20Chain.jpg)
 
-### Step 15: Loop chain
+### Step 16: Loop chain
 Let the left side of the chain hang down and then loop it back up to wrap over the motor sprocket as shown in the picture. The white paper is only added to make the chain more visible.
 
 ![chain overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20overview.jpg)
 
-### Step 16: Assemble chain tensioner
+### Step 17: Assemble chain tensioner
 Place the Chain Sprocket into the left hanging side of the chain, then place the S-hook through the hole in the sprocket. Both of these items can be found in the Small Hardware Bag.
 
 ![chain tensioner](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner.jpg)
 
-### Step 17: Tie loops in stretchy string
+### Step 18: Tie loops in stretchy string
 
 Tie a small loop in each end of the stretchy string such that it can be hooked onto the cup hooks.
 
 ![string loop](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Loops.jpg)
 
 
-### Step 18: Place Pulley bottom cup hook
+### Step 19: Place Pulley bottom cup hook
 The bungee will run over this pulley to tension the chain.
 
 ![add cable pully](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
 
-### Step 19: Attach the Stretchy String at all points
+### Step 20: Attach the Stretchy String at all points
 Hook both ends of the streachy string to the cup hook on the motor arm, then hook the dangling loop over the lower pully and onto the 'S' hook.
 
 The bungee is spread by hand in the pictures to make it more clear that it is doubled up.
@@ -151,9 +157,9 @@ The bungee is spread by hand in the pictures to make it more clear that it is do
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Bottom.jpg)
 
-### Step 20: Repeat
+### Step 21: Repeat
 
-Repeat steps #7-#20 symmetrically on the right side of the machine.
+Repeat steps #7-#21 symmetrically on the right side of the machine.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Right%20Side%20Chain%20System.jpg)
 
