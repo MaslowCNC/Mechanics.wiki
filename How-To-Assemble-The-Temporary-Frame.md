@@ -104,7 +104,7 @@ Attach 1 Cup Hook (found in the Small Hardware Bag) to the motor arm below and s
 
 ### Step 12: Add chain guide
 
-Attach the nylon chain guide to the chain mounting plate using the long wood screw provided. Tighten the screw enough to hold the nylon guide in place, but not so much that it does not rotate freely.
+Attach the nylon chain guide to the chain mounting plate using the long wood screw provided. Tighten the screw enough to hold the nylon guide in place, but not so much that it prevents the guide from rotating freely.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20Chain%20Tensioner.jpg)
 
