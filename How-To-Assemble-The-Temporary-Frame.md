@@ -151,8 +151,6 @@ The bungee is spread by hand in the pictures to make it more clear that it is do
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Bottom.jpg)
 
-![system overview](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20system%20overview.jpg)
-
 ### Step 20: Repeat
 
 Repeat steps #7-#20 symmetrically on the right side of the machine.
