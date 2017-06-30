@@ -68,7 +68,7 @@ Cut two 14cm (5-1/2 in) squares from one of the sheets of plywood. Drill a hole 
 
 ### Step 6: Attach Arm 2x4s to plywood sheet
 
-Attach the two arm 2x4s to the complete sheet of plywood
+Attach the two arm 2x4s to the complete sheet of plywood. The arms should extend beyond the plywood by about 50cm (20 inches) at an angle of 45 degrees.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Arms%20Attached.jpg)
 
@@ -76,7 +76,7 @@ Attach the two arm 2x4s to the complete sheet of plywood
 
 Attach the motor mounting plates to the end of each arm with the hole facing out and away from the plywood
 
-![](![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mounting%20Brackets%20Attached.jpg))
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mounting%20Brackets%20Attached.jpg)
 
 ### Step 8:Attach the motor mounting brackets
 
@@ -89,15 +89,15 @@ Attach the motor to the bracket using the small screws. Note that each screw com
 
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
-### Step 9: Attach the sprocket
+### Step 10: Attach the sprocket
 Attach the sprocket using the set screw and the included Allen wrench. 
-
-[Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker isan option for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion over time. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening. It might be a good idea to wait until building the final version of the frame to add Loctite if you are going to.
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
+[Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is an option for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion over time. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening. It might be a good idea to wait until building the final version of the frame to add Loctite if you are going to.
 
-### Step 10: Attach Cup Hook to motor arm
+### Step 11: Attach Cup Hook to motor arm
+
 Attach 1 Cup Hook (found in the Small Hardware Bag) to the motor arm below and slightly to the right of the motor.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20top%20cup%20hook.jpg)
