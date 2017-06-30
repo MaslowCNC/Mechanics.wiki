@@ -84,8 +84,10 @@ Attach the motor brackets to the motor mounting plates in the upper corners usin
 
 ![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
 
+In the next set of steps, you will assemble the drive assembly on the left side of the Maslow. 
+
 ### Step 9: Attach the motor
-Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer. The two motors are identical.
+Attach the motor to the bracket using the small screws. Note that each screw comes with a compression washer. The two motors are identical. 
 
 ![attaching motor](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Motor.jpg)
 
@@ -145,10 +147,10 @@ Tie a small loop in each end of the stretchy string such that it can be hooked o
 ### Step 19: Place Pulley bottom cup hook
 The bungee will run over this pulley to tension the chain.
 
-![add cable pully](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
+![add cable pulley](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
 
 ### Step 20: Attach the Stretchy String at all points
-Hook both ends of the streachy string to the cup hook on the motor arm, then hook the dangling loop over the lower pully and onto the 'S' hook.
+Hook both ends of the streachy string to the cup hook on the motor arm, then hook the dangling loop over the lower pulley and onto the 'S' hook.
 
 The bungee is spread by hand in the pictures to make it more clear that it is doubled up.
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Top.jpg)
@@ -159,7 +161,7 @@ The bungee is spread by hand in the pictures to make it more clear that it is do
 
 ### Step 21: Repeat
 
-Repeat steps #7-#21 symmetrically on the right side of the machine.
+Repeat steps #7-#20 symmetrically on the right side of the machine.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Right%20Side%20Chain%20System.jpg)
 
