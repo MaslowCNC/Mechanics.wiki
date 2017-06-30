@@ -11,23 +11,13 @@ In Ground Control, click **Actions -> Ports**. Select your machine then click **
 
 ![connect](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Connect.JPG)
 
-### Step 4: Setup machine dimensions (video)
+### Step 4: Setup machine dimensions
 
-Maslow needs to have an accurate understanding of it's dimensions for the internal calculations to be able to accurately relate the motion of the motors to the routers movements. This [video](https://www.youtube.com/watch?v=VWqbb3J3UW8) will walk you through measuring your machine's dimensions, precisely measuring out the chain, and calibrating the motors. 
+Maslow needs to have an accurate understanding of it's dimensions for the internal calculations to be able to accurately relate the motion of the motors to the routers movements. To calibrate your machine's dimensions, click **Actions -> Calibrate Machine Dimensions** and then follow the on screen directions until your machine is calibrated.
 
-The first step is to open the machine settings and enter your machine's dimensions.
+{Picture of calibrate machine dimensions button}
 
-![settings](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Settings.JPG)
-
-We will test our calibration later on to make sure everything is correct.
-
-### Step 5: Calibrate chain lengths
-
-Maslow needs to know how long it's chains are when you first set it up. Rather than ask you to measure the chains directly which could be difficult, Maslow will measure it's own chains. To do this hook the first link of each chain on to the motor sprockets in the twelve o'clock position. Then click **Actions->Calibrate Chain Lengths**. 
-
-![hook chain on top](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Chains%20Setup.jpg)
-
-![calibrate chain lenths button](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Chain%20Lengths%20Menu.JPG)
+As part of the calibration process, the machine will cut a test shape. This test shape can be cut either on a piece of scrap wood, or on the frame of the machine itself.
 
 ### Step 6: Load second sheet of plywood to cut
 
@@ -35,35 +25,10 @@ Attach the second sheet of plywood to the frame, ready to cut. This can be done 
 
 ![Load plywood to cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Load%20Plywood%20To%20Cut.jpg)
 
-### Step 7: Attach Sled
-
-Attach the temporary sled to the chains using the large cotter pins. Clicking the 'Home' repeatedly in Ground Control will return the sled to the center of the plywood sheet.
-
-![sled hung](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Sled%20Hung.jpg)
-
-### Step 8: Calibrate motors
-
-Maslow needs to calibrate it's motors to the weight of your router and sled. It to start the automatic calibration process click **Actions -> Calibrate Motors**.
-
-![Calibrate motors ](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Calibrate%20Motors.JPG)
-
 ### Step 9: Download the g-code files
 
 Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and take a look at the files inside. Each file lists a bit size that it is meant to be cut with, this is because gcode takes into account the size of bit you are using to make sure parts are the correct size. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
-### Step 10: Check the calibration
-
-Before we start cutting parts, it's important to be sure that the calibration we did in Step 4 is correct. To do that we're going to cut a test shape with a known size, then measure it to make sure everything is correct. Open the **Test Shape** file in the gcode folder in Ground Control by clicking **Action -> Open File**. Our test shape is a 6 inch square, with a circle inside it. If you would like to use a different size bit for this step #11 can guide you through the process of generating gcode. It should look like this when you open it in Ground Control:
-
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Test%20Shape%20in%20GC.JPG)
-
-Next, cut the test shape. You can use a piece of scrap wood if you have one for this. You can start the cutting program by clicking the *Run* button.
-
-If when you cut your test part it does not come out perfectly square, we can use the information about how it is distorted to dial in the machine calibration. The most critical dimension is the **Distance Between Sled Mounting Points** measurement. If your test shape is tall and narrow, reduce the value entered for the distance between sled mounting points. If it is short and wide, increase the value and try again. It can help to take notes on which values you have tried. Repeat this process until your achieve a square, then we're ready to cut out the temporary sled.
-
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tuning%20Calibration.jpg)
-
-_Note: If you come back later and re-cut the test shape for calibration and you see distortion when previously you didn't, you may have slipped chain links (i.e. you have different number chain links between your sled and the motor shafts when sled is in center position). Before you adjust **Distance Between Sled Mounting Points**, re-run through the measuring of chain lengths step!_
 
 ### Step 10: Plan the layout
 
