@@ -72,13 +72,14 @@ Attach the two arm 2x4s to the complete sheet of plywood
 
 ![top bar mounted](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/top%20bar%20in%20place.jpg)
 
-### Step 7: Stand it up
-Stand the sheet of plywood vertically so that the 2x4 assembly is on top. This is much easier with the help of a second person.
+### Step 7: Attach motor mounting plates
 
-{insert photo of frame stood vertically}
+Attach the motor mounting plates to the end of each arm with the hole facing out and away from the plywood
+
+{insert photo of mounting plates attached}
 
 ### Step 7: Attach the motor bracket
-Attach the motor brackets to the 2x4s in the upper corners using the wood screws provided. The front of the bracket should be flush with and parallel to the 2x4.
+Attach the motor brackets to the motor mounting plates in the upper corners using the wood screws provided. The front of the bracket should be flush with and parallel to the 2x4.
 
 ![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
 
