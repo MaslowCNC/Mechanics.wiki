@@ -38,7 +38,7 @@ Cut three of the 10' 2x4s into the correct length segments. From your two 2x4s y
 | Leg Piece Type #2 |       2       |     134.6cm    |      53"     |
 | Leg Piece Type #3 |       2       |     45.75cm    |      18"     |
 | Leg Piece Type #4 |       2       |     15.25cm    |       6"     |
-|       Arm 2x4     |       2       |      100cm     |    39-3/8in" |
+|       Arm 2x4     |       2       |      100cm     |    39-3/8"   |
 
 None of these lengths is a critical dimension.
 The design does not rely on the ends of the cuts being perfectly square.
@@ -68,7 +68,7 @@ Cut two 14cm (5-1/2 in) squares from one of the sheets of plywood. Drill a hole 
 
 ### Step 6: Attach Arm 2x4s to plywood sheet
 
-Attach the two arm 2x4s to the complete sheet of plywood. The arms should extend beyond the plywood by about 50cm (20 inches) at an angle of 45 degrees.
+Attach the two 100cm (39-3/8 in) arm 2x4s to the complete sheet of plywood. The arms should extend beyond the plywood by about 50cm (20 inches) at an angle of 45 degrees.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Temp%20Arms%20Attached.jpg)
 
