@@ -1,3 +1,6 @@
+
+# Note: This page is being actively updated as part of the instructions re-write before shipping the non-beta kits. Please note that it is in flux at the moment
+
 We will now use the temporary frame and temporary sled to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
 ### Step 1: Reconnect electronics.
@@ -19,15 +22,17 @@ Maslow needs to have an accurate understanding of it's dimensions for the intern
 
 As part of the calibration process, the machine will cut a test shape. This test shape can be cut either on a piece of scrap wood, or on the frame of the machine itself.
 
+The machine's motions may be somewhat jerky when doing this process with the temporary sled. This is because the machine is expecting the weight of the finished sled (like picking up an empty soda can which you think is full).
+
 ### Step 6: Load second sheet of plywood to cut
 
 Attach the second sheet of plywood to the frame, ready to cut. This can be done with 'C' clamps or wood screws in the corners.
 
 ![Load plywood to cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Load%20Plywood%20To%20Cut.jpg)
 
-### Step 9: Download the g-code files
+### Step 9: Download the design files
 
-Download the Gcode files [here](https://github.com/MaslowCNC/Mechanics/blob/master/Gcode/All%20Gcode%20Files.zip). Unzip the folder and take a look at the files inside. Each file lists a bit size that it is meant to be cut with, this is because gcode takes into account the size of bit you are using to make sure parts are the correct size. If the size of bit you are using is not available, make a request for by filing an issue or posting in the forums and we will add it, or you can generate your own G-code using the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
+Download the design files for the frame of the machine from (https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip).
 
 
 ### Step 10: Plan the layout
