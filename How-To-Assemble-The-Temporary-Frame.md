@@ -1,6 +1,4 @@
 
-# Note: This page is being actively updated as part of the instructions re-write before shipping the non-beta kits. Please note that it is in flux at the moment
-
 # Why A Self Assembling Design
 
 One of the main goals of the Maslow project is to make a CNC router which is affordable, simple to use, and which can be built by anyone who is interested in building things. To keep the cost of shipping down, Maslow has to ship in a small box and get bigger when it arrives. To keep it accessible we couldn’t count on the person assembling the machine to have special skills or access to special tools. The solution is that Maslow relies on a few basic tools and the one tool we know you have which is Maslow itself. Maslow has to build itself.
