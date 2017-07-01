@@ -20,7 +20,7 @@ Buy two sheets of 3/4inch (18mm) plywood, two red bricks, and four 10 foot 2x4s.
 ![parts to buy](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/parts.jpg)
 
 ### Step 2: Collect Tools
-To assemble your machine you will need a Philips screwdriver, a saw capable of cutting a 2x4, a drill and drill bits, and a pair of pliers or a set of wrenches.
+To assemble your machine you will need a Phillips screwdriver, a saw capable of cutting a 2x4, a drill and drill bits, and a pair of pliers or a set of wrenches.
 
 If you have a drill, pilot holes for all of your screws is recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
 
@@ -150,7 +150,7 @@ The bungee will run over this pulley to tension the chain.
 ![add cable pulley](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Adding%20cable%20pully.jpg)
 
 ### Step 20: Attach the Stretchy String at all points
-Hook both ends of the streachy string to the cup hook on the motor arm, then hook the dangling loop over the lower pulley and onto the 'S' hook.
+Hook both ends of the stretchy string to the cup hook on the motor arm, then hook the dangling loop over the lower pulley and onto the 'S' hook.
 
 The bungee is spread by hand in the pictures to make it more clear that it is doubled up.
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Top.jpg)
