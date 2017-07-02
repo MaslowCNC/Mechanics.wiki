@@ -18,7 +18,7 @@ In Ground Control, click **Actions -> Ports**. Select your machine then click **
 
 Maslow needs to have an accurate understanding of it's dimensions for the internal calculations to be able to accurately relate the motion of the motors to the routers movements. To calibrate your machine's dimensions, click **Actions -> Calibrate Machine Dimensions** and then follow the on screen directions until your machine is calibrated.
 
-{Picture of calibrate machine dimensions button}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Calibrate%20Machine%20Dimensions%20Button.JPG)
 
 As part of the calibration process, the machine will cut a test shape. This test shape can be cut either on a piece of scrap wood, or on the frame of the machine itself.
 
@@ -28,7 +28,7 @@ The machine's motions may be somewhat jerky when doing this process with the tem
 
 Attach the second sheet of plywood to the frame, ready to cut. This can be done with 'C' clamps or wood screws in the corners.
 
-![Load plywood to cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Load%20Plywood%20To%20Cut.jpg)
+![Load plywood to cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Load%20Plywood%20To%20Cut.jpg)
 
 ### Step 9: Download the design files
 
