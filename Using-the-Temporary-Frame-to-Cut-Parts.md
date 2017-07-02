@@ -1,5 +1,4 @@
 
-# Note: This page is being actively updated as part of the instructions re-write before shipping the non-beta kits. Please note that it is in flux at the moment
 
 We will now use the temporary frame and temporary sled to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
