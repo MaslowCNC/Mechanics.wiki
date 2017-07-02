@@ -37,7 +37,7 @@ Cut along the inside of interior circle and along the outside of the blue line w
 ### Step 7: Attach the chain attachment brackets
 Attach the chain brackets using the bolts, washers, and lock-nuts in the hardware bag using the provided Allen wrench.
 
-_A combination `9/16"` wrench will make it easier to tighten the lock nuts, but you can get away with just pliers in a pinch._
+_A combination `9/16"` wrench (or `9/16"` socket wrench or adjustable wrench) will make it easier to tighten the lock nuts, but you can get away with just pliers in a pinch._
 
 ![brackets attached](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Brackets%20Attached.jpg)
 
