@@ -44,11 +44,11 @@ Note: The engraved numbers will be face down this time
 
 ### Step 6: Repeat
 
-Repeat steps 2-6 for the second leg. 
+Repeat steps 2-6 for the second leg. They are identical.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Second%20Leg%20Attached.jpg)
 
-### Step 8: Attach leg mounting points
+### Step 7: Attach leg mounting points
 
 Attach the two remaining 12.5cm (5in) leg piece #1 segments to the back of the 4x8 sheet of plywood using four wood screws each 55cm (21.5in) from each edge. 
 
@@ -56,7 +56,7 @@ The legs will ultimately rest on these mounting points.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Leg%20Attachment%20Points.jpg)
 
-### Step 9: Attach the legs
+### Step 8: Attach the legs
 
 This step requires two people. 
 
@@ -66,7 +66,7 @@ With the legs standing upright, lift the frame and set it on top. Then, using th
 
 ### Step 9: Construct arms
 
-Screw together the front and back section of each arm.
+Screw the plywood front and 2x4 back of each arm.
 
 Don't forget, one arm is the mirror image of the other.
 
@@ -74,7 +74,7 @@ Don't forget, one arm is the mirror image of the other.
 
 ### Step 10: Attach the motor plates
 
-Using the U-bolts, attach the motor mounting plates to the arms
+Attach the motor mounting plates to the arms by screwing through the plywood and into the 2x4. Use at least 6 screws in this step, this joint is under significant tension.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Motor%20Plates.jpg)
 
@@ -90,19 +90,24 @@ It is easier to attach the motors while they are low down than to attach them on
 
 Attach each of the arms by screwing through the backing of the machine and into the arm.
 
-Community note: Attaching these by screwing from the back of the machine through the arm and into the bed of the machine will hide the screw heads.
-
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Arms.jpg)
 
-### Step 13: Attach lower support
+### Step 13: Attach chain guide
+
+Attach the chain guide using one of the long screws provided and the nylon guide. Leave the screw loose enough that the nylon guide is free to rotate.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Adding%20Chain%20Guide.jpg)
+
+### Step 14: Attach lower support
 
 Attach the remaining 10 foot 2x4 to the legs below the main work area using the long wood screws provided. Drilling pilot holes is a good idea if you have a drill.
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Bottom%20Board.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Arms.jpg)
 
-### Step 14: Place chains
 
-Remove the cotter rings from the ends of each chain. Attach the chains to the motor mounting plates using the large cotter pins, then sting the chain over the motor sprockets.
+### Step 15: Place chains
+
+Attach the chains to the motor mounting plates using the cotter pins, then sting the chain over the motor sprockets.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Add%20Chain.jpg)
 
@@ -118,28 +123,21 @@ Reconnect the machine's electronics. You can review the instructions to assemble
 
 ### Step 17: Round over sled edges
 
-Round over the edges of the sled using either a [round over router bit](http://www.woodmagazine.com/woodworking-tips/techniques/routing/round-over-bits-basics), or any other method you would like.
+Round over the edges of the sled using either a [round over router bit](http://www.woodmagazine.com/woodworking-tips/techniques/routing/round-over-bits-basics), or sand paper.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Round%20Over%20Sled%20Edge.jpg)
 
 ### Step 18: Attach sled hardware
 
-Attach the hardware to the sled using the provided bolts and nuts. The bricks are held in place with the two long bolts, while the chain brackets will function identically to on the temporary sled.
+Attach the hardware to the sled using the provided bolts and nuts. The bricks are held in place with the two long bolts each and the wooden brick holders, while the chain brackets will function identically to on the temporary sled.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Hardware.jpg)
 
-### Step 19:  Attach the router
-
-Attach your router to the sled by replacing the router base-plate with the sled.
-
-### Step 20: Attach bricks
-
-Attach the bricks by using the four long bolts and the wooden brick holders to keep them in place.
-
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Bricks.jpg)
 
 ### You now have a complete machine! It's time to build something amazing!
 
 Before you start building, be sure to review the [Safety Guide](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First).
 
 If you have a z-axis that you are ready to install, you can find instructions to help with that [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
