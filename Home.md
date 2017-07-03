@@ -14,3 +14,5 @@ Notable pages you might be interested in:
 [Software Wiki page](https://github.com/MaslowCNC/GroundControl/wiki)
 
 [Firmware Wiki page](https://github.com/MaslowCNC/Firmware/wiki)
+
+[Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
