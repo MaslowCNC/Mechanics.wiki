@@ -1,27 +1,17 @@
 Now that we've got all the parts cut, we're ready to take apart the temporary frame and build the final machine!
 
-**(These instructions are in progress, your feedback about what we can do to make them better is more than welcome)**
-
 ### Step 1: Dissemble the temporary frame
 
 Disassemble the temporary frame. Keep all of the parts, we will need them again. Sort the parts in an organized manner so that nothing is lost.
 
-### Step 2: Cut leg piece #1
+### Step 2: Collect the leg parts
 
-As I was going through this process I realized that it's easier if leg piece #1 is actually cut into two pieces as shown below. I will go back and rework the directions from the beginning as soon as possible.
-
-If you have already cut the leg pieces, cut leg piece #1 into one 12.5cm (5 in) section, and one remainder section which will be leg piece #6.
-
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Cut%20Part%20%231.jpg)
-
-### Step 3: Collect the leg parts
-
-Collect each of the five lengths of 2x4, and each of the five angle braces that you cut in the last step. You should have two of each length of 2x4 and four of each shape of angle bracket.
+Collect each of the three lengths of 2x4, and each of the three angle braces that you cut in the last step. You should have two of each length of 2x4 and four of each shape of angle bracket.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Gather%20Parts.jpg)
 
 
-### Step 4: Lay out the 2x4 sections
+### Step 3: Lay out the 2x4 sections
 
 Lay out the 2x4 sections in the way that they will go together which will be like this:
 
@@ -34,31 +24,33 @@ In case you didn't label them, here are the lengths of each part:
 ![2x4 lengths](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/How%20to%20cut%20up%202x4.JPG)
 
 
-### Step 5: Attach the braces
+### Step 4: Attach the braces
 
 Attach each brace with four of the short wood screws provided. It is a good idea to drill pilot holes for these screws if you have access to a drill.
 
-Note, you may want to use your remaining 10' 2x4 to check that everything lines up. Leg piece #1 does not attach in this step.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Place%20Cut%20Parts.jpg)
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Screw%20Together.jpg)
-
-### Step 6: Flip and repeat
+### Step 5: Flip and repeat
 
 Flip the leg over, and attach the braces on the back side
 
+Note: The engraved numbers will be face down this time
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Parts%20Face%20Down.jpg)
+
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/All%20Parts%20Of%20Leg%20Attached.jpg)
 
-### Step 7: Repeat
+### Step 6: Repeat
 
-Repeat steps 2-5 for the second leg. It can help to build the second on on top of the first one to insure that they are the same.
+Repeat steps 2-6 for the second leg. 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Second%20Leg%20Attached.jpg)
 
 ### Step 8: Attach leg mounting points
 
-Attach the two remaining 12.5cm (5in) leg piece #1 segments to the back of the 4x8 sheet of plywood using four wood screws each 55cm (21.5in) from each end. 
+Attach the two remaining 12.5cm (5in) leg piece #1 segments to the back of the 4x8 sheet of plywood using four wood screws each 55cm (21.5in) from each edge. 
 
 The legs will ultimately rest on these mounting points.
 
