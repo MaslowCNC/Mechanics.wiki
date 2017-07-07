@@ -8,7 +8,7 @@ The z-axis includes one gearbox/motor/encoder unit with offset output shaft, one
 
 ### Step 2: Remove the router adjustment knob
 
-Remove the adjustment knob from your router. On the Ridgid R2200 this is done by removing a torx screw hidden in the recess on the top of the knob
+Remove the adjustment knob from your router. On the Ridgid R2200 this is done by removing a T10 torx screw hidden in the recess on the top of the knob
 
 Save this knob in case you want to restore you router to manual control 
 
