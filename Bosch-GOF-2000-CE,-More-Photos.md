@@ -3,7 +3,7 @@
 
 
 
-#####Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
+###Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
 ![](https://dl.dropboxusercontent.com/s/f0nhdxajssb0e3f/lock-depth-stop.jpg)
 
 The knob on the shaft is "press-fit". It took a 6mm steel rod and hammering to get it off.
