@@ -16,7 +16,7 @@
 | Dust collector (y/n)          |     Yes       |
 
 ![](https://dl.dropboxusercontent.com/s/oob02zhsb7ec6oq/GOF2000CE.jpg)
-More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/More-Photos)
+More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-GOF-2000-CE,-More-Photos)
 
 Z-Axis depth	60-65 mm
 Weight 		6 KG
