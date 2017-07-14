@@ -19,7 +19,6 @@ MaslowCNC partially 'makes itself': using a temporary frame and sled and the ins
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
 
 
-
 Notable pages you might be interested in:
 
 ### Mechanics:
@@ -28,3 +27,4 @@ Notable pages you might be interested in:
 * [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
+* [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
