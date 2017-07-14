@@ -1,6 +1,6 @@
 **MaslowCNC:**
 [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 The Z-axis is an optional accessory which will automatically adjust the depth of your router for you. Because each router is different, the process may be slightly different. 
 
