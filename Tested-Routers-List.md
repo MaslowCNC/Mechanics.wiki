@@ -1,3 +1,8 @@
+MaslowCNC:
+[Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
+
  A collection of routers tested and recommended by the community.
 
  Each router should include the following information:
