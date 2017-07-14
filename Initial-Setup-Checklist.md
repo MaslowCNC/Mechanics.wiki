@@ -1,4 +1,4 @@
-A list of necessary tools and supplies for assembly of the MaslowCNC that are not included in the shipped kit. Optional tools and equipment as identified by the community are included in _italics_. 
+A list of necessary tools and supplies for assembly of the MaslowCNC not included in the shipped kit. Optional tools and equipment as identified by the community are included in _italics_. 
 
 ## **Miscellaneous Materials**
 * A router (recommended in the USA: RIDGID 2 HP 1/2 in. Corded Fixed Base Router, model R2200.) See: [Tested Routers List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
