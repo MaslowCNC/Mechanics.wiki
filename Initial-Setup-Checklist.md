@@ -13,12 +13,12 @@ When preparing to take order of your MaslowCNC you'll want to make sure you have
 * Safety instructions: https://github.com/MaslowCNC/Mechanics/wiki/Safety-First
 * Extension cord(s) that will reach from your router table to your wall outlet
 
-**## Frame Materials**
+## **Frame Materials**
 * ¾” (18mm) 4’x8’ plywood: qty. 2
 * Red bricks: qty. 2
 * 2x4 10’ long: qty. 4
 
-**## Frame and Production Tools**
+## **Frame and Production Tools**
 * Phillips screwdriver
 * Saw (for cutting 2x4s)
 * Drill
