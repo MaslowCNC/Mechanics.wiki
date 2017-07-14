@@ -6,7 +6,7 @@
  A collection of routers tested by the community:
 
 Recommended:
-* [Ridgid R22002](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002)
+* [Ridgid R22002](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) 
 * [AEG MF 1400 KE](https://github.com/MaslowCNC/Mechanics/wiki/AEG-MF-1400-KE) (European rebrand of Ridgid R22002)
   
 Tested but found to be difficult:
