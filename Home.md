@@ -2,9 +2,9 @@
 | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 Welcome to the Mechanics wiki!
-This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC.
+This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC. This includes building the temporary and permanent frames, hardware considerations, and anything related to an operational MaslowCNC machine. 
 
-### Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
+### Please Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
 
 ### [Initial Setup Checklist](https://github.com/MaslowCNC/Mechanics/wiki/Initial-Setup-Checklist)
 
