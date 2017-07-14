@@ -1,5 +1,5 @@
 **MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 A list of necessary tools and supplies for assembly of the MaslowCNC not included in the shipped kit. Optional tools and equipment as identified by the community are included in _italics_. 
 
