@@ -1,5 +1,5 @@
 **MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 
 Now that we have a temporary frame for the machine, we need to build a temporary sled to hold our router. This sled needs only work well enough to be used to cut the real sled, in the same way that the temporary frame will soon replace itself with the final frame.
