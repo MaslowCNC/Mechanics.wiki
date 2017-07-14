@@ -1,5 +1,6 @@
-# Welcome to the Mechanics wiki!
-
+Other MaslowCNC Wiki Topics:
+[Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Software](https://github.com/MaslowCNC/GroundControl/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+Welcome to the Mechanics wiki!
 This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC.
 
 ### Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
@@ -26,8 +27,3 @@ Notable pages you might be interested in:
 * [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
-
-Other Topics:
-* [Electronics](https://github.com/MaslowCNC/Electronics/wiki)
-* [Software](https://github.com/MaslowCNC/GroundControl/wiki)
-* [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
