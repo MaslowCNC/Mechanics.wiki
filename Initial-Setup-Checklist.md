@@ -1,7 +1,7 @@
 When preparing to take order of your MaslowCNC you'll want to make sure you have all the tools and supplies needed for assembly and production. This is a running list of needed supplies/tools, along with recommended optional equipment as identified by the MaslowCNC community. 
 
 ## **Miscellaneous Materials**
-* A router (recommended in the USA: RIDGID 2 HP 1/2 in. Corded Fixed Base Router. Model R2200)
+* A router (recommended in the USA: RIDGID 2 HP 1/2 in. Corded Fixed Base Router, model R2200. See here: http://www.homedepot.com/p/RIDGID-2-HP-1-2-in-Corded-Fixed-Base-Router-R22002/202739521 )
 * Router Bits (recommended starter spiral up bit: http://www.homedepot.com/p/Diablo-1-4-in-Up-Spiral-Router-Bit-DR75101/204073552 )
 * C-Clamps or wood screws (for holding the plywood you’re cutting to the frame)
 * Sandpaper or rounding bit (for smoothing cut pieces) 
