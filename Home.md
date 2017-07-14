@@ -1,6 +1,6 @@
 # Welcome to the Mechanics wiki!
 
-This is a place meant to serve as a repository for information about the mechanics of the Maslow CNC.
+This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC.
 
 ### Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
 
@@ -24,7 +24,7 @@ Notable pages you might be interested in:
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 * [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
-* [Parts Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Parts-Vendors)
+* [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 
 Other Topics:
