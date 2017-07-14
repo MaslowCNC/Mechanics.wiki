@@ -10,7 +10,7 @@ When preparing to take order of your MaslowCNC you'll want to make sure you have
 * Safety glasses
 * Earplugs
 * Well-fitting work gloves
-* (Safety instructions)[https://github.com/MaslowCNC/Mechanics/wiki/Safety-First]
+* [Safety Instructions](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
 * Extension cord(s) that will reach from your router table to your wall outlet
 
 ## **Frame Materials**
