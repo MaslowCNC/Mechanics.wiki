@@ -1,3 +1,6 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
 Now that we've got all the parts cut, we're ready to take apart the temporary frame and build the final machine!
 
 ### Step 1: Dissemble the temporary frame
