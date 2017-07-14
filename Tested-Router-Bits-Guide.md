@@ -1,3 +1,8 @@
+MaslowCNC:
+[Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
+
 # Router Bits
 
 There are an almost limitless number of bits you can use with your router. Bits come an in all sizes, shapes and materials making the router an incredibly versatile tool. It also means choosing the right bit to start with can be a little bit intimidating. This page is a place to share which bits we love, which ones to avoid, and how to use them best.
