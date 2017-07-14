@@ -1,18 +1,33 @@
-Welcome to the Mechanics wiki!
+# Welcome to the Mechanics wiki!
 
-This is a place meant to serve as a repository for information about the mechanics of the Maslow CNC. The forums provide a good place to chat and swap ideas, but as the conversation moves on information can be lost. The role of the wiki is to provide a place to preserve information which can be of use to future CNC builders.
+This is a place meant to serve as a repository for information about the mechanics of the Maslow CNC.
 
+### Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
+
+### [Initial Setup Checklist](https://github.com/MaslowCNC/Mechanics/wiki/Initial-Setup-Checklist)
+
+### Initial Assembly Instructions: 
+MaslowCNC partially 'makes itself': using a temporary frame and sled and the instructions below, one is able to manufacture the final frame and sled. [Modifications](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs) for whatever your purposes might be can take place in the final construction, but this initial frame construction is recommended to get you started.
+ * [Temporary Sled](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
+ * [Temporary Frame](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
+ * [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
+
+### Final Assembly Instructions: 
+ * [Frame Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
+ * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
 
 
 
 Notable pages you might be interested in:
 
-[List of community tested routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+### Mechanics:
+* [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
+* [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+* [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
+* [Parts Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Parts-Vendors)
+* [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 
-[Electronics Wiki page](https://github.com/MaslowCNC/Electronics/wiki)
-
-[Software Wiki page](https://github.com/MaslowCNC/GroundControl/wiki)
-
-[Firmware Wiki page](https://github.com/MaslowCNC/Firmware/wiki)
-
-[Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
+Other Topics:
+* [Electronics](https://github.com/MaslowCNC/Electronics/wiki)
+* [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+* [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
