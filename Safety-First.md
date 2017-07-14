@@ -1,6 +1,7 @@
-MaslowCNC Wiki Topics:
+MaslowCNC:
 [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
 
 Safety is important. Working with power tools like Maslow to build things can be dangerous. Here are some steps you can take to be safe.
 
