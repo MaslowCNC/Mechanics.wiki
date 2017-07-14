@@ -12,7 +12,6 @@ The following vendors have been found to have parts that are useful to the Maslo
 * [Tools for carrying large plywood sheets](https://granworks.com/which-panel-carrier-is-best/).  
 * a Quick Change Router Collet: [Musclechuck](http://www.musclechuck.com/)
 * a source for bits: [BitsBits](https://bitsbits.com/)
-* [Composite nails](https://ancofastenersales.com/product/raptor-f15/), for securing workpieces.  Won't damage the bit if it hits them.  <>
-
+* [Composite nails](https://ancofastenersales.com/product/raptor-f15/), for securing workpieces.  Won't damage the bit if it hits them.
 
 ## Alternative Parts Sources: 
