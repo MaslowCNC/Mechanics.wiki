@@ -1,3 +1,8 @@
+**MaslowCNC:**
+[Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
+
 #####Choosing a router, this is what you are looking for. The depth-stop can be locked so turning the spindle moves the router up and down.
 ![](https://dl.dropboxusercontent.com/s/f0nhdxajssb0e3f/lock-depth-stop.jpg)
 
