@@ -8,8 +8,8 @@ This is a place meant to serve as a repository for information about the Mechani
 
 ### [Initial Setup Checklist](https://github.com/MaslowCNC/Mechanics/wiki/Initial-Setup-Checklist)
 
-### Initial Assembly Instructions: 
-MaslowCNC partially 'makes itself': using a temporary frame and sled and the instructions below, one is able to manufacture the final frame and sled. [Modifications](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs) for whatever your purposes might be can take place in the final construction, but this initial frame construction is recommended to get you started.
+### Assembly Instructions: 
+MaslowCNC partially 'makes itself' using a temporary frame and sled and the instructions below, one is able to manufacture the final frame and sled. This initial frame construction is recommended to get you started.
  * [Temporary Sled](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
  * [Temporary Frame](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
  * [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
