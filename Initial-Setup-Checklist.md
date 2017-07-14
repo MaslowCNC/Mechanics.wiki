@@ -1,10 +1,10 @@
-When preparing to take order of your MaslowCNC you'll want to make sure you have all the tools and supplies needed for assembly and production. This is a running list of needed supplies/tools, along with recommended optional equipment as identified by the MaslowCNC community. 
+A list of necessary tools and supplies for assembly of the MaslowCNC that are not included in the shipped kit. Optional tools and equipment as identified by the community are included in _italics_. 
 
 ## **Miscellaneous Materials**
 * A router (recommended in the USA: RIDGID 2 HP 1/2 in. Corded Fixed Base Router, model R2200.) See: [Tested Routers List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 * Router Bits (recommended starter spiral up bit) See: [Tested Bits List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 * C-Clamps or wood screws (for holding the plywood you’re cutting to the frame)
-* Sandpaper or rounding bit (for smoothing cut pieces) 
+* _Sandpaper or rounding bit (for smoothing cut pieces)_ 
 * USB cable long enough to keep your computer away from the cutting surface and from dust
 * [Assembly instructions](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
 * Safety glasses
@@ -22,10 +22,10 @@ When preparing to take order of your MaslowCNC you'll want to make sure you have
 * Phillips screwdriver
 * Saw (for cutting 2x4s)
 * Drill
-* Mixed sized drill bits _(recommended sizes are currently not identified)_
+* Mixed sized drill bits (recommended sizes are currently not identified)
 * Crescent wrench, or pliers, or a set of wrenches
-* Oscillating tool (example: http://www.homedepot.com/p/RIDGID-JobMax-4-Amp-Multi-Tool-with-Tool-Free-Head-R28602/206824272) or a tool suitable for cutting tabs away from router cut pieces.
+* _Oscillating tool (example: http://www.homedepot.com/p/RIDGID-JobMax-4-Amp-Multi-Tool-with-Tool-Free-Head-R28602/206824272) or a tool suitable for cutting tabs away from router cut pieces._
 
 ## **Optional Additions**
-* Sacrificial 4x8’ sheet material to place over frame (for example, MDF, particle board, etc.)
-* 1 ½” (outer diameter) flexible hose (8-12’ long) for dust collection into a wet/dry vac (this assumes you’re using a Rigid r2200 series router)
+* _Sacrificial 4x8’ sheet material to place over frame (for example, MDF, particle board, etc.)_
+* _1 ½” (outer diameter) flexible hose (8-12’ long) for dust collection into a wet/dry vac (this assumes you’re using a Rigid r2200 series router)_
