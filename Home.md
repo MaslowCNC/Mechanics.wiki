@@ -1,5 +1,5 @@
 **MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 Welcome to the Mechanics wiki!
 This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC.
