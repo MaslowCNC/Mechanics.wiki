@@ -1,3 +1,7 @@
+**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+
+
 # MaslowCNC: Replacement, Alternate, Optional and other Useful Parts
 
 The following vendors have been found to have parts that are useful to the Maslow community in retail quantities. 
