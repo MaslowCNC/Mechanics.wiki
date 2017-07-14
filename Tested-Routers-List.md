@@ -30,17 +30,17 @@ Pros/Cons, General comments
 | Illuminated (y/n)             |     Yes       |
 | Dust collector (y/n)          |     Yes       |
 
-#####**Pros**: Easy to find in United States, Used by dev team so well supported
-#####**Cons**: Slightly expensive. Hard to find outside United States. There is a big hole in the dust collection part which lets dust out.
-#####**General comments**: I've been using mine for about 6 months without any major complaints. It stays cool even on long cuts (6+ hrs). I like the illuminated cutting area.
+### **Pros**: 
+Easy to find in United States, Used by dev team so well supported
+### **Cons**: 
+Slightly expensive. Hard to find outside United States. There is a big hole in the dust collection part which lets dust out.
+### **General comments**: 
+I've been using mine for about 6 months without any major complaints. It stays cool even on long cuts (6+ hrs). I like the illuminated cutting area.
   
  
   
 ***  
 ## Bosch GOF 2000 CE
-#####By GeroBH
-#####! This router is being beta-tested since 14th April 2017 on the Maslow !
-#####I am NOT recommending this router, it was what I could find.
 
 | Feature                       | Value         |
 | ------------------------------|:-------------:|
@@ -54,18 +54,23 @@ Pros/Cons, General comments
 | Dust collector (y/n)          |     Yes       |
 
 ![](https://dl.dropboxusercontent.com/s/oob02zhsb7ec6oq/GOF2000CE.jpg)
+More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/More-Photos)
 
 Z-Axis depth	60-65 mm
 Weight 		6 KG
 Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
 2000 W		2.682044 hp			2.680965 hp
 
-#####Pro: Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/. After 5 hours it is still cool.  
-#####Con: Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle. It is high, so a modification of the Z-Axis mount is required.
+[Bosch Professional](http://www.bosch-professional.com/za/en/router-gof-2000-ce-131483-0601619703.html)
 
-More photos can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/More-Photos)
+### Pro: 
+Since this is the only router I could find with a chance for Z-Axis, it is my No1 choice :-/. After 5 hours it is still cool.  
+### Con: 
+Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle. It is high, so a modification of the Z-Axis mount is required.
+### General Comments:
+By GeroBH ! This router is being beta-tested since 14th April 2017 on the Maslow ! I am NOT recommending this router, it was what I could find.
 
-Web details: http://www.bosch-professional.com/za/en/router-gof-2000-ce-131483-0601619703.html
+
   
   
 ***  
@@ -86,9 +91,10 @@ Web details: http://www.bosch-professional.com/za/en/router-gof-2000-ce-131483-0
 | Dust collector (y/n)          |     Yes       |
 
 
-#####Pros: Available in EU. Comes with additional plunge base. Exactly the same specs as the Ridgid R2200 just rebranded. Used by dev team so well supported
-
-#####Cons: Slightly expensive as it comes from the same assembly line as the R2200
-
-#####General comments*: www.aeg-powertools.eu/…/mf-1400-ke , Cheapest option so far: www.rotopino.de/
+### Pros: 
+Available in EU. Comes with additional plunge base. Exactly the same specs as the Ridgid R2200 just rebranded. Used by dev team so well supported
+### Cons: 
+Slightly expensive as it comes from the same assembly line as the R2200
+### General comments: 
+www.aeg-powertools.eu/…/mf-1400-ke , Cheapest option so far: www.rotopino.de/
   
