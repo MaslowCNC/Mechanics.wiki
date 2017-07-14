@@ -1,3 +1,6 @@
+**MaslowCNC:**
+[Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| [Ground Control](https://github.com/MaslowCNC/GroundControl/wiki) | **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
 
 
 We will now use the temporary frame and temporary sled to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
