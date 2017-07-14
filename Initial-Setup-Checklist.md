@@ -6,7 +6,7 @@ A list of necessary tools and supplies for assembly of the MaslowCNC not include
 * C-Clamps or wood screws (for holding the plywood you’re cutting to the frame)
 * _Sandpaper or rounding bit (for smoothing cut pieces)_ 
 * USB cable long enough to keep your computer away from the cutting surface and from dust
-* [Assembly instructions](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
+* [Assembly instructions](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 * Safety glasses
 * Earplugs
 * Well-fitting work gloves
