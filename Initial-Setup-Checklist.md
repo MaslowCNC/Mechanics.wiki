@@ -16,7 +16,7 @@ When preparing to take order of your MaslowCNC you'll want to make sure you have
 ## **Frame Materials**
 * ¾” (18mm) 4’x8’ plywood: qty. 2
 * Red bricks: qty. 2
-* 2x4 10’ long: qty. 4
+* 2x4 by 10’ long: qty. 4
 
 ## **Frame and Production Tools**
 * Phillips screwdriver
