@@ -1,5 +1,6 @@
-**MaslowCNC:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)
+**MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
+
 
 
 This page will showcase alternative frame designs from beta testers. 
