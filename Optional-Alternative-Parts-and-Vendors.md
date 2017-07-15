@@ -1,6 +1,5 @@
-**MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
-| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
-
+**[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 # MaslowCNC: Replacement, Alternate, Optional and other Useful Parts
 
@@ -17,4 +16,3 @@ The following vendors have been found to have parts that are useful to the Maslo
 * a Quick Change Router Collet: [Musclechuck](http://www.musclechuck.com/)
 * a source for bits: [BitsBits](https://bitsbits.com/)
 * [Composite nails](https://ancofastenersales.com/product/raptor-f15/), for securing workpieces.  Won't damage the bit if it hits them.
-
