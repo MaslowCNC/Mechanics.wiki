@@ -11,7 +11,7 @@ The following vendors have been found to have parts that are useful to the Maslo
 
 ## Replacement Parts:
 * [Replacement parts](http://www.ereplacementparts.com/ridgid-r2200-heavy-duty-2hp-router-combo-kit-parts-c-7929_8182_167782.html) for the Ridgid R2200 router
-* [DIY Kit Equivalent Parts](https://github.com/MaslowCNC/Mechanics/wiki/DIY-Kit-Equivalent-Parts)
+* [DIY Kit Equivalent Parts](https://github.com/MaslowCNC/Mechanics/wiki/DIY-Kit-Equivalent-Parts) List
 ## Complimentary Parts: 
 * [Tools for carrying large plywood sheets](https://granworks.com/which-panel-carrier-is-best/).  
 * a Quick Change Router Collet: [Musclechuck](http://www.musclechuck.com/)
