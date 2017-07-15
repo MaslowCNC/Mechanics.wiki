@@ -17,11 +17,14 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
  * [Electronics Setup](https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup)
  * [Firmware Setup](https://github.com/MaslowCNC/Firmware/wiki/Firmware-Setup)
  * [Install GroundConrtol](https://github.com/MaslowCNC/GroundControl/wiki/How-to-Install-Ground-Control)
+ * First Calibration
  * [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
 
 ### Final Assembly Instructions: 
  * [Frame Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
+ * X+Y+Z Calibration
+
 
 
 Notable pages you might be interested in:
