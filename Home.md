@@ -32,14 +32,9 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [Tool Change/Z-Adjustment]
 * [Spoilboard Considerations]
 ---
-### Firmware:
-### Electronics:
-### Mechanics:
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 * [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
-### Software:
-### Community Garden:
