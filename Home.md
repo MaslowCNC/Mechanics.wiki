@@ -26,7 +26,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
  * [X+Y+Z Calibration]
 
-### Common Operation Procedures 
+### Common Operation Procedures:
 * [Power-Up Calibration]
 * [Stop-Restart Calibration]
 * [Tool Change/Z-Adjustment]
