@@ -29,6 +29,10 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 
 Notable pages you might be interested in:
 
+### Firmware:
+
+### Electronics:
+
 ### Mechanics:
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
@@ -36,3 +40,8 @@ Notable pages you might be interested in:
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
+
+### Software:
+
+### Community Garden:
+
