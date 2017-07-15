@@ -1,5 +1,5 @@
-
-
+**MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 The Following is a list of equivalent hardware parts, and fasteners to those included in the [MaslowCNC Kit](https://www.maslowcnc.com/store).
 
