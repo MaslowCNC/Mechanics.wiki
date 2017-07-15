@@ -75,7 +75,7 @@ Attach the two 100cm (39-3/8 in) arm 2x4s to the complete sheet of plywood. The 
 
 ### Step 7: Attach motor mounting plates
 
-Attach the motor mounting plates to the end of each arm with the hole facing out and away from the plywood
+Attach the motor mounting plates to the end of each arm with the hole facing out and away from the plywood.  Note in the picture below the 4x8 foot sheet of plywood is screwed to the left most visible plane of the 2x4 so the mounting plate overhangs this plywood sheet.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mounting%20Brackets%20Attached.jpg)
 
