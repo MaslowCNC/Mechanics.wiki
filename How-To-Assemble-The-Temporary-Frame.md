@@ -81,7 +81,7 @@ Attach the motor mounting plates to the end of each arm with the hole facing out
 
 ### Step 8:Attach the motor mounting brackets
 
-Attach the motor brackets to the motor mounting plates in the upper corners using the wood screws provided. The front of the bracket should be parallel to the 2x4.
+Attach the motor brackets to the motor mounting plates in the upper corners using the wood screws provided (screws will pass through the back of the plywood, but that is fine). The front of the bracket should be parallel to the 2x4.
 
 ![Bracket installed](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/bracket%20installed.jpg)
 
