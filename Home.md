@@ -5,8 +5,9 @@
 Welcome to the Mechanics wiki!
 This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC. This includes building the temporary and permanent frames, hardware considerations, and anything related to an operational MaslowCNC machine. 
 
+---
 ### Please Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
-
+---
 ### [Initial Setup Checklist](https://github.com/MaslowCNC/Mechanics/wiki/Initial-Setup-Checklist)
 
 ### MaslowCNC Assembly Instructions: 
@@ -24,9 +25,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
  * [Frame Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
  * X+Y+Z Calibration
-
-
-
+---
 Notable pages you might be interested in:
 
 ### Firmware:
@@ -44,4 +43,3 @@ Notable pages you might be interested in:
 ### Software:
 
 ### Community Garden:
-
