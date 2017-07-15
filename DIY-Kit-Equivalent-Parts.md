@@ -1,0 +1,22 @@
+**MaslowCNC Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| **Mechanics** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
+
+The Following is a list of hardware parts and fasteners equivalent to those included in the [MaslowCNC Kit](https://www.maslowcnc.com/store).
+
+
+| Part Name          | Notes          | PartNumber | Source        | QTY  |
+| -------------------|:--------------:|:----------:|:-------------:|:----:|
+| Cup Hook||9585T1|McMaster|8| 
+| 1.5mm Pully||3083T14|McMaster|6|
+| S-hooks||9381T23|McMaster|2|
+| Idler Sprocket||6663K11|McMaster|2|
+| Drive Sprocket||2737T2|McMaster|2|
+| Motor/Gearbox/Encoder|(291:1 reduction gearbox with worm gear to prevent back driving motor, 30kg/cm torque, 20 rpm, 12 volts)|||2|
+| Motor Mount||||2|
+| 2.5"x3" U-Bolt||3201T35|McMaster|2|
+| Chain Bracket||||2|
+| Chain Bracket Bolt||||2|
+| Cotter Pin||98335A069|McMaster|4|
+| Wood Screw|||25|
+| Stretchy Tensioning Cord||8858T5|McMaster|3 Meters|
+|#25 Roller Chain||6261K171|McMaster|2|
