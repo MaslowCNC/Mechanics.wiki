@@ -18,20 +18,22 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
  * [Electronics Setup](https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup)
  * [Firmware Setup](https://github.com/MaslowCNC/Firmware/wiki/Firmware-Setup)
  * [Install GroundConrtol](https://github.com/MaslowCNC/GroundControl/wiki/How-to-Install-Ground-Control)
- * First Calibration
+ * [First Calibration]
  * [Using the Temporary Frame to Cut Parts](https://github.com/MaslowCNC/Mechanics/wiki/Using-the-Temporary-Frame-to-Cut-Parts)
 
 ### Final Assembly Instructions: 
  * [Frame Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame)
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
- * X+Y+Z Calibration
+ * [X+Y+Z Calibration]
+
+### Common Operation Procedures 
+* [Power-Up Calibration]
+* [Stop-Restart Calibration]
+* [Tool Change/Z-Adjustment]
+* [Spoilboard Considerations]
 ---
-Notable pages you might be interested in:
-
 ### Firmware:
-
 ### Electronics:
-
 ### Mechanics:
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
@@ -39,7 +41,5 @@ Notable pages you might be interested in:
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
-
 ### Software:
-
 ### Community Garden:
