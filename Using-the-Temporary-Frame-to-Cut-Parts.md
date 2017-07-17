@@ -50,6 +50,15 @@ You can plan to place your parts any way you would like, but I'm going to place 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/All%20Parts%20Laid%20Out.JPG)
 
+**Notes about cutting the parts**
+* The machine is more accurate and stable around the center of the work space.  
+* The temporary sled means the machine is less accurate than the final version.
+* You might be well served to split the process up so that you can cut the most number of parts near the center
+* The cutting process can take a long time potentially hours to do all the parts
+* The engraving of the numbers isn't necessary, you can save a lot of time by skipping them
+* It would be nice to suggest some feeds and speeds here:
+* * I did okay with .25 step down, 30 inches per minute, and 12,000 rpm
+
 ### Step 8: Generate g-code
 
 Next, we need to generate g-code to let us cut the parts for the rest of the machine. We are going to generate gcode for our parts using the website www.MakerCAM.com and the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip). You can find a complete walk through for how to generate gcode for each part [here](https://github.com/MaslowCNC/GroundControl/wiki/Generating-G-Code-Using-www.MakerCAM.com)
