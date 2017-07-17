@@ -18,7 +18,7 @@
   As with any machine, it's important that MaslowCNC has enough clearance for proper operation. This is especially important when cutting near the edges of the work surface. It's possible that some fractional portion of the [Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) will hang off the work 
   
 ---
-### Frame Level. 
+### Frame Level 
   
   The MaslowCNC relies on Gravity to help maintain its accuracy. Please ensure that your Frame is level by checking it with a builder's 'bubble' level across its entire length. 
   
