@@ -6,7 +6,7 @@
 We will now use the temporary frame and temporary sled to cut the parts for the larger final frame. In the process we will learn the basics of how to setup and operate the machine.
 
 ### Step 1: Reconnect electronics.
-If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.
+If you unplugged your motors to install them on the frame, plug them in again now. Additionally, plug the USB back into your computer.  _Remember_ Port 3 is the left motor and Port 1 is the right motor when facing the machine.
 
 ### Step 2: Open Ground Control.
 Launch the Ground Control program
@@ -19,6 +19,11 @@ In Ground Control, click **Actions -> Ports**. Select your machine then click **
 ### Step 4: Setup machine dimensions
 
 Maslow needs to have an accurate understanding of it's dimensions for the internal calculations to be able to accurately relate the motion of the motors to the routers movements. To calibrate your machine's dimensions, click **Actions -> Calibrate Machine Dimensions** and then follow the on screen directions until your machine is calibrated.
+
+**A few notes about the calibration process**
+* the calibration process can easily take more than 30 minutes of your time.
+* without the weight of the sled the motors will move in a rather jerky fashion during this process
+* when using the buttons to rotate the sprocket to the 12 o-clock position, each 1 degree movement is very small, with all of the jerkiness of the motors it may seem like nothing is happening, but rest assured it is.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Calibrate%20Machine%20Dimensions%20Button.JPG)
 
