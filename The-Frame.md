@@ -1,0 +1,43 @@
+**[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
+| **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
+
+## The Frame
+
+  This page explains some aspects and issues in building and maintaining the MaslowCNC Frame in a manner that ensures the highest accuracy and performance. 
+  
+[Alignment](https://github.com/MaslowCNC/Mechanics/wiki/_new#frame-alignment) | [Clearance](https://github.com/MaslowCNC/Mechanics/wiki/_new#frame-clearence) | [Level](https://github.com/MaslowCNC/Mechanics/wiki/_new#frame-level) | [Securing Stock](https://github.com/MaslowCNC/Mechanics/wiki/_new#securing-work-stock-to-the-frame) | [Spoilboard](https://github.com/MaslowCNC/Mechanics/wiki/_new#spoilboard) | [Stiffness](https://github.com/MaslowCNC/Mechanics/wiki/_new#frame-stiffness)
+  
+---
+### Frame Alignment
+    
+---
+### Frame Clearance
+
+  As with any machine, it's important that MaslowCNC has enough clearance for proper operation. This is especially important when cutting near the edges of the work surface. It's possible that some fractional portion of the [Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) will hang off the work 
+  
+---
+### Frame Level. 
+  
+  The MaslowCNC relies on Gravity to help maintain its accuracy. Please ensure that your Frame is level by checking it with a builder's 'bubble' level across its entire length. 
+  
+---
+### Securing Work Stock to The Frame
+
+  Obviously, any work stock needs to be well secured to the work surface in order to ensure accurate machine operation. Unsecured work stock also represents a serious [safety](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First) problem and should never be attempted. 
+  
+**Clamps**
+* If securing your [Stock Material] to the Frame with a clamp, always use a locking clamp, or C-clamp, not a spring clamp, to hold the stock material to the machine. 
+* Make sure that your clamps cannot interact with the Router Sled or Chains in any way. The best way to do this is to ensure the short side of the clamp is facing forward and that all clamps are placed well away from where the Router Sled and 
+
+**Screws and Nails**
+* If securing your Stock Material to the Frame using wood screws or nails, make sure that any planned cutting routes will not pass near these fasteners. Not only can you send metal flying, but you'll also run a good chance to ruin your Router Bit.
+  
+---
+### Spoilboard
+  
+---
+### Frame Stiffness
+    
+  Any flex or movement of the Motor Mounts or Frame Arms will decrease accuracy across the entire work surface. Please ensure that your Frame is rigid and stiff and unmoving. Given that the Motor Torque and Chain Strength is greater than the strength of the Frame, its possible, especially when cutting high on the 4'x8' work surface that flexing can occur. Every consideration is given to preventing this in software, but its possible, especially if the [Router Sled]9https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) is beyond the [recommended weight](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled#router-sled-weight) that some amount of Frame flexing (and therefore inaccurate operation) may occur. 
+  
+  
