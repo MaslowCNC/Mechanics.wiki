@@ -8,7 +8,7 @@ This Page is intended to help describe builder's experience using MaslowCNC to c
 
 **Warning** Machining non-wood materials is not necessarily recommended, potentially dangerous and possibly un-advised. Please operate your MaslowCNC safely at all times.
 
-[Acrylic](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials#acrylic) | [Aluminum](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials#aluminum) | Drywall | Lexan | Lumber [Hardwoods] / [Softwoods] | [MDF] | [Plywood] | 
+[Acrylic](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials#acrylic) | [Aluminum](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials#aluminum) | [Drywall](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials#drywall) | Lexan | Lumber [Hardwoods] / [Softwoods] | [MDF] | [Plywood] | 
 
 ---
 ### Example Stock Material
