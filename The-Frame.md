@@ -9,7 +9,9 @@
   
 ---
 ### Frame Alignment
-    
+
+  The Frame design itself ensures proper alignment, but it's best to check top and bottom of each Leg with a T-Square that the Plywood sheet, and other horizontal parts are secured perpendicularly to the Frame Legs. 
+  
 ---
 ### Frame Clearance
 
@@ -47,6 +49,4 @@
  
   Every consideration is given to preventing this in software, but it is possible, especially if the [Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) is beyond the [recommended weight](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled#router-sled-weight), that some amount of Frame flexing (and therefore inaccurate operation) may occur.
 
-  It is probably a good idea to periodically check the Frame in order to ensure that no screws have loosened with use.  
-  
-  
+  It is probably a good idea to periodically check the Frame in order to ensure that no screws have loosened with use.
