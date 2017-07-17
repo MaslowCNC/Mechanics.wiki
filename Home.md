@@ -33,7 +33,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [Stock Materials](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials)
 * [Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 
-### Common Operation Procedures:
+### Common Procedures:
 * [Power-Up Calibration]
 * [Stop-Restart Calibration]
 * [Tool Change/Z-Adjustment] (pause and restart, in place.)
