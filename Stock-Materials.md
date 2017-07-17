@@ -6,7 +6,7 @@ Stock Material Performance Reports
 
 This Page is intended to help describe builder's experience using MaslowCNC to cut different materials, as well as a collection point for other links describing the same.
 
-[Acrylic] | Aluminum | Drywall | Lexan | Lumber [Hardwoods] / [Softwoods] | [MDF] | [Plywood] | 
+[Acrylic](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials/#acrylic) | Aluminum | Drywall | Lexan | Lumber [Hardwoods] / [Softwoods] | [MDF] | [Plywood] | 
 
 ---
 ### Example Stock Material
@@ -109,5 +109,4 @@ Z-Step Distance:
 Stock Secured to frame by:
 Stock Thickness:
 Recommendations:
-
 
