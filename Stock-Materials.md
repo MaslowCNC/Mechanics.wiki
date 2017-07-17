@@ -10,13 +10,17 @@ This Page is intended to help describe builder's experience using MaslowCNC to c
 
 ---
 ### Example Stock Material
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
   
   
 ---
@@ -24,89 +28,103 @@ Recommendations:
 Feed Rate:
 Router Speed:
 Bit Type:
-Z-Step Distance:
+Z-Axis Per Pass:
 Stock Secured to frame by:
 Stock Thickness:
 Recommendations:
 
 ---
 ### Aluminum
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
-
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 ---
 ### Drywall
-Type:
-
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
-
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 ---
 ### Lexan
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 
 ---
 ### Lumber: Hardwood
-Species: 
-
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|Species:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 
 ---
 ### Lumber: Softwood
-Species:
-
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|Species:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 
 ---
 ### MDF
-Type: 
-
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 
 ---
 ### Plywood
-Type:
-Grade:
-
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Step Distance:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
-
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
