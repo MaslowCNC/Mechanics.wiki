@@ -25,13 +25,17 @@ This Page is intended to help describe builder's experience using MaslowCNC to c
   
 ---
 ### Acrylic
-Feed Rate:
-Router Speed:
-Bit Type:
-Z-Axis Per Pass:
-Stock Secured to frame by:
-Stock Thickness:
-Recommendations:
+| | |
+|---------|:------:|
+|SpecificType:| ||
+|MaterialGrade:| |
+|Feed Rate:| |
+|Router Speed:| |
+|Bit Type:| |
+|Z-Axis Per Pass:| |
+|Stock Secured to frame by:| |
+|Stock Thickness:| |
+|Recommendations:| |
 
 ---
 ### Aluminum
