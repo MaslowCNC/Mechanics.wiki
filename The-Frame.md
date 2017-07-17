@@ -30,7 +30,10 @@
 * Make sure that your clamps cannot interact with the Router Sled or Chains in any way. The best way to do this is to ensure the short side of the clamp is facing forward and that all clamps are placed well away from where the Router Sled and 
 
 **Screws and Nails**
-* If securing your Stock Material to the Frame using wood screws or nails, make sure that any planned cutting routes will not pass near these fasteners. Not only can you send metal flying, but you'll also run a good chance to ruin your Router Bit.
+* If securing your Stock Material to the Frame using wood screws or nails, make sure that any planned cutting routes will not pass near these fasteners. Not only can you send metal flying, but you'll run a good chance to ruin your Router Bit.
+
+**Sacrificial Fasteners**
+* Composite Fasteners [are available](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors) which can be milled through by the router without causing problems. 
   
 ---
 ### Spoilboard
