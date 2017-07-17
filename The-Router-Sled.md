@@ -14,14 +14,15 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
 --- 
 ### Chain alignment with the work surface.
 
-  It is important that the chains remain in the same plane to each other, and parallel to the work surface. This is important to minimize friction on the gear/motor assembly and keep consistent pressure from the Router Sled on to the work surface.  
+  It is important that the chains remain in the same plane to each other, and parallel to the work surface. This  minimizes friction on the gear/motor assembly and keeps consistent pressure from the Router Sled on to the work surface.  
 
-  If the chain is out of alignment there can be excessive torque exerted on the motors, their mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface.
+  If the chain is severely out of alignment there can be excessive torque exerted on the motors, motor mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface.
 
-Further, when different thickness of stock is used, it is necessary to move the chain attachment points to restore this alignment. 
+Further, when different thickness of stock is used, it is possible that it might be necessary to move the chain attachment points to restore this alignment. 
 
-* When cutting thicker stock, the chain attachment points might need to be moved lower, towards the surface of the sled. 
-* When cutting thinner stock, they may need to be moved higher on the sled mounting brackets.
+*  MaslowCNC can cut most standard thickness plywood (6-18mm) without any adjustment beyond the initial setup.
+* When cutting much thicker stock, the chain attachment points on the Router Sled may need to be moved lower, towards the surface of the sled. 
+* When cutting thinner stock, chain attachment points to the Router Sled may need to be moved higher on the sled mounting brackets, away from the surface of the sled
 
 ---
 ### Center of Gravity (CoG).
@@ -50,10 +51,12 @@ Further, when different thickness of stock is used, it is necessary to move the 
 
   Router Sled weight is the primary means of maintaining a flush connection to the work surface and maintaining accuracy at the outer edges of the full 4'x8' work surface.  
 
-  With regards to flushness to the work surface a great deal of weight isn't completely necessary. 
+  With regards to flushness to the work surface a great deal of weight isn't completely necessary, but an underweight or over-weight sled may not sit flush on the work surface. 
 
   With regards to accuracy, once one chain is fully extended (with the Router Sled in the opposite bottom corner of the work surface) sufficient weight in the router Router Sled currently is most important to maintain accuracy. 
 
   Unfortunately, when in the opposite situation near the top of the work surface, Router Sled weight creates torque on the chains that can have similar detrimental effects on accuracy. 
-
+ 
   Ideal sled weight currently is somewhere near 18lbs, as described in the Assembly instructions, but developers and builders have experimented with weights much lower, approaching only the weight of the Ridgid 22002 router and sled alone. (approx 8-9lbs)
+
+  Sled weight isn't a huge problem, and the standard design is sufficient, but operators should be aware of these considerations when determining the amount of weight they add (as bricks or other forms of weight) to their Router Sled. 
