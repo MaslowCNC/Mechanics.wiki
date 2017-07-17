@@ -5,7 +5,7 @@
 ## Router Sled Considerations:
 
 
-  While the default instructions for the Router Sled [as explained here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame/) are the most current approved design, please note that the optimal configuration of the Router Sled is still in flux as of this writing (7/16/17). 
+  While the default instructions for the Router Sled [as explained here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame/) are the most current suggested design, please note that the optimal configuration of the Router Sled is still in flux as of this writing (7/16/17). 
   
 Multiple paths of research are being undertaken by many MaslowCNC users and this page attempts to explain the issues at play, and possible solutions that may improve the MaslowCNC Router Sled part. 
 
@@ -16,7 +16,7 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
 
   It is important that the chains remain in the same plane to each other, and parallel to the work surface. This is important to minimize friction on the gear/motor assembly and keep consistent pressure from the Router Sled on to the work surface.  
 
-  If the chain is out of alignment there can be excessive torque exerted on the motors, their mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface. 
+  If the chain is out of alignment there can be excessive torque exerted on the motors, their mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface.
 
 Further, when different thickness of stock is used, it is necessary to move the chain attachment points to restore this alignment. 
 
@@ -27,7 +27,7 @@ Further, when different thickness of stock is used, it is necessary to move the 
 ### Center of Gravity (CoG).
   
   Accurately measuring and calculating the Router Sled's Center of Gravity (CoG) is important both to maintain the Router Sled flush with the work surface, and for accuracy of the motor control, and the machine overall.
-  
+  Errors cause by the CoG being wrong will show up as distortions in positioning in the bottom corners of the workspace.
 --- 
 ### Minimizing Friction 
 
