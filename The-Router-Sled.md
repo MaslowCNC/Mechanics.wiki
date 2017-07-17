@@ -20,7 +20,7 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
   
   Further, when different thickness of stock is used, it is possible that it might be necessary to move the chain attachment points to restore this alignment. 
   
-*  MaslowCNC can cut most standard thickness plywood (6-18mm) without any adjustment beyond the initial setup.
+*  MaslowCNC can cut standard thickness plywood (6-18mm) without any adjustment beyond the initial setup.
 * When cutting much thicker stock, the chain attachment points on the Router Sled may need to be moved lower, towards the surface of the sled. 
 * When cutting thinner stock, chain attachment points to the Router Sled may need to be moved higher on the sled mounting brackets, away from the surface of the sled
    
