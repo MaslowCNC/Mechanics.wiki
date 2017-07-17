@@ -38,6 +38,18 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [Stop-Restart Calibration]
 * [Tool Change/Z-Adjustment] (pause and restart, in place.)
 ---
+### Alternate Machine Tools
+* [Pen/Pencil Drawing]
+* [Spray Paint]
+* [Drag Knife]
+* [Plasma Cutter]
+* [Water Jet]
+---
+### Alternate Size Machines
+* [Large Scale]
+* [Smaller than Standard Frames]
+---
+### Useful Links
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
