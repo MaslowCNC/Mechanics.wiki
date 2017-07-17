@@ -2,7 +2,7 @@
 | **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 
-## Router Sled Considerations:
+## Router Sled considerations:
 
 
   While the default instructions for the Router Sled [as explained here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Frame/) are the most current suggested design, please note that the optimal configuration of the Router Sled is still in flux as of this writing (7/16/17). 
@@ -23,7 +23,7 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
 *  MaslowCNC can cut most standard thickness plywood (6-18mm) without any adjustment beyond the initial setup.
 * When cutting much thicker stock, the chain attachment points on the Router Sled may need to be moved lower, towards the surface of the sled. 
 * When cutting thinner stock, chain attachment points to the Router Sled may need to be moved higher on the sled mounting brackets, away from the surface of the sled
-  
+   
 ---
 ### Center of Gravity (CoG).
   
@@ -31,33 +31,32 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
   Errors cause by the CoG being wrong will show up as distortions in positioning in the bottom corners of the workspace.
   
 --- 
-### Minimizing Friction 
+### Minimizing Sled Friction 
 
   It is important that this contact point be as friction free as possible, as well as a smooth surface, free of any interior pockets that could possibly snag a corner of newly cut, or outer edges of the work surface. 
-
+  
   It is also important to keep any exposed counter sinks, or holes, free of sawdust and any other debris. This could further increase the friction between the Router Sled and work surface, or lift the Router Sled off of the work surface. 
  
   Multiple MaslowCNC builders and developers are currently (7/16/17) experimenting with different materials for the Router Sled's surface contact with the work surface, however the current design of simply rounding over the plywood Router Sled's outer edge and making sure that any counter sinks for mounting points keep hardware clear of the work surface is currently the recommended standard. 
 
   Once a compellingly more efficient design has been adopted this document should be updated. 
-
- 
+  
 ---
-### Torque at Router Sled attachment points.
+### Torque, at Router Sled attachment points.
 
   It is important to minimize any torque that can occur at the chain attachment points to the Router Sled. Multiple MaslowCNC developers are working on mechanical solutions, as well as via software compensation, it is possible that the eventual solution to this problem will increase MaslowCNC's overall accuracy. 
-
+  
 ---
 ### Router Sled weight.
-
+  
   Router Sled weight is the primary means of maintaining a flush connection to the work surface and maintaining accuracy at the outer edges of the full 4'x8' work surface.  
-
+  
   With regards to flushness to the work surface a great deal of weight isn't completely necessary, but an underweight or over-weight sled may not sit flush on the work surface. 
-
+  
   With regards to accuracy, once one chain is fully extended (with the Router Sled in the opposite bottom corner of the work surface) sufficient weight in the router Router Sled currently is most important to maintain accuracy. 
-
+  
   Unfortunately, when in the opposite situation near the top of the work surface, Router Sled weight creates torque on the chains that can have similar detrimental effects on accuracy. 
- 
+   
   Ideal sled weight currently is somewhere near 18lbs, as described in the Assembly instructions, but developers and builders have experimented with weights much lower, approaching only the weight of the Ridgid 22002 router and sled alone. (approx 8-9lbs)
-
+  
   Sled weight isn't a huge problem, and the standard design is sufficient, but operators should be aware of these considerations when determining the amount of weight they add (as bricks or other forms of weight) to their Router Sled. 
