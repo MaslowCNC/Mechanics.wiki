@@ -26,7 +26,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
  * [Z-Axis Assembly](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
  * [X+Y+Z Calibration] (for most accurate operation)
 ---
-### Considerations in order to maintain accuracy. 
+### Considerations for highest accuracy 
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
 * [The Frame]
 * [The Work Surface]
