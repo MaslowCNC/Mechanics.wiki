@@ -26,7 +26,7 @@
   Obviously, any work stock needs to be well secured to the work surface in order to ensure accurate machine operation. Unsecured work stock also represents a serious [safety](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First) problem and should never be attempted. 
   
 **Clamps**
-* If securing your [Stock Material] to the Frame with a clamp, always use a locking clamp, or C-clamp, not a spring clamp, to hold the stock material to the machine. 
+* If securing your [Stock Material](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials) to the Frame with a clamp, always use a locking clamp, or C-clamp, not a spring clamp, to hold the stock material to the machine. 
 * Make sure that your clamps cannot interact with the Router Sled or Chains in any way. The best way to do this is to ensure the short side of the clamp is facing forward and that all clamps are placed well away from where the Router Sled and 
 
 **Screws and Nails**
