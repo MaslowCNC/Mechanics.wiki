@@ -14,7 +14,7 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
 --- 
 ### Chain alignment with the work surface.
 
-  It is important that the chains remain in the same plane to each other, and parallel to the work surface. This is important to minimize friction on the gear/motor assembly and keep consistent pressure between the Router Sled to the work surface.  If the chain is out of alignment there can be excessive torque exerted on the motors, their mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface. 
+  It is important that the chains remain in the same plane to each other, and parallel to the work surface. This is important to minimize friction on the gear/motor assembly and keep consistent pressure from the Router Sled on to the work surface.  If the chain is out of alignment there can be excessive torque exerted on the motors, their mounting points and the arm assembly. Similarly, if the chain is out of alignment, it's possible that the Router Sled will not maintain full contact with the work surface, jump or cut to inconsistent depths, or cause a recessed countersink to become snagged on the work surface. 
 
 Further, when different thickness of stock is used, it is necessary to move the chain attachment points to restore this alignment. 
 
