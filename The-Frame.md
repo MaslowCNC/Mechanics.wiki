@@ -5,7 +5,7 @@
 
   This page explains some aspects and issues in building and maintaining the MaslowCNC Frame in a manner that ensures the highest accuracy and performance. 
   
-[Alignment](https://github.com/MaslowCNC/Mechanics/wiki/Home#frame-alignment) | [Clearance](https://github.com/MaslowCNC/Mechanics/wiki/Home#frame-clearence) | [Level](https://github.com/MaslowCNC/Mechanics/wiki/Home#frame-level) | [Securing Stock](https://github.com/MaslowCNC/Mechanics/wiki/Home#securing-work-stock-to-the-frame) | [Spoilboard](https://github.com/MaslowCNC/Mechanics/wiki/Home#spoilboard) | [Stiffness](https://github.com/MaslowCNC/Mechanics/wiki/Home#frame-stiffness)
+[Alignment](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#frame-alignment) | [Clearance](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#frame-clearence) | [Level](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#frame-level) | [Securing Stock](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#securing-work-stock-to-the-frame) | [Spoilboard](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#spoilboard) | [Stiffness](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame#frame-stiffness)
   
 ---
 ### Frame Alignment
