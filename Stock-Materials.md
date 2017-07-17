@@ -2,7 +2,7 @@
 | **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 
-##Stock Material Performance Reports
+## Stock Material Performance Reports
 
 This page is intended to help describe builder's experience using MaslowCNC to cut different materials, as well as a collection point for other links describing the same. 
 
