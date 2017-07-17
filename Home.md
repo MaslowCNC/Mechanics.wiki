@@ -49,7 +49,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 ---
 ### Alternate Size Machines
 * [Large Scale]
-* [Smaller than Standard Frames]
+* [Smaller than Standard Frame]
 ---
 ### Useful Links
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
