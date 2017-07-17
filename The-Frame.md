@@ -38,6 +38,7 @@
 ---
 ### Frame Stiffness
     
-  Any flex or movement of the Motor Mounts or Frame Arms will decrease accuracy across the entire work surface. Please ensure that your Frame is rigid and stiff and unmoving. Given that the Motor Torque and Chain Strength is greater than the strength of the Frame, its possible, especially when cutting high on the 4'x8' work surface that flexing can occur. Every consideration is given to preventing this in software, but its possible, especially if the [Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) is beyond the [recommended weight](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled#router-sled-weight), that some amount of Frame flexing (and therefore inaccurate operation) may occur. 
+  Any flex or movement of the Motor Mounts or Frame Arms will decrease accuracy across the entire work surface. Please ensure that your Frame is rigid and stiff and unmoving. Given that the Motor Torque and Chain Strength is greater than the strength of the Frame, its possible, especially when cutting high on the 4'x8' work surface that flexing can occur. 
+  Every consideration is given to preventing this in software, but its possible, especially if the [Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled) is beyond the [recommended weight](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled#router-sled-weight), that some amount of Frame flexing (and therefore inaccurate operation) may occur. 
   
   
