@@ -29,6 +29,7 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
   
   Accurately measuring and calculating the Router Sled's Center of Gravity (CoG) is important both to maintain the Router Sled flush with the work surface, and for accuracy of the motor control, and the machine overall.
   Errors cause by the CoG being wrong will show up as distortions in positioning in the bottom corners of the workspace.
+  
 --- 
 ### Minimizing Friction 
 
