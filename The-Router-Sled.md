@@ -32,13 +32,14 @@ Further, when different thickness of stock is used, it is necessary to move the 
 ### Minimizing Friction 
 
   It is important that this contact point be as friction free as possible, as well as a smooth surface, free of any interior pockets that could possibly snag a corner of newly cut, or outer edges of the work surface. 
-  
+
+  It is also important to keep any exposed counter sinks, or holes, free of sawdust and any other debris. This could further increase the friction between the Router Sled and work surface, or lift the Router Sled off of the work surface. 
+ 
   Multiple MaslowCNC builders and developers are currently (7/16/17) experimenting with different materials for the Router Sled's surface contact with the work surface, however the current design of simply rounding over the plywood Router Sled's outer edge and making sure that any counter sinks for mounting points keep hardware clear of the work surface is currently the recommended standard. 
 
   Once a compellingly more efficient design has been adopted this document should be updated. 
 
-  It is also important to keep any exposed counter sinks, or holes, free of sawdust and any other debris. This could further increase the friction between the Router Sled and work surface, or lift the Router Sled off of the work surface. 
-
+ 
 ---
 ### Torque at Router Sled attachment points.
 
