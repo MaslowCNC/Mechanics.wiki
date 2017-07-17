@@ -30,7 +30,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
 * [The Frame](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame)
 * [The Drive Motors and Chains]
-* [Stock Materials]
+* [Stock Materials](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials)
 * [Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 
 ### Common Operation Procedures:
