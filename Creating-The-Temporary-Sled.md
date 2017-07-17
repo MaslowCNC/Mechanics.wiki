@@ -33,7 +33,9 @@ Set your router depth to 5mm (1/4 in) and router out the inside of the bolt head
 
 ### Step 6: Cut out temporary sled.
 
-Cut along the inside of interior circle and along the outside of the blue line which defines the edge of the temporary sled  using your router. The dimensions of the temporary sled are not critical, it is designed to be built by hand. Do your best to follow the lines, but small imperfections won't prevent the temporary sled from working. We know you are not a robot.  _Note_ if you can it is helpful to round off the lower outer corner of the sled, you can do this pretty fast with some 100 grit sand paper or a round over bit with the router.  The rounded edges are not essential, but they help prevent the sled from getting caught when moving around.
+Cut along the inside of interior circle and along the outside of the blue line which defines the edge of the temporary sled  using your router. The dimensions of the temporary sled are not critical, it is designed to be built by hand. Do your best to follow the lines, but small imperfections won't prevent the temporary sled from working. We know you are not a robot.  
+
+_Note_ if you can, it is helpful to round off the lower outer corner of the sled, you can do this pretty fast with some 100 grit sand paper or a round over bit with the router.  The rounded edges are not essential, but they help prevent the sled from getting caught when moving around.
 
 ![edge cut](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Edge%20Cut.jpg)
 
