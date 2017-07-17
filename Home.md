@@ -28,19 +28,18 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 ---
 ### Considerations for highest machine accuracy 
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
-* [The Frame]
-* [The Work Surface]
-* [The Drive Motors]
+* [The Frame](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame)
+* [The Drive Motors and Chains]
+* [Stock Materials]
+* [Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 
 ### Common Operation Procedures:
 * [Power-Up Calibration]
 * [Stop-Restart Calibration]
 * [Tool Change/Z-Adjustment] (pause and restart, in place.)
-* [Spoilboard Considerations]
 ---
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
-* [Tested Router Bits](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Community Built MaslowCNCs](https://github.com/MaslowCNC/Mechanics/wiki/List-of-community-built-Maslow-CNCs)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
