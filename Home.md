@@ -51,6 +51,10 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [Large Scale]
 * [Smaller than Standard Frame]
 ---
+### DIY Upgrades
+* [Dust Control]
+* [Noise Reduction]
+---
 ### Useful Links
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
