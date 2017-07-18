@@ -41,7 +41,7 @@ MaslowCNC partially 'makes itself' using a temporary frame and sled and the inst
 * [Tool Change/Z-Adjustment] (pause and restart, in place.)
 ---
 ### Alternate Machine Tools
-* [Pen/Pencil Drawing]
+* [Pen and Pencil Drawing](https://github.com/MaslowCNC/Mechanics/wiki/Pen-and-Pencil-Drawing)
 * [Spray Paint]
 * [Drag Knife]
 * [Plasma Cutter]
