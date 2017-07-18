@@ -48,7 +48,7 @@ Screw the second mounting bracket to the sled using the small screws in the hard
 
 ### Step 7: Attach mounting brackets
 
-Attach the two mounting brackets using the four nuts and four bolts in the hardware bag
+Attach the two mounting brackets using the four lock nuts and four bolts in the hardware bag
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Attach%20Metal%20Parts.jpg)
 
