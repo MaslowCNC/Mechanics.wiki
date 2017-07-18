@@ -4,7 +4,7 @@
 
 ### MaslowCNC Assembly Instructions:
 
-  MaslowCNC partially 'makes itself' using a temporary frame and sled and the instructions below, one is able to manufacture the final frame and sled. This initial frame construction is recommended to get you started.
+  MaslowCNC partially 'makes itself' using a temporary frame and sled and the instructions below, one is able to manufacture the final frame and sled. This initial frame construction is recommended to get you started but if you're equipped and skilled enough to make the Final Frame assembly without MaslowCNC, feel free to skip to the Electronics setup step. 
   
 ---
  * [Temporary Sled](https://github.com/MaslowCNC/Mechanics/wiki/Creating-The-Temporary-Sled)
