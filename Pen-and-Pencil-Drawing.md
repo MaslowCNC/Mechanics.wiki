@@ -6,7 +6,7 @@
 
 ### Pen:
 
-  A shimmed and capped length of 3" PVC replaces the standard [Ridgid Router](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) spindle in its sleeve and holds a drawing tool. quite easily.
+  A shimmed and capped length of 3" PVC replaces the standard [Ridgid Router](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) spindle in its sleeve and holds a drawing tool quite easily.
   
 
 **Forum Discussion:**
