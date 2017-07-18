@@ -24,6 +24,7 @@ Maslow needs to have an accurate understanding of it's dimensions for the intern
 * the calibration process can easily take more than 30 minutes of your time.
 * without the weight of the sled the motors will move in a rather jerky fashion during this process
 * when using the buttons to rotate the sprocket to the 12 o-clock position, each 1 degree movement is very small, with all of the jerkiness of the motors it may seem like nothing is happening, but rest assured it is.
+* in step 8, you will be instructed to make a few small test cuts.  If you don't have an automatic z-axis or it isn't installed yet, Ground Control will ask you to manually move the z-axis.  The height numbers it specifies are **always** absolute and negative numbers mean into the wood, while positive numbers mean away from the wood.  You should end up with a series of 1 inch cuts.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Calibrate%20Machine%20Dimensions%20Button.JPG)
 
