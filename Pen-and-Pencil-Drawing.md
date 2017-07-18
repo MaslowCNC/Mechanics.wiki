@@ -1,7 +1,7 @@
 **[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
 | **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki)| [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
-# Alternate Tools: Pen and Pencil Drawing.
+# [Alternate Machine Tools](https://github.com/MaslowCNC/Mechanics/wiki#alternate-machine-tools): Pen and Pencil Drawing.
 ---
 
 ### Pen:
@@ -25,5 +25,4 @@ http://forums.maslowcnc.com/t/how-i-made-a-sharpie-pen-tracer-quick-relase-to-fi
 
 
 ---
-
 
