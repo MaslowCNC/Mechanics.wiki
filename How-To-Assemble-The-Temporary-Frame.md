@@ -63,7 +63,7 @@ You will need the parts in these bags.
 
 ### Step 5: Cut motor mounts
 
-Cut two 14cm (5-1/2 in) squares from one of the sheets of plywood. Drill a hole large enough for the chain to pass through in one corner of each.
+Cut two 14cm (5-1/2 in) squares from one of the sheets of plywood. Drill a hole large enough for the chain to pass through in one corner of each (10mm or 5/8 in drill bit or bigger should do).
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Motor%20Mounts.jpg)
 
