@@ -15,6 +15,8 @@
 | Illuminated (y/n)             |     Yes       |
 | Dust collector (y/n)          |     Yes       |
 
+**[Parts/Repair Guide](https://cdn2.ridgid.com/resources/media?key=09f9c438-97f3-432b-b1f8-06304f469e11&languageCode=en&countryCode=US&type=document)**
+
 ### **Pros**: 
 Easy to find in United States, Used by dev team so well supported
 ### **Cons**: 
