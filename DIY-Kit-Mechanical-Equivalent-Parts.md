@@ -17,7 +17,7 @@ The Following is a list of hardware parts and fasteners equivalent to those incl
 | Chain Bracket||||2|
 | Chain Bracket Bolt||||2|
 | Cotter Pin||98335A069|McMaster|4|
-| Wood Screw|||25|
+| Wood Screw||||25|
 | Stretchy Tensioning Cord||8858T5|McMaster|3 Meters|
 | #25 Roller Chain||6261K171|McMaster|2|
 | M4x8 Screws|Used to mount motor to bracket|94500A226|McMaster|8|
