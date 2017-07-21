@@ -12,11 +12,12 @@ The Following is a list of hardware parts and fasteners equivalent to those incl
 | Idler Sprocket||6663K11|McMaster|2|
 | Drive Sprocket||2737T2|McMaster|2|
 | Motor/Gearbox/Encoder|(291:1 reduction gearbox with worm gear to prevent back driving motor, 30kg/cm torque, 20 rpm, 12 volts)|||2|
-| Motor Mount||||2|
+| Motor Mount|Search terms "WORM GEAR MOTOR MOUNTING BRACKET FOR GW31ZY OR GW370"||http://alexnld.com|2|
 | 2.5"x3" U-Bolt||3201T35|McMaster|2|
 | Chain Bracket||||2|
 | Chain Bracket Bolt||||2|
 | Cotter Pin||98335A069|McMaster|4|
 | Wood Screw|||25|
 | Stretchy Tensioning Cord||8858T5|McMaster|3 Meters|
-|#25 Roller Chain||6261K171|McMaster|2|
+| #25 Roller Chain||6261K171|McMaster|2|
+| M4x8 Screws|Used to mount motor to bracket|94500A226|McMaster|8|
