@@ -97,7 +97,7 @@ Slide the sprocket onto the motor output shaft with the sprocket teeth away from
 
 ![attaching sprocket](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Attaching%20Sprocket.jpg)
 
-[Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is an option for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion over time. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening. It might be a good idea to wait until building the final version of the frame to add Loctite if you are going to.
+[Blue Loctite](https://www.lowes.com/pd/LOCTITE-Multipurpose-Adhesive/50083054) or other removable thread locker is an option for metal-to-metal connections that 'move,' to prevent loosening by vibration and motion over time. The thread locker doesn't need to be added at assembly time -- it can be added later by putting a dot of the liquid on top of the set screw, and it will 'wick' into the threads. But if you add the locker later also give the set screw an additional tightening. **It might be a good idea to wait until building the final version of the frame to add Loctite if you are going to.**
 
 ### Step 11: Attach Cup Hook to motor arm
 
