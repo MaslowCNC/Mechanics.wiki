@@ -25,6 +25,8 @@ To assemble your machine you will need a Phillips screwdriver, a saw capable of 
 
 If you have a drill, pilot holes for all of your screws is recommended. A pilot hole will help to reduce the chance of wood splitting and make driving screws much easier. [How to make a pilot hole](http://www.wikihow.com/Make-a-Pilot-Hole).
 
+_**Nice to have:** a clamp that can hold the height or the width of the 2x4 plus the thickness of the plywood._
+
 Woodworking tip: Rub candle wax into the screw threads to provide lubrication.
 
 ![tools](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Tools.jpg)
