@@ -158,9 +158,9 @@ Hook both ends of the stretchy string to the cup hook on the motor arm, then hoo
 The bungee is spread by hand in the pictures to make it more clear that it is doubled up.
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Top.jpg)
 
-![chain tension bungee](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner%20bungee.jpg)
-
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Bungee%20Bottom.jpg)
+
+![chain tension bungee](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Chain%20tensioner%20bungee.jpg)
 
 ### Step 21: Repeat
 
