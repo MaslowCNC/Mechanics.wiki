@@ -6,15 +6,21 @@
 
 ### Pen:
 
+**DIY Solution**
   A shimmed and capped length of 3" PVC replaces the standard [Ridgid Router](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) spindle in its sleeve and holds a drawing tool quite easily.
   
+*Forum Discussion:*
+  http://forums.maslowcnc.com/t/how-i-made-a-sharpie-pen-tracer-quick-relase-to-fit-into-ridgid-router
+  
+*Recommendations:*
+  
+**3D Printed Solution**
+  A MaslowCNC Forum member contributed this 3D model to hold various writing tools in the standard Ridgid Router.
+[Pen Holder](https://www.thingiverse.com/thing:2452409)
+  
+*Forum Discussion*  
+(http://forums.maslowcnc.com/t/3d-printed-pen-holder/224/7)
 
-**Forum Discussion:**
-  
-http://forums.maslowcnc.com/t/how-i-made-a-sharpie-pen-tracer-quick-relase-to-fit-into-ridgid-router
-  
-**Recommendations:**
-  
 ---
 ### Pencil
 
@@ -26,4 +32,3 @@ http://forums.maslowcnc.com/t/how-i-made-a-sharpie-pen-tracer-quick-relase-to-fi
 
 
 ---
-
