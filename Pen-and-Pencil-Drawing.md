@@ -18,8 +18,8 @@
   A MaslowCNC Forum member contributed this 3D model to hold various writing tools in the standard Ridgid Router.
 [Pen Holder](https://www.thingiverse.com/thing:2452409)
   
-*Forum Discussion*  
-(http://forums.maslowcnc.com/t/3d-printed-pen-holder/224/7)
+*Forum Discussion:*
+  http://forums.maslowcnc.com/t/3d-printed-pen-holder/224/7
 
 ---
 ### Pencil
