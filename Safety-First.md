@@ -23,7 +23,7 @@ Protect your body by wearing appropriate PPE like safety glasses and earplugs. W
 
 ### Dust collection done right
 
-It's best to use a router that has an option for dust collection built-in. In addition to keeping the dust out of your lungs, it keeps the work area clean so there's less risk of slipping.
+It's best to use a router that has an option for dust collection built-in. In addition to keeping the  often toxic dust out of your lungs, it keeps the work area clean so there's less risk of slipping.
 
 ### Follow your router's safety guide
 
