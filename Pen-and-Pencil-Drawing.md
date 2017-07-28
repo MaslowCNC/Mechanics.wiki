@@ -12,7 +12,7 @@
 *Forum Discussion:*
   http://forums.maslowcnc.com/t/how-i-made-a-sharpie-pen-tracer-quick-relase-to-fit-into-ridgid-router
   
-*Video*
+*Video:*
   https://www.youtube.com/watch?v=4FF1cYVotOg
 
 *Recommendations:*
