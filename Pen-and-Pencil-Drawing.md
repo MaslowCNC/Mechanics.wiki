@@ -14,8 +14,6 @@
   
 *Video:*
   https://www.youtube.com/watch?v=4FF1cYVotOg
-
-*Recommendations:*
   
 **3D Printed Solution**
   A MaslowCNC Forum member contributed this 3D model to hold various writing tools in the standard Ridgid Router.
