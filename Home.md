@@ -6,7 +6,7 @@ Welcome to the Mechanics wiki!
 This is a place meant to serve as a repository for information about the Mechanics of the MaslowCNC. This includes building the temporary and permanent frames, hardware considerations, and anything related to an operational MaslowCNC machine. 
   
 [Assembly Instructions](https://github.com/MaslowCNC/Mechanics/wiki/Home#maslowcnc-assembly-instructions) | [Accuracy](https://github.com/MaslowCNC/Mechanics/wiki/Home#considerations-for-highest-machine-accuracy) | [Common Operations](https://github.com/MaslowCNC/Mechanics/wiki/Home#common-procedures) | [Alternate Tools](https://github.com/MaslowCNC/Mechanics/wiki/Home#alternate-machine-tools) | [Machine Size](https://github.com/MaslowCNC/Mechanics/wiki/Home#alternate-size-machines) | [Useful Links](https://github.com/MaslowCNC/Mechanics/wiki/Home#useful-links)
-  
+ 
 ---
 ### Please Remember: [Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
 ---
@@ -47,3 +47,4 @@ This is a place meant to serve as a repository for information about the Mechani
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
+* [Weekly Updates](http://www.maslowcnc.com/weekly-updates/), Subscribe [Here](http://www.maslowcnc.com/weekly-updates/).
