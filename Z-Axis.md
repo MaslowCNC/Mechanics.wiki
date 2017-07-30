@@ -18,7 +18,7 @@
 ---
 ### Torque 
   
-  Make sure that your fasteners are extremely tight and do not allow any twist or movement other than directly moving the height adjustment rod when the Z-axis is in motion. Any bowing or flexing or other similar movement will result in a loss of accuracy in the Z-axis.
+  Make sure that you do not allow any twist or movement other than directly moving the height adjustment rod when the Z-axis is in motion. Any bowing or flexing or other similar movement will result in a loss of accuracy in the Z-axis. This is best done by ensuring accurate and secure placement of the Z-Axis bracket, motor and coupler. 
   
 ---
 ### Backpresure/Downforce. 
