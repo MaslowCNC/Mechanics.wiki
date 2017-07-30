@@ -16,7 +16,7 @@ This is a place meant to serve as a repository for information about the Mechani
 ---
 ### Considerations for highest machine accuracy 
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
-* * [Z-Axis](https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis)
+* * [Z-Axis](https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis) adjustments
 * [The Frame](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame)
 * [The Drive Motors and Chains]
 * [Stock Materials](https://github.com/MaslowCNC/Mechanics/wiki/Stock-Materials)
