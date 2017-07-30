@@ -8,7 +8,8 @@
 ---
 ### Adjusting the Router Housing
   
-   The Router Housing restrains the router with a tension collar adjusted with a nut and locked in place with a clamp. Adjust the nut until the router slides easily in and out, *but is not loose* in the housing when the clamp is closed. 
+   The Router Housing restrains the router with a tension collar adjusted with a nut and locked in place with a clamp. Adjust the nut until the router slides easily in and out, *but is not loose* in the housing when the clamp is closed.
+   
 ---
 ### Cleaning the Router Spindle and Housing
   
