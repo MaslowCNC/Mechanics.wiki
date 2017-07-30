@@ -21,7 +21,7 @@
   Make sure that you do not allow any twist or movement other than directly moving the height adjustment rod when the Z-axis is in motion. Any bowing or flexing or other similar movement will result in a loss of accuracy in the Z-axis. This is best done by ensuring accurate and secure placement of the Z-Axis bracket, motor and coupler. 
   
 ---
-### Backpresure/Downforce. 
+### Backpressure/Downforce. 
   
   It is important that there be no 'play' in the vertical adjustment screw of the router. Users have found that if they provide a constant amount of backpressure, or downward z-axis force, any play in the screw is removed and z-axis accuracy increases. This is easily done by securing a strong bungee over the top of the router spindle, anchoring it on the handles on either side of the router housing. 
   
