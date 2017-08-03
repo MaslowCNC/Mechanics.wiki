@@ -6,6 +6,9 @@
   Please remember, **[Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)**. **Never** Adjust your router or sled without 1st unplugging the router from its power source.
   
 ---
+### [Z-Axis Motor Specifications](https://m.alibaba.com/product/60662670600/ET-SGM37F-E-CNC-machine-12V.html#show_specifications)
+
+---
 ### Adjusting the Router Housing
   
    The Router Housing restrains the router with a tension collar adjusted with a nut and locked in place with a clamp. Adjust the nut until the router slides easily in and out, *but is not loose* in the housing when the clamp is closed.
