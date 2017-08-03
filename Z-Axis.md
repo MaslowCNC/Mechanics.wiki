@@ -6,7 +6,10 @@
   Please remember, **[Safety First](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)**. **Never** Adjust your router or sled without 1st unplugging the router from its power source.
   
 ---
-### [Z-Axis Motor Specifications](https://m.alibaba.com/product/60662670600/ET-SGM37F-E-CNC-machine-12V.html#show_specifications)
+### [Z-Axis Motor Specifications](https://m.alibaba.com/product/60662670600/ET-SGM37F-E-CNC-machine-12V.html#show_specifications) 
+  
+  This is a link to the specification sheet for the Z-axis motor included in kits from the [MaslowCNC Store](http://www.maslowcnc.com/store/)
+
 
 ---
 ### Adjusting the Router Housing
