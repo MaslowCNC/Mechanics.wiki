@@ -16,4 +16,4 @@ The following vendors have been found to have parts that are useful to the Maslo
 * a quick change router collet: [Musclechuck](http://www.musclechuck.com/)
 * a source for bits: [BitsBits](https://bitsbits.com/)
 * [Composite nails](https://ancofastenersales.com/product/raptor-f15/), for securing workpieces.  Won't damage the bit if it hits them.
-* an emergency stop button: [Rockler Safety Switch](http://www.rockler.com/safety-power-tool-switch)
+* emergency stop buttons: [Rockler Safety Switch](http://www.rockler.com/safety-power-tool-switch), [Woodstock 110V Paddle Switch](http://www.grizzly.com/products/110V-Paddle-Switch/D4160), [POWERTEC 71007 110/220V Paddle Switch](https://www.amazon.com/POWERTEC-71007-220V-Paddle-Switch/dp/B00KPEEPAW), and other examples on Amazon, Ebay
