@@ -13,7 +13,11 @@ The following vendors have been found to have parts that are useful to the Maslo
 * [DIY Kit Equivalent Parts](https://github.com/MaslowCNC/Mechanics/wiki/DIY-Kit-Equivalent-Parts) List
 ## Complementary Parts: 
 * [Tools for carrying large plywood sheets](https://granworks.com/which-panel-carrier-is-best/).  
-* a quick change router collet: [Musclechuck](http://www.musclechuck.com/)
-* a source for bits: [BitsBits](https://bitsbits.com/)
+* Quick change router collet: [Musclechuck](http://www.musclechuck.com/)
+* Source for router bits: [BitsBits](https://bitsbits.com/)
 * [Composite nails](https://ancofastenersales.com/product/raptor-f15/), for securing workpieces.  Won't damage the bit if it hits them.
-* emergency stop buttons: [Rockler Safety Switch](http://www.rockler.com/safety-power-tool-switch), [Woodstock 110V Paddle Switch](http://www.grizzly.com/products/110V-Paddle-Switch/D4160), [POWERTEC 71007 110/220V Paddle Switch](https://www.amazon.com/POWERTEC-71007-220V-Paddle-Switch/dp/B00KPEEPAW), and other examples on Amazon, Ebay
+* Emergency STOP Button options: 
+* * [Rockler Safety Switch](http://www.rockler.com/safety-power-tool-switch) 
+* * [Woodstock 110V Paddle Switch](http://www.grizzly.com/products/110V-Paddle-Switch/D4160) 
+* * [POWERTEC 71007 110/220V Paddle Switch](https://www.amazon.com/POWERTEC-71007-220V-Paddle-Switch/dp/B00KPEEPAW)
+* * Other examples can be easily found on Amazon, Ebay
