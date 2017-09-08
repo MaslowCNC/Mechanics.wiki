@@ -17,6 +17,10 @@ A list of necessary tools and supplies for assembly of the MaslowCNC not include
 * Well-fitting work gloves
 * [Safety Instructions](https://github.com/MaslowCNC/Mechanics/wiki/Safety-First)
 * Extension cord(s) that will reach from your router table to your wall outlet
+* Glue Stick or spray on rubber cement
+* Access to a printer (for printing initial templates)
+* Assorted zip-ties (for cable management)
+* Wire cutters (primarily for cutting zip-ties)
 
 ## **Frame Materials**
 * ¾” (18mm) 4’x8’ plywood: qty. 2
@@ -30,6 +34,11 @@ A list of necessary tools and supplies for assembly of the MaslowCNC not include
 * Drill bits: 3/8" 
 * Crescent wrench, or pliers, or a set of wrenches
 * _Oscillating tool (example: http://www.homedepot.com/p/RIDGID-JobMax-4-Amp-Multi-Tool-with-Tool-Free-Head-R28602/206824272) or a tool suitable for cutting tabs away from router cut pieces._
+
+## **For Z-Axis**
+* Needle nose pliers (to help with tightening small nuts and bolts)
+* Zip-ties (for cable management)
+* Wire cutters (primarily for cutting zip ties)
 
 ## **Optional Additions**
 * _Sacrificial 4x8’ sheet material to place over frame (for example, MDF, particle board, etc.)_
