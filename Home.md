@@ -49,3 +49,4 @@ This is a place meant to serve as a repository for information about the Mechani
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
 * [Weekly Updates](http://www.maslowcnc.com/weekly-updates/), Subscribe [Here](http://www.maslowcnc.com/weekly-updates/).
+* [Feeds and Speeds Chart (external link)](https://www.vortextool.com/images/chipLoadChart.pdf)
