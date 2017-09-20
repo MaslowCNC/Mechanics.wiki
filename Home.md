@@ -46,6 +46,7 @@ This is a place meant to serve as a repository for information about the Mechani
 ### Useful Links
 * [Troubleshooting Guide](https://github.com/MaslowCNC/Mechanics/wiki/Troubleshooting-Guide)
 * [Tested Routers](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Routers-List)
+* [Ridgid Router Replacement Part Numbers](https://cdn2.ridgid.com/resources/media?key=09f9c438-97f3-432b-b1f8-06304f469e11&languageCode=en&countryCode=US&type=document)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
 * [Weekly Updates](http://www.maslowcnc.com/weekly-updates/), Subscribe [Here](http://www.maslowcnc.com/weekly-updates/).
