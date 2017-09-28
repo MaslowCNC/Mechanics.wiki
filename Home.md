@@ -49,5 +49,5 @@ This is a place meant to serve as a repository for information about the Mechani
 * [Ridgid R2200 Router Repair Sheet](https://cdn2.ridgid.com/resources/media?key=09f9c438-97f3-432b-b1f8-06304f469e11&languageCode=en&countryCode=US&type=document)
 * [Optional-Alternative Parts and Vendors](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [MaslowCNC Official YouTube Channel](https://www.youtube.com/channel/UCItcVCx_yzg59jxuRzcyImg)
-* [Weekly Updates](http://www.maslowcnc.com/weekly-updates/), Subscribe [Here](http://www.maslowcnc.com/weekly-updates/).
+* [Bi-Weekly Updates](http://www.maslowcnc.com/updates/), Subscribe [Here](http://www.maslowcnc.com/updates/).
 * [Feeds and Speeds Chart (external link)](https://www.vortextool.com/images/chipLoadChart.pdf)
