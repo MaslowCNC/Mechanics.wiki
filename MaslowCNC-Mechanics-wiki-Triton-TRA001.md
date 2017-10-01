@@ -26,3 +26,5 @@ I've had this attached to a sled and have a design for a Z axis that is in progr
 ![](https://photos.app.goo.gl/vqFsPpHkeMXPCduA2)
 
 My plan is to 3D print a fitting that holds the motor, at the moment the wooden block isn't screwed to anything. There is a screw that could be used to attach a fitting, a 3D printed block would be better for this.
+
+It looks like the weight of the top of the router causes the sled to tip back when the depth is wound all the way out. I'm investigating how to stop this.
