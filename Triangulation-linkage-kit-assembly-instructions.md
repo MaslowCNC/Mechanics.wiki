@@ -2,7 +2,7 @@
 | **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki) | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
 ## What is a triangulation linkage kit?
-A triangulation linkage kit is a physical add on to your sled that will allow you to change the kinematics in Ground Control from trapezoidal to triangular. There are many advantages to using triangular kinematics, some of which are:
+A triangulation linkage kit is a physical add-on to your sled that will allow you to change the kinematics in Ground Control from trapezoidal to triangular. There are many advantages to using triangular kinematics, some of which are:
 
 * Improved accuracy
 * Extremely simplified computation
@@ -27,7 +27,7 @@ Your kit consists of 18 laser-cut wooden parts to make up the 6 linkage bars (ba
 *Fig. 2 - A finished linkage with the included hardware, ready to mount*
 
 ### Sled preparation
-Before you begin assembling your linkage you should mark your sled using B1 as a compass to ensure you have accurate measurements. Simply divide your sled evenly into 4ths (two lines that cross at 90˚), then with the center hole of B1 at the exact center of the sled mark where the outer holes cross your dividing lines (fig. 3). You will have 4 marks. If you have a sled that already has a large center hole for a router then mount your router to your sled and chuck a ¼” drill bit (or any ¼” stock) into the router. Extend the drill bit through the sled so it protrudes out the back. Slide the center hole of B1 onto the drill bit and mark your 4 spots as above. Next drill a hole at each mark using a no. 9 or 3/16” drill bit.
+Before you begin assembling your linkage you should mark your sled using B1 as a compass to ensure you have accurate measurements. Simply divide your sled evenly into 4ths (two lines that cross at 90˚), then with the center hole of B1 at the exact center of the sled mark where the outer holes cross your dividing lines (fig. 3). You will have 4 marks. If you have a sled that already has a large center hole for a router then mount your router to your sled (as you normally would) and chuck a ¼” drill bit (or any ¼” stock) into the router. Extend the drill bit through the sled so it protrudes out the back. Slide the center hole of B1 onto the drill bit and mark your 4 spots as above. Next drill a hole at each mark using a no. 9 or 3/16” drill bit. Take care to avoid any hardware on the top of the sled (like z-axis brackets or router handles). 
 
 <img src="https://lh3.googleusercontent.com/DO03zuMSGaVwpDvQ6TenxTUTDda3KaFrmnO-C3qEvYTghzdA_XOyPzOmFq3gPL5eVqdCNGOzgECPrKCheyyNA-EggLVc7-pxzM0_3hoAYqAvSxoMaLCTnPAVe1cY_oIoFV5NyOck" width="600">
 
