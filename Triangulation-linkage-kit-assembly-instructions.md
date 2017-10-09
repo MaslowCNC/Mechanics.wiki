@@ -1,8 +1,8 @@
 **[MaslowCNC](https://github.com/MaslowCNC) Wiki:** [Electronics](https://github.com/MaslowCNC/Electronics/wiki) | [Firmware](https://github.com/MaslowCNC/Firmware/wiki)
 | **[Mechanics](https://github.com/MaslowCNC/Mechanics/wiki)** | [Software](https://github.com/MaslowCNC/GroundControl/wiki) | [Community Garden](https://github.com/MaslowCNC/CommunityGarden/wiki)
 
-## What is a triangulation kit?
-A triangulation kit is a physical add on to your sled that will allow you to change the kinematics in Ground Control from trapezoidal to triangular. There are many advantages to using triangular kinematics, some of which are:
+## What is a triangulation linkage kit?
+A triangulation linkage kit is a physical add on to your sled that will allow you to change the kinematics in Ground Control from trapezoidal to triangular. There are many advantages to using triangular kinematics, some of which are:
 
 * Improved accuracy
 * Extremely simplified computation
@@ -11,7 +11,7 @@ A triangulation kit is a physical add on to your sled that will allow you to cha
 
 There are several creative solutions to allow for triangular kinematics, they range from elegant to basic. With the goal of creating an affordable, simple, and accurate solution I have developed a kit that will allow you to convert your Maslow to use triangular kinematics using simple linkages. The linkages mount to the sled around the router and still allow room for Z-axis control and dust collection (using the Ridgid R22002 router). The stock Maslow chains attach to the linkages with the included clevis brackets. All necessary hardware is included. The linkages are laser-cut from high quality baltic birch plywood.
 
-The kits are $30 and can be purchased [at this link](https://www.etsy.com/listing/558743441/maslow-triangulation-linkage-kit)
+These kits can be ordered [at this link](https://www.etsy.com/listing/558743441/maslow-triangulation-linkage-kit)
 
 If you would like more information about this concept or if you would like to read some of the development and other ideas around triangular kinematics please see [Throwing my hat in the sled modification ring](http://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/) in the forums.
 
