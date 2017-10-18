@@ -16,6 +16,7 @@ This is a place meant to serve as a repository for information about the Mechani
 ---
 ### Considerations for highest machine accuracy 
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
+* [Converting to Triangular Kinematics](https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instructions-for-Triangulation-Linkage-Kit)
 * * [Z-Axis](https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis) adjustments
 * [The Frame](https://github.com/MaslowCNC/Mechanics/wiki/The-Frame)
 * [The Drive Motors and Chains]
