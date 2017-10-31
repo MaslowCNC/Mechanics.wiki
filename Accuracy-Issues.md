@@ -34,8 +34,8 @@ Bar's ring approach is a lot better (see it [here](https://forums.maslowcnc.com/
 And the linkage (or pantograph) arms that were identified as an approach partway through the discussion look like a very solid way to go. (original linkage concept [here](https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/113), refinement can be seen [here](https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/222), and [here](https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/292))
 
 There are now two kits available to implement triangular kinematics:
-[Laser cut wood linkages](https://forums.maslowcnc.com/t/linkage-kits-are-now-available-tada/704)
-[Laser cut metal linkages](https://forums.maslowcnc.com/t/metal-top-pantograph-kit-available/871)
+* [Laser cut wood linkages](https://forums.maslowcnc.com/t/linkage-kits-are-now-available-tada/704)
+* [Laser cut metal linkages](https://forums.maslowcnc.com/t/metal-top-pantograph-kit-available/871)
 Bar is looking at trying a laser cut ring approach.
 
 This simplifies the measurements needed for accuracy down to:
@@ -85,10 +85,10 @@ Chains are made of many links that can move against each other, to do this there
 As the gears wear, they will add a little bit of error, but this should be a very small amount.
 
 ### Linkage slop
-With the pantograph approaches to triangular kinematics, there is some slop in the joints (more so as things wear), depending on the linkage design this can add error. In the [top mounted linkage](https://forums.maslowcnc.com/t/metal-top-pantograph-kit-available/871) two of the (non-vertical) linkage members are under compression and two are under tension, any slop in the joints sums and puts the router bit below the point where the chains would cross. Some of this error can be overcome by moving the router up on the sled but calculating the slop can be difficult, also slop in a compression/tension configuration distorts the parallelogram that makes the linkages work so with this design some error _could_ be introduced that can not be accounted for. In the [45˚ linkage](https://forums.maslowcnc.com/t/linkage-kits-are-now-available-tada/704) the sled-mounted linkage members are all under tension, this means that any slop in the joints only adds to the distance from the tip of the chain to the router bit; this is easily cancelled out when calibrating. 
+With the pantograph approaches to triangular kinematics, there is some slop in the joints (more so as things wear), depending on the linkage design this can add error. In the [top mounted linkage](https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/271) two of the (non-vertical) linkage members are under compression and two are under tension, any slop in the joints sums and puts the router bit below the point where the chains would cross. Some of this error can be overcome by moving the router up on the sled but calculating the slop can be difficult, also slop in a compression/tension configuration distorts the parallelogram that makes the linkages work so with this design some error _could_ be introduced that can not be accounted for. In the [45˚ linkage](https://forums.maslowcnc.com/t/linkage-kits-are-now-available-tada/704) the sled-mounted linkage members are all under tension, this means that any slop in the joints only adds to the distance from the tip of the chain to the router bit; this is easily cancelled out when calibrating. 
 
 ### Wheels/bearings sticking
-With the ring/bearing approach to triangular kinematics, the forces causing rotation are very low, see https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/595 for a good discussion of this issue.
+With the ring/bearing approach to triangular kinematics, the forces causing rotation are very low, see [this post](https://forums.maslowcnc.com/t/throwing-my-hat-in-the-sled-modification-ring/193/595) for a good discussion of this issue.
 
 ## Things we don't have to worry about (much)
 
