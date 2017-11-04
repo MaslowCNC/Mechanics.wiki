@@ -24,5 +24,5 @@ Available in EU. Comes with additional plunge base. Exactly the same specs as th
 ### Cons: 
 Slightly expensive as it comes from the same assembly line as the R2200
 ### General comments:
-[AEG Combo router (MF-1400-KE)](https://www.aeg-powertools.eu/en-gb/products/woodworking/routers/mf-1400-ke), Cheapest option so far: www.rotopino.de/
+[AEG Combo router (MF-1400-KE)](https://www.aeg-powertools.eu/en-gb/products/woodworking/routers/mf-1400-ke), Cheapest option so far: [www.rotopino.de](http://www.rotopino.de/oberfraesmaschine-aeg-mf-1400-ke,34018)
   
