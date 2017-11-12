@@ -147,4 +147,18 @@ Some of the linkage joints might require light reaming with a ¼” bit after th
 That’s it!! You’ve built your very own Maslow Linkage! Give yourself a high five and go cut something awesome!
 
 
+***
+### Troubleshooting
+I don't know if people are experiencing these problems but these are the things I could think of that might go wrong. If you run into a different problem please let me know and I'll add it to the list!
 
+# The linkages seem to rub or bind.
+* Sometimes there can be extra friction between bar C and D, carefully but liberally sand both sides of bar C in order to gain a little clearance. Also a smoother surface on these parts will help alleviate friction. 
+
+# The linkages snag at extreme angles.
+* Depending on how accurately (or inaccurately) your motors and linkage blocks are aligned you might experience a situation where a linkage bar "snags" on a mounting block when the sled is in a lower right or left corner of the workspace. It is best to have your linkages and motors on the same plane but this is not always possible; if your linkages are snagging you should chamfer or bevel the top edges of the mounting blocks.
+
+# I can't see my linkages; everything is black.
+* Turn on the light. It's always smart to use your Maslow with the room lights on. 
+
+# The bars are not rubbing but there's still a lot of friction!
+* Some friction in the joints is totally okay, things will loosen up with use. If you find there's too much friction in the joints you can gently ream them with a drill bit (by hand, not with a drill) or even use a smooth shank of the right diameter to "work" the mounting hole until it feels right. 
