@@ -18,6 +18,22 @@ http://www.maslowcnc.com/assemblyguide/
 
 
 
+2) Standard kit , Standard router, Z axis Kit
+
+https://github.com/MaslowCNC/Mechanics/wiki/Safety-First
+
+http://www.maslowcnc.com/faq/
+
+Read this before the assembly guide, it is suggested to add the Z Axis to the temporary sled
+
+https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis
+
+https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis
+
+http://www.maslowcnc.com/assemblyguide/
+
+===
+
 Minimal resources needed to cut the Final Design parts:
 
 Maslow kit
