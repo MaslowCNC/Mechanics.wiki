@@ -32,6 +32,24 @@ https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis
 
 http://www.maslowcnc.com/assemblyguide/
 
+
+3)Standard kit , Standard router, Z axis Kit, Triangulation Linkage Kit
+
+https://github.com/MaslowCNC/Mechanics/wiki/Safety-First
+
+http://www.maslowcnc.com/faq/
+
+Read this before the assembly guide, it is suggested to add the Z Axis to the temporary sled
+
+https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis
+
+https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis
+
+http://www.maslowcnc.com/assemblyguide/
+
+https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instructions-for-Triangulation-Linkage-Kit
+
+
 ===
 
 Minimal resources needed to cut the Final Design parts:
