@@ -33,7 +33,8 @@ https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis
 http://www.maslowcnc.com/assemblyguide/
 
 
-3)Standard kit , Standard router, Z axis Kit, Triangulation Linkage Kit
+
+3) Standard kit , Standard router, Z axis Kit, Triangulation Linkage Kit
 
 https://github.com/MaslowCNC/Mechanics/wiki/Safety-First
 
