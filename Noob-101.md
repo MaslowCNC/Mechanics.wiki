@@ -7,7 +7,7 @@ This is an attempt to create a guided list to take new users through the steps t
 Work in progress ...
 
 * What needs to be added to the workflow below - how to prepare the SVG files ( MakerCam )
-https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM ( checked that tabs are inclded now ) 
+https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM ( checked that tabs are included now ) 
  - check the SVG repository for linkage version of the Final Sled
  
 
