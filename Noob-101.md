@@ -6,6 +6,11 @@ This is an attempt to create a guided list to take new users through the steps t
 
 Work in progress ...
 
+* What needs to be added to the workflow below - how to prepare the SVG files ( MakerCam )
+- https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM ( need to vet this for completeness ) 
+ - check the SVG repository for linkage version of the Final Sled
+ 
+
 Reading list - 
 
 1) Standard kit , Standard router 
