@@ -30,14 +30,14 @@ In case you didn't label them, here are the lengths of each part:
 
 ### Step 4: Attach the braces
 
-Attach each brace with four of the short wood screws provided. It is a good idea to drill pilot holes for these screws if you have access to a drill.
+Attach each brace with four of the short wood screws provided. It is a good idea to drill pilot holes for these screws if you have access to a drill.  You should note that the longest board will be the front facing part of the frame, and the shortest section will be on the floor, so do your best to make sure that the braces are flush or slightly retracted.
 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Place%20Cut%20Parts.jpg)
 
 ### Step 5: Flip and repeat
 
-Flip the leg over, and attach the braces on the back side
+Flip the leg over, and attach the braces on the back side. You will want to make sure that both frames are as identical as possible in regards to their angles.
 
 Note: The engraved numbers will be face down this time
 
