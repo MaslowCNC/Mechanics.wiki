@@ -11,6 +11,8 @@ https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM ( checked that tabs are
  - check the SVG repository for linkage version of the Final Sled
 
 - Software users guide https://github.com/MaslowCNC/GroundControl/wiki/Ground-Control-Users-Guide
+
+- add how & where to mount electronics
  
 
 Reading list - 
