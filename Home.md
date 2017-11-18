@@ -40,7 +40,7 @@ This is a place meant to serve as a repository for information about the Mechani
 * [Smaller than Standard Frame]
 ---
 ### DIY Upgrades
-* Optional Parts and Upgrades (https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
+* [Optional Parts and Upgrades] (https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors)
 * [Dust Control]
 * [Noise Reduction]
 * [Sled Designs]
