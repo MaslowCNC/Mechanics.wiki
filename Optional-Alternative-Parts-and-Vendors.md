@@ -21,3 +21,4 @@ The following vendors have been found to have parts that are useful to the Maslo
   * [Woodstock 110V Paddle Switch](http://www.grizzly.com/products/110V-Paddle-Switch/D4160) 
   * [POWERTEC 71007 110/220V Paddle Switch](https://www.amazon.com/POWERTEC-71007-220V-Paddle-Switch/dp/B00KPEEPAW)
   * Other examples can be easily found on Amazon, Ebay
+* PID speed controller for router (http://www.vhipe.com/product-private/SuperPID-Home.htm)
