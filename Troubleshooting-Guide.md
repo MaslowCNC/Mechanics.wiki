@@ -11,3 +11,13 @@ This guide is a starting place to identify and solve issues with your machine. I
 | Seeing "unable to resolve position" error             |  Run **Actions->Calibrate Chain Lengths**                   |
 | Inaccurate cutting after previously accurate test shape (you may have had subsequent chain slippage) |  Redo **Actions->Calibrate Chain Lengths**                   |
 | Timeout Errors uploading firmware             |  Make sure to quit GroundControl                  |
+
+
+Losing power while the machine is moving is going to mess up your home position. The position is saved to nonvolatile memory two seconds after the machine stops so a power outage while the machine is stopped won’t cause any loss of position
+
+When you turn the computer back on and launch Ground Control the file you were cutting and it’s position on the sheet will be saved. To resume the cut you will need to do Actions -> Calibrate Chain Lengths Automatic to restore the home position. You can then use these buttons:
+
+![buttons](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/4/43e594d6b18e6f7102a1dbadac779690d7a32963.png)
+
+to fast forward through the file until the point you want to resume.
+
