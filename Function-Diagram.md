@@ -4,7 +4,7 @@ The purpose of this wiki page is to provide the community with a visual aid of t
 
 Each of the key building blocks are out outlined in the Function Block Diagram. Links will be provided for each block with more detailed explanations.
 
-href://github/insoleaf/images/MaslowCNCFunctionalDiagram.png)
+href://github/insoleaf/images/MaslowCNCFunctionalDiagram.png
 
 
 
