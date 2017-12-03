@@ -17,3 +17,5 @@
 ### [Tested Bits List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
 
 ### [Discussion of Accuracy Issues](https://github.com/MaslowCNC/Mechanics/wiki/Accuracy-Issues)
+
+### [How to assemble a Triangulation Linkage Kit](https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instructions-for-Triangulation-Linkage-Kit)
