@@ -10,4 +10,6 @@ Each of the key building blocks are out outlined in the Function Block Diagram. 
 ## Maslow CNC Motor Shield
 
 This is currently under development and will be the next section to be updated
- 
+
+### H-Bridge Driver
+![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplaination.png)
