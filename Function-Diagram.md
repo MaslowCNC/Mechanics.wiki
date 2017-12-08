@@ -7,5 +7,7 @@ Each of the key building blocks are out outlined in the Function Block Diagram. 
 ![overview](https://github.com/insoleaf/images/raw/master/MaslowCNCFunctionalDiagramV0.3.jpeg)
 
 
+## Maslow CNC Motor Shield
 
+This is currently under development and will be the next section to be updated
  
