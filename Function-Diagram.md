@@ -9,7 +9,7 @@ Each of the key building blocks are out outlined in the Function Block Diagram. 
 
 ## Maslow CNC Motor Shield
 
-This is currently under development and will be the next section to be updated
+The Maslow CNC Motor Shield is the bridge between the Maslow CNC firmware running on the Maga Compatible 2560 and the DC motors that are to be controlled.
 
 ### H-Bridge Driver
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
