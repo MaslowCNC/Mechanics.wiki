@@ -26,10 +26,15 @@ The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on 
 
 The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes. 
 
+The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connect Motor. Figure XX illustrates 
+
+
 
 The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
+
+
 
 ### Axis Interface Header
 
