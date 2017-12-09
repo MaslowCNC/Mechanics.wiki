@@ -17,20 +17,15 @@ The Maslow CNC Motor Shield is composed of the following functional blocks
 * H-Bridge Driver
 * Axis Interface Header
 
-   
-*H-Bridge Driver    Hardware to control the direction and speed of the connected DC Motors
-*Axis Interface header   Connects the Maslow CNC Motor Shield with the Motor and Encoder 
-
 ### Arduino I/O interface
 Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O pins
 
 ### H-Bridge Driver
-The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation in order to achieve the desired positioning of the system based on the G-Code commands sent  to the Arduino firmware from the Ground Control Software running on a connected PC. 
 
-Figure 3 outlines a simplified picture of the H-Bridge Driver 
+The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation. 
 
+The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes. 
 
-Figure 3
 
 The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
 
