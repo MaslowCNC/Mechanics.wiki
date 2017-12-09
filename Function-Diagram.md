@@ -1,8 +1,8 @@
 # Maslow CNC Functional Block Diagram
 
-The purpose of this wiki page is to provide the community with a visual aid of the Maslow CNC System in the form of a high level Functional Block Diagram. It is hoped this will aid understanding, facilitate continuous improvement, promote widespread adoption of the system and reduce the time it takes to start making the projects of the future.
+The purpose of this wiki page is to provide the community with a visual aid of the functional components of the Maslow CNC System in the form of a high level Function Block Diagram. It is hoped this will aid understanding, facilitate continuous improvement, promote widespread adoption of the system and reduce the time it takes to start making the projects of the future.
 
-Each of the key building blocks of the Maslow CNC system are outlined in the Function Block Diagram outlined in Figure 1. Further detail will be provided for each of the building blocks for those members of the community that want to understand the nitty gritty of how everything works so that they may adapt it to their purposes or use it as a guide when trouble shooting. 
+Each of the key building blocks of the Maslow CNC system are outlined in the Function Block Diagram outlined in Figure 1. Further detail will be provided for each of the building blocks for those members of the community that want to understand the nitty gritty of how everything works so that they may adapt the system to suit their needs or use it as a guide when trouble shooting. 
 
 ![overview](https://github.com/insoleaf/images/raw/master/MaslowCNCFunctionalDiagramV0.3.jpeg)
 Figure 1
@@ -15,7 +15,7 @@ The Maslow CNC Motor Shield is composed of the following functional blocks
  
 * Arduino I/O Interface
 * H-Bridge Driver
-* Axis Interface Header
+* Motor I/O interface
 
 ### Arduino I/O interface
 Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O pins
@@ -24,9 +24,11 @@ Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O 
 
 The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation. 
 
-The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes. 
+The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path.
 
-The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connect Motor. Figure XX illustrates 
+The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. 
+
+In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed.   
 
 ![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
 
@@ -34,8 +36,6 @@ The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
 
-
-
-### Axis Interface Header
+### Motor I/O Interface
 
 Connects the Maslow CNC Motor Shield with the Motor and Encoder 
