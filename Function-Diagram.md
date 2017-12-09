@@ -12,9 +12,10 @@ Figure 1
 The Maslow CNC Motor Shield is the bridge between the Maslow CNC firmware running on the Arduino Compatible Mega 2560 and the DC motors that are to be controlled.
 
 The Maslow CNC Motor Shield is composed of the following functional blocks
-*1    Arduino I/O Interface    Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O pins
-*2    H-Bridge Driver    Hardware to control the direction and speed of the connected DC Motors
-*3    Interface header   Connects the Maslow CNC Motor Shield with the Motor and Encoder 
+ 
+*Arduino I/O Interface    Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O pins
+*H-Bridge Driver    Hardware to control the direction and speed of the connected DC Motors
+*Interface header   Connects the Maslow CNC Motor Shield with the Motor and Encoder 
 
 
 ### H-Bridge Driver
