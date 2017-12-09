@@ -28,7 +28,7 @@ The Maslow CNC firmware determines the required direction of rotation and speed 
 
 The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connect Motor. Figure XX illustrates 
 
-
+![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
 
 The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
 
