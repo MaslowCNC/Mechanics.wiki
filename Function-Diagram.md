@@ -5,7 +5,8 @@ The purpose of this wiki page is to provide the community with a visual aid with
 Each of the key building blocks of the Maslow CNC system are outlined in the Function Block Diagram shown in Figure 1. Further detail will be provided for each of the building blocks for those members of the community that want to understand the nitty gritty of how everything works so that they may adapt the system to suit their needs or use it as a guide when trouble shooting. 
 
 ![overview](https://github.com/insoleaf/images/raw/master/MaslowCNCFunctionalDiagramV0.3.jpeg)
-Figure 1
+
+_**Figure 1**_
 
 ## Maslow CNC Motor Shield
 
@@ -30,7 +31,7 @@ In the context of DC Motor Speed Control, the voltage applied to the DC Motor is
 
 ![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
 
-Figure 2
+_**Figure 2**_
 
 For those not familiar with Pulse Width Modulation (PWM) lets go over some basics that will explain how it works. More detail of how this signal is generated will be provided in the Firmware sections of this Wiki. 
 
@@ -41,6 +42,8 @@ generated when the signal is held in the high state (On, Logical "1") for a fixe
 The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 3 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
+
+_**Figure 3**_
 
 ### Motor I/O Interface
 
