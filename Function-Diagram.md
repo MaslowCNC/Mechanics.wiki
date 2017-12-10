@@ -9,7 +9,7 @@ Figure 1
 
 ## Maslow CNC Motor Shield
 
-The Maslow CNC Motor Shield is the bridge between the Maslow CNC firmware running on the Arduino Compatible Mega 2560 and the DC motors that are to be controlled.
+The Maslow CNC Motor Shield is the bridge between the Maslow CNC firmware running on an Arduino Compatible Mega 2560 and the DC motors that are to be controlled.
 
 The Maslow CNC Motor Shield is composed of the following functional blocks
  
@@ -22,17 +22,17 @@ Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O 
 
 ### H-Bridge Driver
 
-The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation. 
+The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation.
 
-The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path.
+The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path. These are interpreted by the CNC Firmware and digital signals are sent to the H-Bridge driver IC. On the H-Bridge driver chip, 2 digital inputs are allocated for Motor State (Forward, Reverse, Freewheel, Halt) and 1 digital input to control the motor speed.
 
-The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. 
-
-In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed.   
+In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed. In the Digital Domain the speed of the motor can be controlled by regulating the effective or average voltage that the motor sees by applying a technique known as pulse width modulation. This is illustrated in Figure 2 
 
 ![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
+Figure 2
 
-The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
+
+The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
 
