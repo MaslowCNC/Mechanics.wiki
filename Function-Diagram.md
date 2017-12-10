@@ -35,7 +35,7 @@ _**Figure 2**_
 
 For those not familiar with Pulse Width Modulation (PWM) lets go over some basics that will explain how it works. More detail of how this signal is generated will be provided in the Firmware sections of this Wiki. 
 
-A pulse is an electronic signal that is of finite duration, has a beginning and end and a time from beginning and end that can be measured. These finite pulses have a finite length in time which is considerably small.
+A pulse is an electronic signal that is of finite duration, has a beginning and end and a time from beginning and end that can be measured. These finite pulses have a finite length in time which is considerably small. We refer to Ton as the finite length of time the electrical signal was present i.e held in the high state (ON, Logical "1")
 
 generated when the signal is held in the high state (On, Logical "1") for a fixed period of time Ton, periodically without changing the frequency of this signal. By doing this the width of the pulse has been modulated and hence the name Pulse Width Modulation.
 
