@@ -22,17 +22,23 @@ Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O 
 
 ### H-Bridge Driver
 
-The purpose of a H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation.
+The purpose of the H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation.
 
-The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path. These are interpreted by the CNC Firmware and digital signals are sent to the H-Bridge driver IC. On the H-Bridge driver chip, 2 digital inputs are allocated for Motor State (Forward, Reverse, Freewheel, Halt) and 1 digital input to control the motor speed.
+The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path. These are interpreted by the CNC Firmware and digital signals are sent to the H-Bridge driver IC. On the H-Bridge driver chip, 2 digital inputs are allocated for the Motor State (Forward, Reverse, Freewheel, Halt) and 1 digital input to control the motor speed.
 
-In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed. In the Digital Domain the speed of the motor can be controlled by regulating the effective or average voltage that the motor sees by applying a technique known as pulse width modulation. This is illustrated in Figure 2 
+In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed. In the Digital Domain the speed of the motor can be controlled by regulating the effective or average voltage that the motor sees by applying a technique known as pulse width modulation. This is illustrated in Figure 2. It shows that by varying the width of the on pulse for a fixed period the effective supply rail voltage seen by the motor can be changed and hence the speed of the motor can be controlled.
 
 ![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
+
 Figure 2
 
+For those not familiar with Pulse Width Modulation (PWM) lets go over some basics that will explain how it works. More detail of how this signal is generated will be provided in the Firmware sections of this Wiki. 
 
-The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. 
+A pulse is an electronic signal that is of finite duration, has a beginning and end and a time from beginning and end that can be measured. These finite pulses have a finite length in time which is considerably small.
+
+generated when the signal is held in the high state (On, Logical "1") for a fixed period of time Ton, periodically without changing the frequency of this signal. By doing this the width of the pulse has been modulated and hence the name Pulse Width Modulation.
+
+The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 3 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanation.png)
 
