@@ -18,17 +18,22 @@ The Maslow CNC Motor Shield is composed of the following functional blocks
 * H-Bridge Driver
 * Motor I/O interface
 
-Figure 2 details the electronic schematic of the Maslow CNC Motor Shield. Don't be too concerned if it looks a little daunting as we will be going over the functional components that will provide the necessary clarity to understand how it all works
+Figure 2 details the electronic schematic of the Maslow CNC Motor Shield v1.2. Please be aware that depending on the PCB version of your Maslow CNC Motor Shield there are different pin mappings. These will be detailed in the Arduino I/O interface section. Don't be too concerned if the schematic looks a little daunting as we will be going over the functional components that will provide the necessary clarity to understand how it all works. . 
 
 ![overview](https://github.com/insoleaf/images/raw/master/MaslowCNCMotorControllerShieldIO.jpeg)
 
 _**Figure 2**_
 
-
-
-
 ### Arduino I/O interface
-Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O pins
+
+The Arduino I/O interface consists of pins on the Arduino board that are made available to the Maslow CNC Motor Shield. Some of these will be programmed as outputs and some as inputs.
+
+Depending on the PCB version of your Maslow CNC Motor Shield there are different pin mappings which can be found in CNC_funtions.h
+
+A summary of the different pin mappings is listed below
+1. Encoder 1A
+1. Encoder 1B
+ 
 
 ### H-Bridge Driver
 
