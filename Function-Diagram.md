@@ -43,6 +43,10 @@ For those not familiar with Pulse Width Modulation (PWM) lets go over some basic
 
 A pulse is an electronic signal that is of finite duration, has a beginning and end and a time from beginning and end that can be measured. These finite pulses have a finite length in time which is considerably small. We refer to Ton as the finite length of time the electrical signal was present i.e held in the high state (ON, Logical "1")
 
+![overview](https://github.com/insoleaf/images/raw/master/PWMImage2.png)
+![overview](https://github.com/insoleaf/images/raw/master/PWMImage3.jpeg)
+
+
 generated when the signal is held in the high state (On, Logical "1") for a fixed period of time Ton, periodically without changing the frequency of this signal. By doing this the width of the pulse has been modulated and hence the name Pulse Width Modulation.
 
 The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 4 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
