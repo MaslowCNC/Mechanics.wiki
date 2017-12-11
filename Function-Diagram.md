@@ -47,7 +47,7 @@ generated when the signal is held in the high state (On, Logical "1") for a fixe
 
 The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 4 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
 
-![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanationV0.1.png)
+![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanationV0.1.jpeg)
 
 _**Figure 4**_
 
