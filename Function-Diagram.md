@@ -35,7 +35,7 @@ The Maslow CNC firmware determines the required direction of rotation and speed 
 
 In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed. In the Digital Domain the speed of the motor can be controlled by regulating the effective or average voltage that the motor sees by applying a technique known as pulse width modulation. This is illustrated in Figure 3. It shows that by varying the width of the on pulse for a fixed period the effective supply rail voltage seen by the motor can be changed and hence the speed of the motor can be controlled.
 
-![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematic.jpeg)
+![overview](https://github.com/insoleaf/images/raw/master/PWMHbridgeMotorSchematicV0.1.jpeg)
 
 _**Figure 3**_
 
