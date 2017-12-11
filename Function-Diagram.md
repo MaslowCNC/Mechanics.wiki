@@ -31,7 +31,7 @@ Interface pins that connection the Maslow CNC Motor Shield with the Arduino I/O 
 
 The purpose of the H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation.
 
-The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path. These are interpreted by the CNC Firmware and digital signals are sent to the H-Bridge driver IC. On the H-Bridge driver chip, 2 digital inputs are allocated for the Motor State (Forward, Reverse, Freewheel, Halt) and 1 digital input to control the motor speed.
+The Maslow CNC firmware determines the required direction of rotation and speed of individual motors based on where the machine has been asked to move (cutting path). These move commands are sent to the Maslow CNC Firmware from the PC Based Ground Control Software in the form of CNC G-Codes which describe the desired cutting path. These are interpreted by the CNC Firmware and digital signals are sent to the H-Bridge driver IC. On the H-Bridge driver chip, each motor is allocated 2 digital inputs for the Motor State (Forward, Reverse, Freewheel, Halt) and 1 digital input to control the motor speed .
 
 In the context of DC Motor Speed Control, the voltage applied to the DC Motor is directly proportional to the motor speed. In the Digital Domain the speed of the motor can be controlled by regulating the effective or average voltage that the motor sees by applying a technique known as pulse width modulation. This is illustrated in Figure 3. It shows that by varying the width of the on pulse for a fixed period the effective supply rail voltage seen by the motor can be changed and hence the speed of the motor can be controlled.
 
@@ -43,16 +43,39 @@ For those not familiar with Pulse Width Modulation (PWM) lets go over some basic
 
 A pulse is an electronic signal that is of finite duration, has a beginning and end and a time from beginning to end that can be measured. These finite pulses have a finite length in time which is considerably small. We refer to Ton as the finite length of time the electrical signal was present i.e held in the high state (ON, Logical "1"). We refer to Toff as the finite length of time the electrical signal was not present i.e held in the low stage (OFF, Logical "0").
 
-When the electrical signal is held in the high state (ON, Logical "1") for a fixed period of time 'Ton' without changing the frequency of the signal we say the width of the pulse has been modulated and hence the name Pulse Width Modulation.
+When the electrical signal is held in the high state (ON, Logical "1") for a fixed period of time 'Ton' without changing the frequency of the signal we say the width of the pulse has been modulated and hence the name Pulse Width Modulation. You will see in Figure 4 that there are is a pulse train where the width of the pulse has been varied and in the context of DC motor control that the Average Voltage that will be seen by the motor can be varied by changing the width of the pulse for a fixed Period (T) or fixed frequency (F=1/T)
 
 ![overview](https://github.com/insoleaf/images/raw/master/PWMImage2.png)
+
+_**Figure 4**_
+
+If the Electric Signal changes from Ton to Toff with continuous and equal intervals of time we say the pulse is periodic and its period is equal to at the amount of time the signal was present (Ton) plus the amount of time the electric Signal was not Present (Toff).
+
+Period = T = Ton + Toff
+
+Another electrical measurement you may of heard of is frequency. Frequency is how many times on a per second basis something is happening. In the case of PWM how many times the pulse when ON and OFF on any given second. Taking the inverse of the Period (T) we get frequency of the PWM signal
+
+Frequency = 1/T = 1/(Ton+Toff)
+
+The frequency of the electrical signal that is Pulse Width Modulated (PWM) is an important concept that needs to be understood as the system receiving the PWM signal (in this case the motor) will be tolerant of a particular frequency and intolerant of other frequencies which may may have undesired effects on the system receiving the PWM signal.
+
+By maintaining a fixed period between the ON/OFF signal any change to the time on (Ton) must also result in a change to the time off (Toff). This is very important as it provides us with a measurement of the Duty Cycle (DC) which is the percentage of how much time the electric signal was on (Ton) compared to the total Period (Ton+Toff). The duty cycle is measured as a percentage
+
+Duty Cycle = (Ton/(Ton+Toff))*100%
+
+As a rule of thumb as the amount of time (Ton) of the signal increases so does the Duty Cycle percentage.
+
+
+
 ![overview](https://github.com/insoleaf/images/raw/master/PWMImage3.jpeg)
 
-The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 4 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
+_**Figure 5**_
+
+The L298P H-Bridge Driver Chip provides a very simple digital interface for controlling the Speed and direction of a Connected Motor. The Maslow CNC Motor Shield has two ST L298P H-Bridge Driver Chips. Each Driver Chip can Control two DC motors independently meaning that is possible to control up to four DC motors from the Motor Control Shield. Figure 5 is a schematic of the internal composition of the L298P h-Bridge Driver. The markup on this schematic is used to explain 
 
 ![overview](https://github.com/insoleaf/images/raw/master/L298PHBridgeExplanationV0.1.jpeg)
 
-_**Figure 4**_
+_**Figure 5**_
 
 ### Motor I/O Interface
 
