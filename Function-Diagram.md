@@ -42,8 +42,8 @@ A summary of the different pin mappings for each version of the PCB are listed b
 | Encoder 3B       | 20                 | 3                  | 3                 |
 | INT1             | 9                  | 6                  | 4                 |
 | INT2             | 8                  | 4                  | 6                 |
-| INT3             | 10                 | 9                  | 7                 |
-| INT4             | 11                 | 7                  | 9                 |
+| INT3             | 11                 | 9                  | 7                 |
+| INT4             | 10                 | 7                  | 9                 |
 | INT5             | 12                 | 10                 | 11                |
 | INT6             | 13                 | 11                 | 12                |
 | ENA              | 6                  | 5                  | 5                 |
