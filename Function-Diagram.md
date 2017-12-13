@@ -30,9 +30,8 @@ The Arduino I/O interface consists of pins on the Arduino board that are made av
 
 Depending on the PCB version of your Maslow CNC Motor Shield there are different pin mappings which can be found in CNC_funtions.h
 
-A summary of the different pin mappings is listed below
-1. Encoder 1A
-1. Encoder 1B
+A summary of the different pin mappings for each version of the PCB are listed below
+
  
 
 ### H-Bridge Driver
@@ -92,6 +91,8 @@ Connects the Maslow CNC Motor Shield with the Motor and Encoder
 
 # Arduino Hardware
 
-## Interrupt Event Handling
+Coming Soon
 
+## Interrupt Event Handling
+Coming Soon
 
