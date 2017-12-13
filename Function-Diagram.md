@@ -32,7 +32,12 @@ Depending on the PCB version of your Maslow CNC Motor Shield there are different
 
 A summary of the different pin mappings for each version of the PCB are listed below
 
- 
+| Pin Description  | PCB Version 1.0 Pin| 
+| -----------------|:------------------:|
+| Encoder 1A       | 18                 |
+| Encoder 1B       | 19                 |
+| Encoder 2A       | 2                  |
+
 
 ### H-Bridge Driver
 
