@@ -32,11 +32,27 @@ Depending on the PCB version of your Maslow CNC Motor Shield there are different
 
 A summary of the different pin mappings for each version of the PCB are listed below
 
-| Pin Description  | PCB Version 1.0 Pin| 
-| -----------------|:------------------:|
-| Encoder 1A       | 18                 |
-| Encoder 1B       | 19                 |
-| Encoder 2A       | 2                  |
+| Pin Name         | PCB Version 1.0 Pin| PCB Version 1.1 Pin|PCB Version 1.2 Pin|
+| -----------------|:------------------:|:------------------:|:-----------------:|
+| Encoder 1A       | 18                 | 20                 | 20                |
+| Encoder 1B       | 19                 | 21                 | 21                |
+| Encoder 2A       | 2                  | 19                 | 19                |
+| Encoder 2B       | 3                  | 18                 | 18                |
+| Encoder 3A       | 21                 | 2                  | 2                 |
+| Encoder 3B       | 20                 | 3                  | 3                 |
+| INT1             | 9                  | 6                  | 4                 |
+| INT2             | 8                  | 4                  | 6                 |
+| INT3             | 10                 | 9                  | 7                 |
+| INT4             | 11                 | 7                  | 9                 |
+| INT5             | 12                 | 10                 | 11                |
+| INT6             | 13                 | 11                 | 12                |
+| ENA              | 6                  | 5                  | 5                 |
+| ENB              | 7                  | 8                  | 8                 |
+| ENC              | 5                  | 12                 | 10                |
+| AUX1             | 17                 | 17                 | 17                |
+| AUX2             | 16                 | 16                 | 16                |
+| AUX3             | 15                 | 15                 | 15                |
+| AUX4             | 14                 | 14                 | 14                |
 
 
 ### H-Bridge Driver
@@ -100,4 +116,3 @@ Coming Soon
 
 ## Interrupt Event Handling
 Coming Soon
-
