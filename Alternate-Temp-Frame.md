@@ -28,7 +28,7 @@ see the pictures below -
 
 ![Fig. #3](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/0/01c6e21a6265f093196f14a40362500e5275e3bf.jpg)
 
-(if you zoom in there are pencil notes on thre plywood)
+(if you zoom in there are pencil notes on the plywood, in the figure above)
 
 ![Fig. #4](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/a/ac0aeb48065b06073510a0268d1da09ec652544d.jpg)
 
