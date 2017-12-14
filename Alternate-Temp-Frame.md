@@ -4,4 +4,4 @@ lets have a conversation about 2x4’s and fastening systems. For my non US peep
 
 One of the figures below shows this -
 
-https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/b/b6e5e301061e2fd723d904c23bc2a81e5e126a9b.jpg
+![Fig. #1](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/b/b6e5e301061e2fd723d904c23bc2a81e5e126a9b.jpg)
