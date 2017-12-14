@@ -1,6 +1,6 @@
 Place holder - work in progress ...
 
-lets have a conversation about 2x4’s and fastening systems. For my non US peeps please alter to MM in your head. I’m going to toss a premise out. If anyone wishes to argue or dispute it I will be glad to participate as long as you create a new thread where we can debate it. For the sake of argument we are going ot say a 2 x 4 is resistant to bending more on the edge of the 2 x4 rather that the 4x2 edge due to bias.
+Lets have a conversation about 2x4’s and fastening systems. For my non US peeps please alter to MM in your head. I’m going to toss a premise out. If anyone wishes to argue or dispute it I will be glad to participate as long as you create a new thread where we can debate it. For the sake of argument we are going ot say a 2 x 4 is resistant to bending more on the edge of the 2 x4 rather that the 4x2 edge due to bias.
 
 One of the figures below shows this -
 
@@ -27,6 +27,7 @@ Now to stiffen the build I added a 2 x 4 x 8ft I had laying around on a diagonal
 see the pictures below -
 
 ![Fig. #3](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/0/01c6e21a6265f093196f14a40362500e5275e3bf.jpg)
+
 (if you zoom in there are pencil notes on thre plywood)
 
 ![Fig. #4](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/a/ac0aeb48065b06073510a0268d1da09ec652544d.jpg)
@@ -44,4 +45,6 @@ Would be nice if you could add he metric values in braces
 This could spare Metric minds a headache or two. :slight_smile:
 
 - http://www.metric-conversions.org/converter.htm
+
+I will add Metric conversion as time permits, until then please use the link above.
 
