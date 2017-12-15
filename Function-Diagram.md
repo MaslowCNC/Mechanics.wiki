@@ -133,11 +133,11 @@ _**Figure 5**_
 Coming Soon 
 
 
-# Arduino Hardware
+# 3.0 Arduino Hardware
 
 Coming Soon
 
-## Interrupt Event Handling
+## 3.1 Interrupt Event Handling
 
 Work in progress
 ![overview](https://github.com/insoleaf/images/raw/master/Atmel2560-TimerCounterBlockDiagram.jpeg)
