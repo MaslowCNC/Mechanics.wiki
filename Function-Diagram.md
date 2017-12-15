@@ -51,7 +51,7 @@ _**Figure 2**_
 
 The Arduino I/O interface consists of pins on the Arduino board that are made available to the Maslow CNC Motor Shield. Some of these will be programmed as outputs and some as inputs.
 
-Depending on the PCB version of your Maslow CNC Motor Shield there are different pin mappings which can be found in CNC_funtions.h
+Depending on the PCB version of your Maslow CNC Motor Shield there are different pin mappings.
 
 A summary of the different pin mappings for each version of the PCB are listed below
 
