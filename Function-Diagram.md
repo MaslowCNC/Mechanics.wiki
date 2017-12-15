@@ -1,3 +1,25 @@
+# Maslow CNC Background
+
+The original kickstarter video outlined the Maslow CNC as a 4 x 8 foot CNC cutting machine designed to change the way you build everything from art projects to houses. Maslow lets you print things made from wood. 
+
+The intent of the Maslow CNC project is to allow people from all over the world to digitally collaborate to make amazing things. 
+
+The aim of the Maslow CNC project was to create a tool that was cheap, easy to use, inclusive and powerful. 
+
+To make this possible it was clear that the machine had to work with material in its native 4 x 8 foot form without taking up your entire garage or workshop.It needed to be affordable to purchase and ship. It had to be easy to assemble with no soldering, no programming and no fancy tools. It needed to be just as accurate as a person using power tools when cutting complex shapes.
+
+Functionally Maslow uses gear reduced DC motors with encoders and a closed loop feedback system to give high accuracy and high torque.
+
+Maslow comes as an easy to assemble kit, which includes every piece of hardware that you need expect two bricks, two sheets of ply and three 2x4’s. In addition if you don’t already own one you will need to purchase a fixed base router.
+
+Maslow can be put together in a weekend using only a Phillips screwdriver, a pair of pliers and a handsaw.
+
+Maslow connects to your Mac, Windows or Linux computer using a standard USB port 
+
+Building things digitally is the future and the Maslow team believe that it should be for everyone. This is an important technology and they have made the choice not to patent it. All of the designs, PCB layout, Firmware and Software are available for free on their website to anyone in the world.
+
+The teams hope is that When you design something to print you are encouraged to share your digital files so that anyone can benefit from it.
+
 # Maslow CNC Functional Block Diagram
 
 The purpose of this wiki page is to provide the community with a visual aid with respect to the functional components of the Maslow CNC System in the form of a high level Function Block Diagram. It is hoped this will aid understanding, facilitate continuous improvement, promote widespread adoption of the system and reduce the time it takes to start making the projects of the future.
@@ -7,6 +29,7 @@ Each of the key building blocks of the Maslow CNC system are outlined in the Fun
 ![overview](https://github.com/insoleaf/images/raw/master/MaslowCNCFunctionalDiagramV0.3.jpeg)
 
 _**Figure 1**_
+
 
 ## Maslow CNC Motor Shield
 
@@ -33,7 +56,7 @@ Depending on the PCB version of your Maslow CNC Motor Shield there are different
 A summary of the different pin mappings for each version of the PCB are listed below
 
 | Pin Name         | PCB Version 1.0 Pin| PCB Version 1.1 Pin|PCB Version 1.2 Pin|
-| -----------------|:------------------:|:------------------:|:-----------------:|
+|:----------------:|:------------------:|:------------------:|:-----------------:|
 | Encoder 1A       | 18                 | 20                 | 20                |
 | Encoder 1B       | 19                 | 21                 | 21                |
 | Encoder 2A       | 2                  | 19                 | 19                |
@@ -107,7 +130,7 @@ _**Figure 5**_
 
 ### Motor I/O Interface
 
-Connects the Maslow CNC Motor Shield with the Motor and Encoder 
+Work in progress 
 
 
 # Arduino Hardware
@@ -115,4 +138,6 @@ Connects the Maslow CNC Motor Shield with the Motor and Encoder
 Coming Soon
 
 ## Interrupt Event Handling
+
+Work in progress
 ![overview](https://github.com/insoleaf/images/raw/master/Atmel2560-TimerCounterBlockDiagram.jpeg)
