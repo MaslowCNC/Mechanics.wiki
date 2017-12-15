@@ -1,4 +1,4 @@
-# Maslow CNC Background
+# 1.0 Maslow CNC Background
 
 The original kickstarter video outlined the Maslow CNC as a 4 x 8 foot CNC cutting machine designed to change the way you build everything from art projects to houses. Maslow lets you print things made from wood. 
 
@@ -20,7 +20,7 @@ Building things digitally is the future and the Maslow team believe that it shou
 
 The teams hope is that When you design something to print you are encouraged to share your digital files so that anyone can benefit from it.
 
-# Maslow CNC Functional Block Diagram
+# 2.0 Maslow CNC Functional Block Diagram
 
 The purpose of this wiki page is to provide the community with a visual aid with respect to the functional components of the Maslow CNC System in the form of a high level Function Block Diagram. It is hoped this will aid understanding, facilitate continuous improvement, promote widespread adoption of the system and reduce the time it takes to start making the projects of the future.
 
@@ -31,7 +31,7 @@ Each of the key building blocks of the Maslow CNC system are outlined in the Fun
 _**Figure 1**_
 
 
-## Maslow CNC Motor Shield
+## 2.1 Maslow CNC Motor Shield
 
 The Maslow CNC Motor Shield is the bridge between the Maslow CNC firmware running on an Arduino Compatible Mega 2560 and the DC motors that are to be controlled. 
 
@@ -47,7 +47,7 @@ Figure 2 details the electronic schematic of the Maslow CNC Motor Shield v1.2. P
 
 _**Figure 2**_
 
-### Arduino I/O interface
+### 2.1.1 Arduino I/O interface
 
 The Arduino I/O interface consists of pins on the Arduino board that are made available to the Maslow CNC Motor Shield. Some of these will be programmed as outputs and some as inputs.
 
@@ -78,7 +78,7 @@ A summary of the different pin mappings for each version of the PCB are listed b
 | AUX4             | 14                 | 14                 | 14                |
 
 
-### H-Bridge Driver
+### 2.1.2 H-Bridge Driver
 
 The purpose of the H-Bridge Driver is to allow the Maslow CNC firmware running on the Arduino to control the direction and speed of motor rotation.
 
@@ -128,9 +128,9 @@ The L298P H-Bridge Driver Chip provides a very simple digital interface for cont
 
 _**Figure 5**_
 
-### Motor I/O Interface
+### 2.1.3 Motor I/O Interface
 
-Work in progress 
+Coming Soon 
 
 
 # Arduino Hardware
