@@ -11,10 +11,14 @@ The motor has a band that supports the magnetic flux. On it is stamped ‘K-8F77
 
 Hope this was interesting and maybe helpful.
 
-
 ## How Worm Gears Work
 
 Currently the X & Y axis motors are worm gear motors. The video below explains how worm gear motors work to give you an appreciation of its purpose and capabilities 
 
 https://youtu.be/b0h7XEI0W1Q
+
+If you want to gain a better understanding of how to calculate gear ratio's as well as gain a better understanding of the torque associated with gear trains then check out these two video links as they will come in very useful.
+
+https://youtu.be/D_i3PJIYtuY
+https://youtu.be/nYXCMs4a4BY
 
