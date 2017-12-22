@@ -10,3 +10,11 @@ The output shaft side of the motor has threaded holes for mounting with M4 screw
 The motor has a band that supports the magnetic flux. On it is stamped ‘K-8F773E222’
 
 Hope this was interesting and maybe helpful.
+
+
+## How Worm Gears Work
+
+Currently the X & Y axis motors are worm gear motors. The video below explains how worm gear motors work to give you an appreciation of its purpose and capabilities 
+
+https://youtu.be/b0h7XEI0W1Q
+
