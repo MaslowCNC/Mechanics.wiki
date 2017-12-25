@@ -190,7 +190,5 @@ This page is intended to help describe builder's experience using MaslowCNC to c
 |Z-Axis Per Pass:| 1/4" (6.35mm) |
 |Stock Secured to frame by:| Clamps, screws, brad nails |
 |Stock Thickness:| 1/8" (3mm) - 1" (25mm) |
-|Material Notes:| Strong, relatively dimensionally stable (it doesn’t swell like solid wood), and can get wet without getting destroyed. However, you can have problems with tearout much like solid wood, which can ruin your finish. Also, because it is made up of layers of wood, it does not sculpt very well. Finally, plywood has a tendency to warp over time, especially in humid environments. 
-Plywood come in different varieties with Baltic Birch plywood being very good for clean cuts (normally more expensive than regular or sanded plywood)
-|
+|Material Notes:| Strong, relatively dimensionally stable (it doesn’t swell like solid wood), and can get wet without getting destroyed. However, you can have problems with tearout much like solid wood, which can ruin your finish. Also, because it is made up of layers of wood, it does not sculpt very well. Finally, plywood has a tendency to warp over time, especially in humid environments. Plywood come in different varieties with Baltic Birch plywood being very good for clean cuts (normally more expensive than regular or sanded plywood)|
 |Recommendations:| Structural components. |
