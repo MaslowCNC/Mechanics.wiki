@@ -2,9 +2,9 @@ Table of Contents
 
 ***
 
-## _**1.0 Maslow CNC Background**_
-## _**2.0 Maslow CNC Functional Block Diagram**_
-### _**2.1 Maslow CNC Motor Shield**_
+_**1.0 Maslow CNC Background**_
+_**2.0 Maslow CNC Functional Block Diagram**_
+_**2.1 Maslow CNC Motor Shield**_
 
 
 # 1.0 Maslow CNC Background
