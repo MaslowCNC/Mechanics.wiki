@@ -3,7 +3,7 @@ Here are links to the Build of Materals (BOM) for the Mechanical and electrical 
 * [https://github.com/MaslowCNC/Mechanics/wiki/DIY-Kit-Mechanical-Equivalent-Parts](https://github.com/MaslowCNC/Mechanics/wiki/DIY-Kit-Mechanical-Equivalent-Parts)
 * [https://github.com/MaslowCNC/Electronics/wiki/DIY-PCB-Parts-List](https://github.com/MaslowCNC/Electronics/wiki/DIY-PCB-Parts-List)
 
-Here is some info on the Z Xis Motor -
+Here is some info on the Z Axis Motor -
 
 A copy of the data sheet is here:
 
