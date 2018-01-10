@@ -8,6 +8,6 @@ Power ON/OFF
 
 https://forums.maslowcnc.com/t/auto-power-switch-for-router/406
 
-Daigram
+Diagram
 
 https://forums.maslowcnc.com/t/maslow-electronics-wiring-diagram-for-aux-outputs/1850
