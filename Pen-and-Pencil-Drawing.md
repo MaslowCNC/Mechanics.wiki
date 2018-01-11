@@ -37,7 +37,9 @@
   
 **Forum Discussion:**
 
+https://forums.maslowcnc.com/t/stupid-pet-tricks-pencil-cap/1146/12
+
 **Recommendations:**
 
-
+https://www.evernote.com/shard/s581/sh/362065fc-c39b-45be-b5a3-924e30d0bc23/0539b32dec8101e1
 ---
