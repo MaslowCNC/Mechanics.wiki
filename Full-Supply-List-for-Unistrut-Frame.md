@@ -14,3 +14,6 @@ at least:
 * 4x 1/4" standard (or airplane) nuts
 
 * 3/4" 4x8 sheet of plywood (type?)
+
+dust collection system
+Ridgid R22002
