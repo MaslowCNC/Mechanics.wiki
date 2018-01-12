@@ -13,6 +13,7 @@
 |12|1/4"x1.5"| steel washers|||
 |4|1/4" |standard (or airplane) nuts|||
 |2|3/4" 4x8 |plywood (type?)|||
-
-dust collection system
-Ridgid R22002
+|1||dust collection system|||
+|1||Ridgid R22002|||
+|1||Maslow CNC Kit|||
+|1||z axis kit|||
