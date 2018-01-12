@@ -1,3 +1,5 @@
+| Quantity | Item |
+
 * 6x “1/2 height” 10’ Superstrut (Home depot/lowes brand unistrut)
 * 1x “full height” 10’ Superstrut
 
