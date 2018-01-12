@@ -1,4 +1,5 @@
 | Quantity | Item |
+|---|---|
 |6|1/2 height 10' superstrut|
 
 * 6x “1/2 height” 10’ Superstrut (Home depot/lowes brand unistrut)
