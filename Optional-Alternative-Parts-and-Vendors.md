@@ -15,7 +15,7 @@ The following vendors have been found to have parts that are useful to the Maslo
 * [Tools for carrying large plywood sheets](https://granworks.com/which-panel-carrier-is-best/).  
 * Quick change router collet: [Musclechuck](http://www.musclechuck.com/)
 * Source for router bits: [BitsBits](https://bitsbits.com/)
-* [Composite nails](https://ancofastenersales.com/product/raptor-f15/) or [Composite finish nails](http://amzn.to/2mA9uU8), for securing workpieces.  Won't damage the bit if it hits them.
+* [Composite nails](https://ancofastenersales.com/product/raptor-f15/) or [alternate composite finish nails](http://amzn.to/2mA9uU8), for securing workpieces.  Won't damage the bit if it hits them.
 * Emergency STOP Button options: 
   * [Rockler Safety Switch](http://www.rockler.com/safety-power-tool-switch) 
   * [Woodstock 110V Paddle Switch](http://www.grizzly.com/products/110V-Paddle-Switch/D4160) 
