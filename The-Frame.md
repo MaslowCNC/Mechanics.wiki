@@ -33,7 +33,7 @@
 
 **Screws and Nails**
 * If securing your Stock Material to the Frame using wood screws or nails, make sure that any planned cutting routes will not pass near these fasteners. Not only can you send metal flying, but you'll run a good chance to ruin your Router Bit.
-* Small fully brass or aluminum could dull even carbide bits, but should generally be safe.  Still other fasteners or at least running a safety test yourself is recommended.
+* Small fully brass or aluminum could dull even carbide bits, but should generally be safe.  Still other fasteners or at least running a safety test yourself is recommended.  Ensure you do NOT use brass or aluminum colored or plated steel screws.  They can be especially dangerous.
 
 **Sacrificial Fasteners**
 * Composite Fasteners [are available](https://github.com/MaslowCNC/Mechanics/wiki/Optional-Alternative-Parts-and-Vendors) which can be milled through by the router without causing problems. 
