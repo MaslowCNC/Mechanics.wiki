@@ -74,13 +74,13 @@ Move the router to where you want to begin cutting the part. Notice that when th
 
 ### Step 10: Re-position the G-code
 
-Re-position the gcode to the current position of the router by clicking the **Define Origin** button in Ground Control. Note that the part will now be cut up and to the right of where the router is.
+Re-position the gcode to the current position of the router by clicking the **Define Home** button in Ground Control. Note that the part will now be cut up and to the right of where the router is.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Gcode%20Moved%20Over.JPG)
 
 ### Step 11: Cut the part
 
-You are now ready to cut your part. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Origin** to move the design to the router's current location. It's a good idea to do a practice run before cutting the part with the router off to get a feel for the process, or cut a practice part from some scrap wood.
+You are now ready to cut your part. You can begin the cut when you are ready by pressing the **Run** button. You can re-position the design on your wood by moving the machine using the arrow buttons and then clicking the **Define Home** to move the design to the router's current location. It's a good idea to do a practice run before cutting the part with the router off to get a feel for the process, or cut a practice part from some scrap wood.
 
 ### Step 12: Repeat
 
