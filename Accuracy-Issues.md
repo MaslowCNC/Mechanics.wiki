@@ -6,7 +6,7 @@ Currently we have two kind of kinematics available, the differences are in the s
 
 ## Traditional (what the maslow was initially shipped with)
 
-In this design, the sled is logically a T with the chains attacked to the top corners, the bit somewhere in the middle of the vertical stroke, and the center of gravity of the sled at the bottom of the T. If the chains are the same length, the sled is vertical. But if the chains are different lengths, the sled tilts, and the amount of tilt depends on the distance between where the chains bend, and how far down to the center of gravity, since the router bit is somewhere in the middle of this now sloping line, you need to know how far down the bit is to figure how far it's moved.
+In this design, the sled is logically a T with the chains attached to the top corners, the bit somewhere in the middle of the vertical stroke, and the center of gravity of the sled at the bottom of the T. If the chains are the same length, the sled is vertical. But if the chains are different lengths, the sled tilts, and the amount of tilt depends on the distance between where the chains bend, and how far down to the center of gravity, since the router bit is somewhere in the middle of this now sloping line, you need to know how far down the bit is to figure how far it's moved.
 
 As a result, to accurately calculate the location of the bit, the machine needs to know
 
