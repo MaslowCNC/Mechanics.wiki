@@ -25,10 +25,10 @@ most of the work can be done on a bench/table
 
 
 1. attach lower blocks to front legs
-   1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
-   1. put a spacer block narrow side against the bottom of the 60" piece
-   1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
-   1. Check that it is square and fasten it in place with glue and screws.
+  1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
+  1. put a spacer block narrow side against the bottom of the 60" piece
+  1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
+  1. Check that it is square and fasten it in place with glue and screws.
 
 1. attach kickers to front legs
     1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
