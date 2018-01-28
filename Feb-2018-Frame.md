@@ -25,22 +25,19 @@ most of the work can be done on a bench/table
 
 
 1. attach lower blocks to front legs
-  1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
-  1. put a spacer block narrow side against the bottom of the 60" piece
-  1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
-  1. Check that it is square and fasten it in place with glue and screws.
+   1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
+   1. put a spacer block narrow side against the bottom of the 60" piece
+   1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
+   1. Check that it is square and fasten it in place with glue and screws.
 
 1. attach kickers to front legs
-    1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
-    1. use spacer blocks under the combined legs to lift them 1.5" off the ground
-    1. put a spacer block narrow side against the bottom of the 60" piece
-    1. position the kicker against the ground and the spacer block (on what will be the outside of the front leg, so one on the left and the other on the right).
-    1. Check that it is square and fasten it in place with glue and screws. (checking that it is square can be resting the factory end against the ground)
+   1. use spacer blocks under the combined legs to lift them 1.5" off the ground
+   1. move the rear leg and spacer block to the other side of the front leg in the same arrangement as step 1
+   1. the spacer blocks attached in step 1 are on opposite sides of the front legs (the inside of each leg)
+   1. position the kicker against the ground and the spacer block (on what will be the outside of the front leg, so one on the left and the other on the right).
+   1. Check that it is square and fasten it in place with glue and screws. (checking that it is square can be resting the factory end against the ground)
 
-1. DANGER: This is one of two places in the build where the angles and distances
-1. are critical. Make sure that the kickers are as square to the front legs as you
-1. can make them. Use the same pieces of wood as spacers for attaching the kicker
-1. to each of the front legs.
+DANGER: This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
 1. attach the front legs to the rear legs
 1. a. position the rear leg next to the front leg, with the bottoms of the legs
