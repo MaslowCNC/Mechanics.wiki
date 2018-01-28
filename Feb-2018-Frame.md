@@ -37,7 +37,7 @@ most of the work can be done on a bench/table
    1. position the kicker against the ground and the spacer block (on what will be the outside of the front leg, so one on the left and the other on the right).
    1. Check that it is square and fasten it in place with glue and screws. (checking that it is square can be resting the factory end against the ground)
 
-DANGER: This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
+    **DANGER:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
 1. attach the front legs to the rear legs
 1. a. position the rear leg next to the front leg, with the bottoms of the legs
