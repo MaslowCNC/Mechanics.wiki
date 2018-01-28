@@ -63,12 +63,9 @@ most of the work can be done on a bench/table
    **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
 
 1. angle the rear legs
-1. a. pivot the rear legs so that the edge of the leg and the bottom corner of
-1. the rear kicker line up, the top edge of the kicker will extend slightly beyond
-1. the rear leg
-1. b. glue and screw in place)
-1. c. remove the bolt joining the legs (step 2d) to glue and screw that joint
-1. together.
+   1. pivot the rear legs so that the edge of the leg and the bottom corner of the rear kicker line up, the top edge of the kicker will extend slightly beyond the rear leg
+   1. glue and screw in place)
+   1. remove the bolt joining the legs (step 2d) to glue and screw that joint together.
 
 1. connect the front legs with cross-members
 1. a. attach one 82" cross-member across the top of the top blocks attached to
