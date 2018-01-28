@@ -69,6 +69,7 @@ most of the work can be done on a bench/table
 
 1. connect the front legs with cross-members
    1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
+   1. you can fasten the bottom crossmember to the chain guide wing to add more stability to the wing. 
    The bottom of the cross-member will be even with the top of the kicker (so you can position blocks/tabs under the cross-member and they will be in line with the part of the kicker that extends forward)
 
    **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
