@@ -65,38 +65,24 @@ most of the work can be done on a bench/table
 1. angle the rear legs
    1. pivot the rear legs so that the edge of the leg and the bottom corner of the rear kicker line up, the top edge of the kicker will extend slightly beyond the rear leg
    1. glue and screw in place)
-   1. remove the bolt joining the legs (step 2d) to glue and screw that joint together.
+   1. remove the bolt joining the legs (step 4) to add glue and replace the bolt
 
 1. connect the front legs with cross-members
-1. a. attach one 82" cross-member across the top of the top blocks attached to
-1. the front legs, glue and screw into the block
-1. b. attach the other 82" cross-member across the bottom of the bottom blocks,
-1. if you did step 3b correctly, the bottom of the cross-member will be even with
-1. the top of the kicker (so you can position blocks/tabs under the cross-member and
-1. they will be in line with the part of the kicker that extends forward)
+   1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
+   The bottom of the cross-member will be even with the top of the kicker (so you can position blocks/tabs under the cross-member and they will be in line with the part of the kicker that extends forward)
 
-1. DANGER: make sure the cross-members doe not slip and extend forward of the
-1. front leg, with the kicker sticking forward of the leg, and the rear leg at an
-1. angle, you have two things sticking forward, that can lift the front surface of
-1. the front leg off the ground
+   **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
 
 1. connect the verticals to the cross-members
-1. a. use the 24" diagonal brace pieces as spacers to position the verticals in
-1. from the blocks.
-1. b. glue and screw
+   1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks.
+   1. glue and screw
 
-1. NOTE: this is fastening into the end grain of the verticals, which is very
-1. weak, but these do not have much force against them (they just support the
-1. workpiece/waste-board) so we can get away with this. Optionally cut 4 more blocks
-1. and use them in the corners.
+   NOTE: this is fastening into the end grain of the verticals, which is very weak, but these do not have much force against them (they just support the workpiece/waste-board) so we can get away with this. 
+   Optionally cut 4 more blocks and use them in the corners.
 
 1. square the frame
-1. a. use a string or tape measure (requires an assistant), check that the
-1. diagonal distances between the corners of the cross-members are the same. If they
-1. are not, rack the frame until they match (push on the corners with the longest
-1. distance to distort the shape)
-1. b. glue/screw the 24" diagonal braces across the back of the frame to hold
-1. the frame in the right shape.
+   1. use a string or tape measure (requires an assistant), check that the diagonal distances between the corners of the cross-members are the same. If they are not, rack the frame until they match (push on the corners with the longest distance to distort the shape)
+   1. glue/screw the 24" diagonal braces across the back of the frame to hold the frame in the right shape.
 
 1. stand up the frame
 
