@@ -23,18 +23,12 @@ likely to be easier for people to understand than my pedantic text)
 This is ordered to keep things as small as possible as long as possible so that
 most of the work can be done on a bench/table
 
-1. attach kickers to front legs
-    1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
-    1. use spacer blocks under the combined legs to lift them 1.5" off the ground
-    1. put a spacer block narrow side against the bottom of the 60" piece
-    1. position the kicker against the ground and the spacer block (on what will be the outside of the front leg, so one on the left and the other on the right).
-    1. Check that it is square and fasten it in place with glue and screws. (checking that it is square can be resting the factory end against the ground)
 
 1. attach lower blocks to front legs
-    1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
-    1. put a spacer block narrow side against the bottom of the 60" piece
-    1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
-    1. Check that it is square and fasten it in place with glue and screws.
+   1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
+   1. put a spacer block narrow side against the bottom of the 60" piece
+   1. position the block to be attached against the ground and the spacer block end grain of the block should be against the ground
+   1. Check that it is square and fasten it in place with glue and screws.
 
 1. attach kickers to front legs
     1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
