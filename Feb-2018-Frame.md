@@ -54,20 +54,13 @@ most of the work can be done on a bench/table
    **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
 
 1. position the top cross-member block
-1. a. take one of the 45" verticals and set it against the block supporting the
-1. wing (make the bottom of the vertical even with the bottom of the block), clamp
-1. in place.
-1. b. position a block between the front leg and the top of the vertical, even
-1. with the top of the vertical, with the grain running front/back
-1. c. swing the back leg out of the way to get access to screws the block in
-1. place from the outside of the leg (otherwise you have to remove the vertical to
-1. drive the screws)
-1. d. glue and screw the block to the front leg.
+   1. take one of the 45" verticals and set it against the block supporting the wing
+   1. position a on edge at the top of this vertical
+   1. position another piece of lumber above the block, clamp in place (see diagram 6a)
+   1. remove the vertical and position the block flat against the leg, with the end grain forward.
+   1. glue and screw the block to the front leg.
 
-1. DANGER: make sure the block does not slip and extend forward of the front
-1. leg, with the kicker sticking forward of the leg, and the rear leg at an angle,
-1. you have two things sticking forward, that can lift the front surface of the
-1. front leg off the ground
+   **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
 
 1. angle the rear legs
 1. a. pivot the rear legs so that the edge of the leg and the bottom corner of
