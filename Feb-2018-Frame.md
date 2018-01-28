@@ -68,7 +68,7 @@ most of the work can be done on a bench/table
    **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
 1. connect the verticals to the cross-members
-   1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks.
+   1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical, note that you only have two brace pieces to use as your supports)
    1. glue and screw
 
    NOTE: this is fastening into the end grain of the verticals, which is very weak, but these do not have much force against them (they just support the workpiece/waste-board) so we can get away with this. 
