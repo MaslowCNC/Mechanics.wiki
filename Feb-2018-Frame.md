@@ -39,13 +39,13 @@ most of the work can be done on a bench/table
 
     **DANGER:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
-1. attach the front legs to the rear legs
-1. a. position the rear leg next to the front leg, with the bottoms of the legs
-1. even.
-1. b. place a block between the front and back legs at the top of the back leg
-1. c. glue and screw the block to the front leg.
-1. d. drill through the back leg and use a lag bolt to attach it to the block
-1. (or optionally drill through all three and use a through bolt)
+1. attach the leg spacer to the front legs
+   1. position the rear leg next to the front leg, with the bottoms of the legs even.
+   1. place a block between the front and back legs at the top of the back leg
+   1. glue and screw the block to the front leg.
+
+1. attach the rear legs to the front legs
+   1. drill through the back leg and use a lag bolt to attach it to the block installed in step 3 (or optionally drill through both legs and the block and use a through bolt)
 
 1. attach the chain support wings.
 1. a. lift the rear leg and place a 20" wing against the top of the rear kicker.
