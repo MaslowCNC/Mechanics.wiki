@@ -47,12 +47,6 @@ most of the work can be done on a bench/table
 1. attach the rear legs to the front legs
    1. drill through the back leg and use a lag bolt to attach it to the block installed in step 3 (or optionally drill through both legs and the block and use a through bolt)
 
-1. attach the chain support wings.
-   1. lift the rear leg and place a 20" wing against the top of the rear kicker. you may want to put a block under the outside end of the wing to keep the leg from tilting the wing.
-   1. fasten the wing to the leg (glue and screws).
-
-   **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
-
 1. position the top cross-member block
    1. take one of the 45" verticals and set it against the block supporting the wing
    1. position a on edge at the top of this vertical
@@ -60,7 +54,7 @@ most of the work can be done on a bench/table
    1. remove the vertical and position the block flat against the leg, with the end grain forward.
    1. glue and screw the block to the front leg.
 
-   **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
+   **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
 
 1. angle the rear legs
    1. pivot the rear legs so that the edge of the leg and the bottom corner of the rear kicker line up, the top edge of the kicker will extend slightly beyond the rear leg
@@ -69,10 +63,9 @@ most of the work can be done on a bench/table
 
 1. connect the front legs with cross-members
    1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
-   1. you can fasten the bottom crossmember to the chain guide wing to add more stability to the wing. 
    The bottom of the cross-member will be even with the top of the kicker (so you can position blocks/tabs under the cross-member and they will be in line with the part of the kicker that extends forward)
 
-   **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg, and the rear leg at an angle, you have two things sticking forward, that can lift the front surface of the front leg off the ground
+   **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
 1. connect the verticals to the cross-members
    1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks.
@@ -84,6 +77,23 @@ most of the work can be done on a bench/table
 1. square the frame
    1. use a string or tape measure (requires an assistant), check that the diagonal distances between the corners of the cross-members are the same. If they are not, rack the frame until they match (push on the corners with the longest distance to distort the shape)
    1. glue/screw the 24" diagonal braces across the back of the frame to hold the frame in the right shape.
+
+1. attach the diagonal braces
+   1. with the frame square, attach the diagonal braces to one of the crossmembers and the front leg
+
+1. connect the rear leg crossmember
+   1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
+
+1. prepare the top beam
+   1. clamp the 10" top beam supports with the non-factory end flush to the top of the legs on the outside of the front legs
+   1. center the top beam over the end of the top beam supports
+   1. drill through the top beam for lag bolts into the supports
+   1. drill pilot holes in the supports for the lag bolts
+   1. remove the top beam and unclamp the top beam supports
+
+1. attach the chain support wings
+   1. position the chain support wings so that they are against the rear kickers, and extend in even with the bottom block (an inch or two further works well)
+   1. glue/screw the wing boards to the front legs and the bottom crossmember.
 
 1. stand up the frame
 
