@@ -92,7 +92,7 @@ most of the work can be done on a bench/table
    1. remove the top beam and unclamp the top beam supports
 
 1. attach the chain support wings
-   1. position the chain support wings so that they are against the rear kickers, and extend in even with the bottom block (an inch or two further works well)
+   1. position the chain support wings so that they are against the rear kickers, and extend in even with the bottom block.
    1. glue/screw the wing boards to the front legs and the bottom crossmember.
 
 1. stand up the frame
