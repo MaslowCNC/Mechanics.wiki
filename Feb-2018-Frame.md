@@ -98,28 +98,20 @@ most of the work can be done on a bench/table
 1. stand up the frame
 
 1. attach the chain guide arms
-1. a. line the 12" pieces up with the top, outside corners of the wings and
-1. glue/screw them onto the wings. The placement of these is not critical
+   1. line the 12" pieces up with the top, outside corners of the wings and
+   1. glue/screw them onto the wings. The placement of these is not critical
 
 1. attach the top beam arms
-1. a. square up the 10" top beam arms against the top of the legs.
-1. b. glue and screw in place
+   1. square up the 10" top beam arms against the top of the legs.
+   1. glue and screw in place
 
-1. DANGER: This is the second place in the build where the angles and
-1. distances are critical. Make sure that the arms are as square to the front legs
-1. as you can make them, and that the edges (top AND back) are flush.
+   **DANGER:** This is the second place in the build where the angles and distances are critical. Make sure that the arms are as square to the front legs as you can make them, and that the edges (top AND back) are flush.
 
-1. prepare the top beam
-1. a. attach the motor mounts to the outer edges of the top edge of the top beam
-1. b. drill through the long dimension of the top beam for the bolts to hold it
-1. to the top beam arms (mounted in step 10). These holes should be ~80.5 inches
-1. apart, but since this will vary if cross-member lengths are slightly off or
-1. joints are not tight, check against the completed frame.
 
 1. mount the top beam
-1. a. attach the top beam flush with the front of the top beam arms.
+   1. attach the top beam flush with the front of the top beam arms.
 
-OPTION: Unistrut top beam
+**OPTION: Unistrut top beam**
 Unistrut is available from electrical supply stores, and most places that
 sell construction material for commercial buildings (in the US, Home Depot and
 Lowes carry it, but not always in stock). It is a 1 5/8 (41mm) channel that is
@@ -127,7 +119,7 @@ designed to hang things from easily. It is available with holes already in it
 and will be a little stiffer than stick lumber and will not distort with
 humidity changes.
 
-OPTION: Adjustable thickness machine.
+**OPTION: Adjustable thickness machine.**
 The stock machine can handle material up to about 1" thick. If you are
 going to work with material thicker than this, replace the top beam arms with
 12" long lengths of unistrut and you can then adjust the distance that the
@@ -137,12 +129,12 @@ the front of the legs. Adjust the top bar position so that the space between the
 top beam and the spacer matches the thickness of your waste-board and material
 being cut.
 
-OPTION: Folding machine
+**OPTION: Folding machine**
 In steps 1d and 5b bolt instead of glue/screw and skip step 5c. The 1d
 bolt will have to be removed to fold the machine, so you must use a hex-head
 through bolt there, but the other to are pivot joints and can use a lag bolt.
 
-OPTION: Feet
+**OPTION: Feet**
 After step 8 you can scribe the legs to the floor and cut them so they are
 flat and add leveling feet or casters. If you just cut them flat, you are giving
 up little bit of clearance for the bricks/dust hose to clear the floor.
