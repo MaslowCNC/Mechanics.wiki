@@ -86,7 +86,7 @@ most of the work can be done on a bench/table
 
 1. prepare the top beam
    1. clamp the 10" top beam supports with the non-factory end flush to the top of the legs on the outside of the front legs
-   1. center the top beam over the end of the top beam supports
+   1. center the top beam over the end of the top beam supports using one of the 16" wing arms
    1. drill through the top beam for lag bolts into the supports
    1. drill pilot holes in the supports for the lag bolts
    1. remove the top beam and unclamp the top beam supports
