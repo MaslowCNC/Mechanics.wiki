@@ -130,11 +130,11 @@ top beam and the spacer matches the thickness of your waste-board and material
 being cut.
 
 **OPTION: Folding machine**
-In steps 1d and 5b bolt instead of glue/screw and skip step 5c. The 1d
+In steps 2v and 6ii bolt instead of glue/screw and skip step 6iii. The 2v
 bolt will have to be removed to fold the machine, so you must use a hex-head
 through bolt there, but the other to are pivot joints and can use a lag bolt.
 
 **OPTION: Feet**
-After step 8 you can scribe the legs to the floor and cut them so they are
+After step 14 you can scribe the legs to the floor and cut them so they are
 flat and add leveling feet or casters. If you just cut them flat, you are giving
 up little bit of clearance for the bricks/dust hose to clear the floor.
