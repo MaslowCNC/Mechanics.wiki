@@ -1,12 +1,8 @@
-Thinking about a ‘no measurement assembly’ process (i.e., you need to measure
-and cut your pieces accurately, but once you have done that, you can put away
-the tape measure to assemble the machine (except for squaring it, which can be
-done with a piece of string).
+Assembly instructions for the Maslow frame. This process deliberately avoids specifying measurements. Instead everything is positions by using other boards that have been cut as spacers. This produces more consistent results
 
-To do this, I make use of the lengths that have been cut and tetris skills to
-make things the right length
+The only measurement that's needed is when you are squaring the frame, and that can be done with a piece of string (just use something that doesn't stretch)
 
-to keep everything square, you want to have a factory end on the 72" front legs,
+To keep everything square, you want to have a factory end on the 72" front legs,
 one of the 60" back legs, the 10" top beam supports, and two of the 24" pieces
 for the rear kickers (I’ll post a revised cut-list to show this grouping,
 probably graphically)
@@ -17,12 +13,22 @@ glue fails. “real woodworkers” can flatten/sand the surfaces and glue and cl
 instead of screwing and end up with a good, strong joint. Normal people should
 leave screws in place ￼
 
-@madgrizzle, you make good diagrams, can you diagram each step? (the diagrams are
-likely to be easier for people to understand than my pedantic text)
-
 This is ordered to keep things as small as possible as long as possible so that
 most of the work can be done on a bench/table
 
+**Options**
+There are a few common variations on this frame
+
+1. Folding Frame
+   Allow the rear legs to fold up to the front ones to allow the machine to be stored in less space
+2. feet/casters
+   Clean up the legs where they hit the floor and attach feet or casters to level/move the machine
+4. additional wasteboard support
+   Some people live in areas where the temperature/humidity can change rapidly, this can warp the plywood. Other people are experimenting with using sheets of foam for the wasteboard. By adding a couple extra boards to the Maslow, the main plywood board is not needed and the wasteboard can be mounted directly to the frame
+3. Support for cutting extra thick/thin material
+   By default, the Maslow can cut material up to about 1" thick, this variation allows for more thickness
+4. unistrut top beam
+   Unistrut is a metal beam commonly used to support pipes and conduit in industrial buildings. It avoids potential problems with the top beam warping or twisting over time
 
 1. attach lower blocks to front legs
    1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
