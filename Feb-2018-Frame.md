@@ -41,7 +41,10 @@ There are a few common variations on this frame
    1. move the rear leg and spacer block to the other side of the front leg in the same arrangement as step 1
    1. the spacer blocks attached in step 1 are on opposite sides of the front legs (the inside of each leg)
    1. position the kicker against the ground and the spacer block (on what will be the outside of the front leg, so one on the left and the other on the right).
-   1. Check that it is square and fasten it in place with glue and screws. (checking that it is square can be resting the factory end against the ground)
+   1. Check that it is square
+   1. Fasten to front leg
+      **Option** if you are building a folding frame, drill through the kicker, leg, and block to fasten with a removable bolt. For now, tighten the bolt so the kicker cannot move.
+      otherwise, fasten it in place with glue and screws
 
     **DANGER:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
@@ -73,7 +76,7 @@ There are a few common variations on this frame
 
    **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
-1. connect the verticals to the cross-members
+1. **Optional** connect the verticals to the cross-members
    1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical, note that you only have two brace pieces to use as your supports)
    1. glue and screw
 
@@ -87,7 +90,7 @@ There are a few common variations on this frame
 1. attach the diagonal braces
    1. with the frame square, attach the diagonal braces to one of the crossmembers and the front leg
 
-1. connect the rear leg crossmember
+1. **Optional** connect the rear leg crossmember
    1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
 
 1. prepare the top beam
