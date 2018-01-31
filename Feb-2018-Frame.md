@@ -100,15 +100,7 @@ There are a few common variations on this frame
    1. drill pilot holes in the supports for the lag bolts
    1. remove the top beam and unclamp the top beam supports
 
-1. attach the chain support wings
-   1. position the chain support wings so that they are against the rear kickers, and extend in even with the bottom block.
-   1. glue/screw the wing boards to the front legs and the bottom crossmember.
-
 1. stand up the frame
-
-1. attach the chain guide arms
-   1. line the 12" pieces up with the top, outside corners of the wings and
-   1. glue/screw them onto the wings. The placement of these is not critical
 
 1. attach the top beam arms
    1. square up the 10" top beam arms against the top of the legs.
