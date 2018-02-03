@@ -52,10 +52,10 @@ Assembly Instructions
 
 1. position the top cross-member block
    1. take the two 24" diagonals and set them against the lower block
-   1. position another piece of lumber above the block, clamp in place (see diagram 6a)
+   1. position another piece of lumber above the block, clamp in place (see diagram 5a)
    1. remove the two diagonals
    1. position a 2x4 spacer block on edge below this clamped piece
-   1. position a block flat against the leg, with the grain forward
+   1. position a block flat against the leg, with the grain forward (see diagram 5b)
    1. glue and screw the block to the front leg.
 
    **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
