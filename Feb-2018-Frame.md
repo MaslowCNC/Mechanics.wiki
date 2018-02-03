@@ -89,6 +89,12 @@ Assembly Instructions
    1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
 
 1. prepare the top beam
+   if using the unistrut mounting (depth adjustment option)
+   1. place the 6" unistrut pieces on top of the front legs, flush with the top of the leg
+   1. place the top beam centered across the unistrut pieces, flush with the top of the leg
+   1. mark the sides of the unistrut on the bottom of the top beam
+   1. flip the top beam and attach the unistrut to the top beam at the marks, with the end of the unistrut flush with the front of the beam
+   if using wood supports for the top beam
    1. clamp the 10" top beam supports with the non-factory end flush to the top of the legs on the outside of the front legs
    1. center the top beam over the end of the top beam supports 
    1. drill through the top beam for bolts to the supports
