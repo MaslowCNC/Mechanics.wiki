@@ -89,48 +89,35 @@ Assembly Instructions
    1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
 
 1. prepare the top beam
-   if using the unistrut mounting (depth adjustment option)
-   1. place the 6" unistrut pieces on top of the front legs, flush with the top of the leg
-   1. place the top beam centered across the unistrut pieces, flush with the top of the leg
-   1. mark the sides of the unistrut on the bottom of the top beam
-   1. flip the top beam and attach the unistrut to the top beam at the marks, with the end of the unistrut flush with the front of the beam
-   if using wood supports for the top beam
-   1. clamp the 10" top beam supports with the non-factory end flush to the top of the legs on the outside of the front legs
-   1. center the top beam over the end of the top beam supports 
-   1. drill through the top beam for bolts to the supports
-   1. drill pilot holes in the supports if you are using lag bolts
-   1. remove the top beam and unclamp the top beam supports
+    * if using the unistrut mounting (depth adjustment option)
+       1. place the 6" unistrut pieces on top of the front legs, flush with the top of the leg
+       1. place the top beam centered across the unistrut pieces, flush with the top of the leg
+       1. mark the sides of the unistrut on the bottom of the top beam
+       1. flip the top beam and attach the unistrut to the top beam at the marks, with the end of the unistrut flush with the front of the beam.
+       1. place the spring nuts inside the unistrut
+       1. attach the metal angles to the unistrut
+
+    * if using wood supports for the top beam
+
+       1. clamp the 10" top beam supports with the non-factory end flush to the top of the legs on the outside of the front legs
+       1. center the top beam over the end of the top beam supports 
+       1. drill through the top beam for bolts to the supports
+       1. drill pilot holes in the supports if you are using lag bolts
+       1. remove the top beam and unclamp the top beam supports
 
 1. stand up the frame 
 
-1. attach the top beam arms
-   1. square up the 10" top beam arms against the top of the legs.
-   1. glue and screw in place
+1. attach the top beam
+    * if using unistrut
+       1. position the top beam and unistrut assembly on the top of the legs
+       2. drive lag screws through the angle into the legs to anchor the beam in place
+    * if using wood supports
+       1. square up the 10" top beam arms against the top of the legs.
+       1. glue and screw in place
+       1. attach the top beam flush with the front of the top beam arms.
 
    **DANGER:** This is the second place in the build where the angles and distances are critical. Make sure that the arms are as square to the front legs as you can make them, and that the edges (top AND back) are flush.
 
-
-1. mount the top beam
-   1. attach the top beam flush with the front of the top beam arms.
-
-**OPTION: Unistrut top beam**
-Unistrut is available from electrical supply stores, and most places that
-sell construction material for commercial buildings
-
-**OPTION: Adjustable thickness machine.**
-The stock machine can handle material up to about 1" thick. If you are
-going to work with material thicker than this, replace the top beam arms with
-12" long lengths of unistrut and you can then adjust the distance that the
-motors are from the face of the machine. cut blocks to fasten to the top of the
-unistrut arms, position these so the front edge of the block is 2.5" out from
-the front of the legs. Adjust the top bar position so that the space between the
-top beam and the spacer matches the thickness of your waste-board and material
-being cut.
-
-**OPTION: Folding machine**
-In steps 2v and 6ii bolt instead of glue/screw and skip step 6iii. The 2v
-bolt will have to be removed to fold the machine, so you must use a hex-head
-through bolt there, but the other to are pivot joints and can use a lag bolt.
 
 **OPTION: Feet**
 After step 14 you can scribe the legs to the floor and cut them so they are
