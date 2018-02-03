@@ -105,7 +105,12 @@ Assembly Instructions
        1. drill pilot holes in the supports if you are using lag bolts
        1. remove the top beam and unclamp the top beam supports
 
-1. stand up the frame 
+1. stand up the frame
+
+1. **Optional** improve the feet
+   1. scribe a line on the feet parallel to the ground (lay a scrap piece of 2x4 flat on edge next to the leg and run a pencil against the leg)
+   1. lay the machine down and cut the legs on these lines
+   1. drill into the legs to create mounts for feet/casters (if needed, glue/screw another piece of 2x4 to both sides of the leg to give you thickness to mount a castor on, try to avoid thickening just one side as it makes the stresses on the wheel and leg uneven
 
 1. attach the top beam
     * if using unistrut
@@ -117,9 +122,3 @@ Assembly Instructions
        1. attach the top beam flush with the front of the top beam arms.
 
    **DANGER:** This is the second place in the build where the angles and distances are critical. Make sure that the arms are as square to the front legs as you can make them, and that the edges (top AND back) are flush.
-
-
-**OPTION: Feet**
-After step 14 you can scribe the legs to the floor and cut them so they are
-flat and add leveling feet or casters. If you just cut them flat, you are giving
-up little bit of clearance for the bricks/dust hose to clear the floor.
