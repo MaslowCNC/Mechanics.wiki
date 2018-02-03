@@ -22,6 +22,8 @@ There are a few common variations on this frame
 4. unistrut top beam
    Unistrut is a metal beam commonly used to support pipes and conduit in industrial buildings.  (in the US, Home Depot and Lowes carry it, but not always in stock). It is a 1 5/8 (41mm) channel that is designed to hang things from easily. It is available with holes already in it and will be a little stiffer than stick lumber and will not distort with humidity changes.
 
+Assembly Instructions
+
 1. attach lower blocks to front legs
    1. take a 60" rear leg and clamp it to the side of a front leg with factory ends together and flush.
    1. put a spacer block narrow side against the bottom of the 60" piece
