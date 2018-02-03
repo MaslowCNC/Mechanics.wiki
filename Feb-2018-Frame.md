@@ -40,7 +40,7 @@ Assembly Instructions
       **Option** if you are building a folding frame, drill through the kicker, leg, and block to fasten with a removable bolt. For now, tighten the bolt so the kicker cannot move.
       otherwise, fasten it in place with glue and screws
 
-    **DANGER:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
+    **IMPORTANT:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
 1. attach the leg spacer to the front legs
    1. position the rear leg next to the front leg, with the bottoms of the legs even.
@@ -58,7 +58,7 @@ Assembly Instructions
    1. position a block flat against the leg, with the grain forward (see diagram 5b)
    1. glue and screw the block to the front leg.
 
-   **DANGER:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
+   **IMPORTANT:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
 
 1. angle the rear legs
    1. pivot the rear legs so that the edge of the leg and the bottom corner of the rear kicker line up, the top edge of the kicker will extend slightly beyond the rear leg
@@ -69,7 +69,7 @@ Assembly Instructions
    1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
    The bottom of the cross-member will be even with the top of the kicker
 
-   **DANGER:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
+   **IMPORTANT:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
 1. **Optional** connect the verticals to the cross-members
    1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical)
@@ -121,4 +121,4 @@ Assembly Instructions
        1. glue and screw in place
        1. attach the top beam flush with the front of the top beam arms.
 
-   **DANGER:** This is the second place in the build where the angles and distances are critical. Make sure that the arms are as square to the front legs as you can make them, and that the edges (top AND back) are flush.
+   **IMPORTANT:** This is the second place in the build where the angles and distances are critical. Make sure that the arms are as square to the front legs as you can make them, and that the edges (top AND back) are flush.
