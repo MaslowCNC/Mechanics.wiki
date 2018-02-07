@@ -56,7 +56,7 @@ Assembly Instructions
    **IMPORTANT:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
 1. **Optional** connect the verticals to the cross-members
-   1. use the 24" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical)
+   1. use the 28" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical)
    1. glue and screw
 
    NOTE: this is fastening into the end grain of the verticals, which is very weak, but these do not have much force against them (they just support the workpiece/waste-board) so we can get away with this. 
@@ -76,7 +76,7 @@ Assembly Instructions
    1. glue/screw the 16" diagonals across the back of the frame, attaching the legs to the crossmember
 
 1. **Optional** connect the rear leg crossmember
-   1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
+   1. connect the 88" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
 
 1. prepare the top beam
     * if using the unistrut mounting (depth adjustment option)
