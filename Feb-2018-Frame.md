@@ -30,28 +30,24 @@ Assembly Instructions
 
     **IMPORTANT:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
-1. attach the leg spacer to the front legs
-   1. position the rear leg next to the front leg, with the bottoms of the legs even.
-   1. place a block between the front and back legs at the top of the back leg
+1. attach the leg spacer to the rear kickers
+   1. place a block along the inside of the rear kickers (on the same side as the leg), flush with the back of the kicker
    1. glue and screw the block to the front leg.
 
-1. attach the rear legs to the front legs
-   1. drill through the back leg and use a lag bolt to attach it to the block installed in step 3 (or optionally drill through both legs and the block and use a through bolt)
-
 1. position the top cross-member block
-   1. take the two 24" diagonals and set them against the lower block
-   1. position another piece of lumber above the block, clamp in place (see diagram 5a)
-   1. remove the two diagonals
-   1. position a 2x4 spacer block on edge below this clamped piece
-   1. position a block flat against the leg, with the grain forward (see diagram 5b)
+   1. take the two 16" diagonals and set them against the lower block
+   1. position a block flat against the leg, with the grain forward
    1. glue and screw the block to the front leg.
 
    **IMPORTANT:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
 
+1. attach the rear legs to the front legs
+   1. lay the rear legs next to the front legs with the bottoms flush
+   1. drill through the back leg and use a lag bolt to attach it to the front leg
+
 1. angle the rear legs
-   1. pivot the rear legs so that the edge of the leg and the bottom corner of the rear kicker line up, the top edge of the kicker will extend slightly beyond the rear leg
+   1. pivot the rear legs so that the edge of the leg and the top corner of the rear kicker line up
    1. glue and screw in place)
-   1. **Option** if not building a folding frame remove the bolt joining the legs (step 4) to add glue and replace the bolt
 
 1. connect the front legs with cross-members
    1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
@@ -67,11 +63,17 @@ Assembly Instructions
    Optionally cut 4 more blocks and use them in the corners.
 
 1. square the frame
-   1. use a string or tape measure (requires an assistant), check that the diagonal distances between the corners of the cross-members are the same. If they are not, rack the frame until they match (push on the corners with the longest distance to distort the shape)
-   1. glue/screw the 24" diagonal braces across the back of the frame to hold the frame in the right shape.
+   **OPTION** cut the corners off of the crossmembers so that they do not stick out beyond the boards they attach to
 
-1. attach the diagonal braces
-   1. with the frame square, attach the diagonal braces to the lower crossmember and the front legs
+   If you are using both crossmembers:
+
+   1. use a string or tape measure (requires an assistant), check that the diagonal distances between the corners of the cross-members are the same. If they are not, rack the frame until they match (push on the corners with the longest distance to distort the shape)
+   1. glue/screw the 16" diagonal braces across the back of the frame, attaching the legs to the lower crossmember
+   1. glue/screw the 28" diagonal braces across the back of the frame, attaching the legs to the upper crossmember
+
+   If you only have one crossmember
+   1. use a square to align the legs square to the crossmember
+   1. glue/screw the 16" diagonals across the back of the frame, attaching the legs to the crossmember
 
 1. **Optional** connect the rear leg crossmember
    1. connect the 91" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
@@ -94,11 +96,6 @@ Assembly Instructions
        1. remove the top beam and unclamp the top beam supports
 
 1. stand up the frame
-
-1. **Optional** improve the feet
-   1. scribe a line on the feet parallel to the ground (lay a scrap piece of 2x4 flat on edge next to the leg and run a pencil against the leg)
-   1. lay the machine down and cut the legs on these lines
-   1. drill into the legs to create mounts for feet/casters (if needed, glue/screw another piece of 2x4 to both sides of the leg to give you thickness to mount a castor on, try to avoid thickening just one side as it makes the stresses on the wheel and leg uneven
 
 1. attach the top beam
     * if using unistrut
