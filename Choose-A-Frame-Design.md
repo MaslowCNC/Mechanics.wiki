@@ -12,13 +12,13 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 ## The Original Frame
 This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
 
-(Photo of original design here)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
 
-Cost: $80
+Cost: $90
 Time: 8hr
 Tools needed: Saw, Screwdriver, Router
 Carpentry skill needed: Medium
-(Link to assembly instructions here)
+Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
 ## Bar's Bolt Together Design
 The use of bolts to hold this design makes it go together quickly and precisely, but requires additional tools.
@@ -30,7 +30,7 @@ Cost: $80
 Time: 4hr
 Tools needed: Saw, Screwdriver, Socket or Wrench set
 Carpentry skill needed: Very Low
-(Link to assembly instructions)
+Assembly Guide: Coming Soon
 
 ## Bee's 80/60 Frame Design
 
