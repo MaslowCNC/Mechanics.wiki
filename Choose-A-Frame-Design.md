@@ -6,19 +6,25 @@ Note that many of these designs are community contributions and we have not test
 
 ## The Default Frame
 Designed by the Maslow community and in particular dlang and madgrizzle this frame is sturdier, quicker to build, and requires fewer tools than the old default design.
+
 (Photo of new design here)
-(Link to design here)
+
+* Cost: $90
+* Time: 5hr (plus some downtime for glue to dry)
+* Tools needed: Saw, Screwdriver, Square
+* Carpentry skill needed: Medium
+* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Feb-2018-Frame)
 
 ## The Original Frame
 This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
 
-Cost: $90
-Time: 8hr
-Tools needed: Saw, Screwdriver, Router
-Carpentry skill needed: Medium
-Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
+* Cost: $90
+* Time: 8hr
+* Tools needed: Saw, Screwdriver, Router
+* Carpentry skill needed: Medium
+* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
 ## Bar's Bolt Together Design
 The use of bolts to hold this design makes it go together quickly and precisely, but requires additional tools.
@@ -26,20 +32,21 @@ The strategic use of bolts and factory edges for alignment makes measurements le
 
 (Photo of design)
 
-Cost: $80
-Time: 4hr
-Tools needed: Saw, Screwdriver, Socket or Wrench set
-Carpentry skill needed: Very Low
-Assembly Guide: Coming Soon
+* Cost: $80
+* Time: 4hr
+* Tools needed: Saw, Screwdriver, Socket or Wrench set
+* Carpentry skill needed: Very Low
+* Assembly Guide: Coming Soon
 
 ## Bee's 80/60 Frame Design
 
 This design created by Bee costs only $80 and goes together in 60 minutes.
 
-Cost: $80
-Time: 1hr
-Tools needed: ?
-Carpentry skill needed: Low
+* Cost: $80
+* Time: 1hr
+* Tools needed: ?
+* Carpentry skill needed: Low
+* Assembly Guide: Coming Soon
 
 (Photo of frame design)
 (Link to assembly instructions)
@@ -50,7 +57,7 @@ If you have a new design for a frame that could benefit the community please add
 
 Here is how to go about doing that. 
 
-1) Come up with a frame idea
-2) Write assembly instructions and take photos. The wiki cannot host photos directly so any photos in your assembly guide will need to be uploaded by making a pull request. This process is a little bit of a hassle, but it keeps all our documents in a central community accessable place, and it will add your name to the list of collaborators! To upload your pictures follow the instructions under "How to Contribute" except instead of editing the software add to the hardware repository here(link). Please place all your pictures in a folder to keep things organized. Once your pictures have been uploaded you can reference them here(link). If the process of creating a pull request is too complicated if you email them to info@maslowcnc.com we will upload them for you.
-3) Add estimates for cost, time to build, tools needed, and skill level. Because Maslow is an international project the cost and time to build will very by location but assume $35 dollars for a sheet of 3/4 plywood and $5 for a 10 foot 2x4.
-4) Give yourself a pat on the back for contributing to an open source project
+1. Come up with a frame idea
+2. Write assembly instructions and take photos. The wiki cannot host photos directly so any photos in your assembly guide will need to be uploaded by making a pull request. This process is a little bit of a hassle, but it keeps all our documents in a central community accessible place, and it will add your name to the list of collaborators! To upload your pictures follow the instructions under "[How To Contribute](http://www.maslowcnc.com/howtocontribute/)" except instead of editing the software add to the hardware repository here(link). Please place all your pictures in a folder to keep things organized. Once your pictures have been uploaded you can reference them [here](https://github.com/MaslowCNC/Mechanics). If the process of creating a pull request is too complicated if you email your photos to info@maslowcnc.com we will upload them for you.
+3. Add estimates for cost, time to build, tools needed, and skill level. Because Maslow is an international project the cost and time to build will very by location but assume $35 dollars for a sheet of 3/4 plywood and $5 for a 10 foot 2x4.
+4. Give yourself a pat on the back for contributing to an open source project
