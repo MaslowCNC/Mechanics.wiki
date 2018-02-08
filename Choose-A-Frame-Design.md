@@ -14,7 +14,7 @@ This design has the greatest number of hours on it and was the default for a lon
 (Link to assembly instructions here)
 
 ## Bar's Bolt Together Design
-The use of bolts to hold this design 
+The use of bolts to hold this design makes it go together
 
 intro
 
