@@ -44,7 +44,7 @@ This design created by Bee costs only $80 and goes together in 60 minutes.
 
 * Cost: $80
 * Time: 1hr
-* Tools needed: ?
+* Tools needed: Saw, Screwdriver (*cordless optional), Pen/Pencil
 * Carpentry skill needed: Low
 * Assembly Guide: Coming Soon
 
