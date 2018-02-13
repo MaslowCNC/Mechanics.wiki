@@ -30,7 +30,7 @@ This design has the greatest number of hours on it and was the default for a lon
 The use of bolts to hold this design makes it go together quickly and precisely, but requires additional tools.
 The strategic use of bolts and factory edges for alignment makes measurements less critical resulting in a very accurate frame.
 
-(Photo of design)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/CAD%20Overview.PNG)
 
 * Cost: $80
 * Time: 4hr
