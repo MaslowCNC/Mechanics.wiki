@@ -49,6 +49,7 @@ This design created by Bee costs only $80 and goes together in 60 minutes.
 * Assembly Guide: Coming Soon
 
 (Photo of frame design)
+![](https://www.disciplesofcnc.com/wget/6080.jpg
 (Link to assembly instructions)
 
 ## How To Submit Your Design
