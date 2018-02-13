@@ -15,6 +15,10 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 * Carpentry skill needed: Medium
 * Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Feb-2018-Frame)
 
+# Alternative Frame Designs
+
+The most critical part of any design is that the motors are spaced apart and held firmly in place, that the chains are kept in plane, and that it be something which you feel comfortable building. Here are some other designs the community has come up with.
+
 ## The Original Frame
 This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
 
