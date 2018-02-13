@@ -61,7 +61,7 @@ Here is how to go about doing that.
 1. Come up with a frame idea
 2. Write assembly instructions and take photos. The wiki cannot host photos directly so any photos in your assembly guide will need to be uploaded by making a pull request. This process is a little bit of a hassle, but it keeps all our documents in a central community accessible place, and it will add your name to the list of collaborators! 
 
-    To upload your pictures follow the instructions under "[How To Contribute](http://www.maslowcnc.com/howtocontribute/)" except instead of editing the software add to the hardware repository here(link). Please place your pictures in a folder to keep things organized. Once your pictures have been uploaded you can reference them [here](https://github.com/MaslowCNC/Mechanics). 
+    To upload your pictures follow the instructions under "[How To Contribute](https://github.com/MaslowCNC/Firmware/wiki/How-To-Contribute)" except instead of editing the software add to the hardware repository [here](https://github.com/MaslowCNC/Mechanics/tree/master/Documentation). Please place your pictures in a folder to keep things organized. Once your pictures have been uploaded you can reference them [here](https://github.com/MaslowCNC/Mechanics). 
 
     If the process of creating a pull request is too complicated if you email your photos to info@maslowcnc.com we will upload them for you.
 3. Add estimates for cost, time to build, tools needed, and skill level. Because Maslow is an international project the cost and time to build will very by location but assume $35 dollars for a sheet of 3/4 plywood and $5 for a 10 foot 2x4.
