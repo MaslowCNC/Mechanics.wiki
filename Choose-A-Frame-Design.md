@@ -50,12 +50,11 @@ This design created by Bee costs only $80 and goes together in 60 minutes.
 * Time: 1hr
 * Tools needed: Saw, Screwdriver (*cordless optional), Pen/Pencil
 * Carpentry skill needed: Low
-* Assembly Guide: Coming Soon
+* Assembly Guide: Final copy Coming Soon - [Preliminary Build Manual](http://bit.ly/2EJm5PR)
 
 (Photo of frame design)
 ![](https://www.disciplesofcnc.com/wget/6080.jpg)
 (Link to assembly instructions)
-Preliminary Build Manual
 [Preliminary Build Manual](http://bit.ly/2EJm5PR)
 
 ## How To Submit Your Design
