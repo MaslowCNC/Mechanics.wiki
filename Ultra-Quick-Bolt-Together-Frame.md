@@ -37,7 +37,7 @@ Drill holes for the bolts in the parts at the locations shown below. Note that t
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Drill%20List.PNG)
 
-Note that all measurements are referenced to the ends of the parts
+Note that all measurements are referenced to the ends of the parts and that these holes can be drilled free hand. They do not need to be perfect or drilled on a drill press.
 
 All of your parts should now have holes in them like this:
 
