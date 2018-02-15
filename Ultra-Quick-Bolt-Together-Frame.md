@@ -1,5 +1,8 @@
 This frame is designed to go together in a few hours. It is designed to be very easy and quick to build, but requires that you have a socket set. The required tools for this build are a screw driver, a tape measure, a saw which can cut both 2x4s and plywood, a drill, and either a socket set or a wrench set. 
 
+The completed machine will look like this:
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/CAD%20Overview.PNG)
+
 ### Step 1: Buy materials
 
 This design is intended to use imperial hardware, but I am certain that similar materials are available in metric sizes. None of the material sizes or bolt sizes are critical. To build this design you will need:
