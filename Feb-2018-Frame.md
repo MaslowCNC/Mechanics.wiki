@@ -1,3 +1,5 @@
+TODO: Add a shopping list (what do you need to buy at the hardware store)
+
 Assembly instructions for the Maslow frame. This process deliberately avoids specifying measurements. Instead everything is positions by using other boards that have been cut as spacers. This produces more consistent results
 
 The only measurement that's needed is when you are squaring the frame, and that can be done with a piece of string (just use something that doesn't stretch)
@@ -32,39 +34,51 @@ There are a few common variations on this frame
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20Rear%20Kickers.svg)
 
-1. attach the leg spacer to the rear kickers
+2. attach the leg spacer to the rear kickers
    1. place a block along the inside of the rear kickers (on the same side as the leg), flush with the back of the kicker
    1. glue and screw the block to the front leg.
 
-1. position the top cross-member block
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20leg%20spacers.svg)
+
+3. position the top cross-member block
    1. take the two 16" diagonals and set them against the lower block
    1. position a block flat against the leg, with the grain forward
    1. glue and screw the block to the front leg.
 
    **IMPORTANT:** make sure the block does not slip and extend forward of the front leg, with the kicker sticking forward of the leg it will not sit flat on the ground
 
-1. attach the rear legs to the front legs
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20upper%20blocks.svg)
+
+4. attach the rear legs to the front legs
    1. lay the rear legs next to the front legs with the bottoms flush
    1. drill through the back leg and use a lag bolt to attach it to the front leg
 
-1. angle the rear legs
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20rear%20legs.svg)
+
+5. angle the rear legs
    1. pivot the rear legs so that the edge of the leg and the top corner of the rear kicker line up
    1. glue and screw in place)
 
-1. connect the front legs with cross-members
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Angle%20rear%20leg.svg)
+
+6. connect the front legs with cross-members
    1. attach one 82" cross-member across the top of the each of the set of blocks attached to the front legs, glue and glue and screw into the block
    The bottom of the cross-member will be even with the top of the kicker
 
    **IMPORTANT:* make sure the cross-members doe not slip and extend forward of the front leg, with the kicker sticking forward of the leg the front leg is up off the ground
 
-1. **Optional** connect the verticals to the cross-members
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Add%20crossmembers.svg)
+
+7. **Optional** connect the verticals to the cross-members
    1. use the 28" diagonal brace pieces as spacers to position the verticals in from the blocks (exact position is not critical)
    1. glue and screw
 
    NOTE: this is fastening into the end grain of the verticals, which is very weak, but these do not have much force against them (they just support the workpiece/waste-board) so we can get away with this. 
    Optionally cut 4 more blocks and use them in the corners.
 
-1. square the frame
+
+
+8. square the frame
    **OPTION** cut the corners off of the crossmembers so that they do not stick out beyond the boards they attach to
 
    If you are using both crossmembers:
@@ -77,10 +91,10 @@ There are a few common variations on this frame
    1. use a square to align the legs square to the crossmember
    1. glue/screw the 16" diagonals across the back of the frame, attaching the legs to the crossmember
 
-1. **Optional** connect the rear leg crossmember
+9. **Optional** connect the rear leg crossmember
    1. connect the 88" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
 
-1. prepare the top beam
+10. prepare the top beam
     * if using the unistrut mounting (depth adjustment option)
        1. place the 6" unistrut pieces on top of the front legs, flush with the top of the leg
        1. place the top beam centered across the unistrut pieces, flush with the top of the leg
@@ -97,9 +111,9 @@ There are a few common variations on this frame
        1. drill pilot holes in the supports if you are using lag bolts
        1. remove the top beam and unclamp the top beam supports
 
-1. stand up the frame
+11. stand up the frame
 
-1. attach the top beam
+12. attach the top beam
     * if using unistrut
        1. position the top beam and unistrut assembly on the top of the legs
        2. drive lag screws through the angle into the legs to anchor the beam in place
