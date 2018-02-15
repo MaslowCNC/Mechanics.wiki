@@ -12,7 +12,8 @@ This design is intended to use imperial hardware, but I am certain that similar 
 * 2x 1/4" by 5" carriage bolts
 * 4x 1/4" by 3.5" carriage bolts
 
-{Add photos of materials}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Hardware%20to%20Buy.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/2x4s%20to%20Buy.jpg)
  
 ### Step 2: Cut the 2x4s
 
@@ -24,7 +25,7 @@ Note that the top 2x4 is a full 10' so no cuts are needed. For the remaining 2x4
 
 You should now have 13 cut parts like this:
 
-{picture of cut parts}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/2x4s%20Cut.jpg)
 
 ### Step 3: Drill holes for bolts
 
