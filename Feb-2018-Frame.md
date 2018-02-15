@@ -76,7 +76,7 @@ There are a few common variations on this frame
    NOTE: this is fastening into the end grain of the verticals, which is very weak, but these do not have much force against them (they just support the workpiece/waste-board) so we can get away with this. 
    Optionally cut 4 more blocks and use them in the corners.
 
-
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20vertical%20supports.svg)
 
 8. square the frame
    **OPTION** cut the corners off of the crossmembers so that they do not stick out beyond the boards they attach to
@@ -91,8 +91,12 @@ There are a few common variations on this frame
    1. use a square to align the legs square to the crossmember
    1. glue/screw the 16" diagonals across the back of the frame, attaching the legs to the crossmember
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Square.svg)
+
 9. **Optional** connect the rear leg crossmember
    1. connect the 88" rear crossmember to the rear legs so that the ends of the crossmember are flush to the outside of the legs and the crossmember is resting against the kickers
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20rear.svg)
 
 10. prepare the top beam
     * if using the unistrut mounting (depth adjustment option)
@@ -110,6 +114,8 @@ There are a few common variations on this frame
        1. drill through the top beam for bolts to the supports
        1. drill pilot holes in the supports if you are using lag bolts
        1. remove the top beam and unclamp the top beam supports
+
+
 
 11. stand up the frame
 
