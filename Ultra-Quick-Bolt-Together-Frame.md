@@ -20,7 +20,7 @@ Cut your three 10" 2x4s and two 8" 2x4s as shown in the picture below. None of t
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Cut%20List.PNG)
 
-Note that the top 2x4 is a full 10' so no cuts are needed. For the remaining 2x4s some amount will be left over after all cuts. This leftover can be set aside and is not needed.
+Note that the top 2x4 is a full 10' so no cuts are needed. For the remaining 2x4s some amount will be left over after all cuts. This leftover can be set aside and is not needed. You may want to use your best and straightest board for the top beam (the uncut 10' board)
 
 You should now have 13 cut parts like this:
 
