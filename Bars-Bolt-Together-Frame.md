@@ -39,7 +39,7 @@ Drill holes for the bolts in the parts at the locations shown below. Feel free t
 
 Note that all measurements are referenced to the ends of the parts and that these holes can be drilled free hand. They do not need to be perfect or drilled on a drill press.
 
-{picture of parts with holes}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/1-4%20inch%20holes.jpg)
 
 ### Step 4: Drill 3/8ths inch holes for bolts
 
@@ -51,7 +51,8 @@ Note that the hole through leg part A passes through the beam in the long direct
 
 Your parts should now have holes like this:
 
-{picture of parts with holes}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8th%20holes.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8ths%20holes%20closeup.jpg)
 
 ### Step 4: Cut plywood parts
 
