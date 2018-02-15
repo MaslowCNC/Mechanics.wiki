@@ -81,15 +81,9 @@ There are a few common variations on this frame
 8. square the frame
    **OPTION** cut the corners off of the crossmembers so that they do not stick out beyond the boards they attach to
 
-   If you are using both crossmembers:
-
    1. use a string or tape measure (requires an assistant), check that the diagonal distances between the corners of the cross-members are the same. If they are not, rack the frame until they match (push on the corners with the longest distance to distort the shape)
    1. glue/screw the 16" diagonal braces across the back of the frame, attaching the legs to the lower crossmember
    1. glue/screw the 28" diagonal braces across the back of the frame, attaching the legs to the upper crossmember
-
-   If you only have one crossmember
-   1. use a square to align the legs square to the crossmember
-   1. glue/screw the 16" diagonals across the back of the frame, attaching the legs to the crossmember
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Square.svg)
 
