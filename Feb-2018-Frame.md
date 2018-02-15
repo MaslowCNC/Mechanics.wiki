@@ -30,6 +30,8 @@ Assembly Instructions
 
     **IMPORTANT:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20Rear%20Kickers.svg)
+
 1. attach the leg spacer to the rear kickers
    1. place a block along the inside of the rear kickers (on the same side as the leg), flush with the back of the kicker
    1. glue and screw the block to the front leg.
