@@ -8,7 +8,7 @@ When fastening with glue and screws, the main purpose of the screws is to hold e
 
 This is ordered to keep things as small as possible as long as possible so that most of the work can be done on a bench/table
 
-**Options**
+### Options
 There are a few common variations on this frame
 
 4. additional wasteboard support
@@ -18,7 +18,7 @@ There are a few common variations on this frame
 4. unistrut top beam
    Unistrut is a metal beam commonly used to support pipes and conduit in industrial buildings.  (in the US, Home Depot and Lowes carry it, but not always in stock). It is a 1 5/8 (41mm) channel that is designed to hang things from easily. It is available with holes already in it and will be a little stiffer than stick lumber and will not distort with humidity changes.
 
-Assembly Instructions
+# Assembly Instructions
 
 1. attach kickers to front legs
    1. use spacer blocks under the combined legs to lift them 1.5" off the ground
