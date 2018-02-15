@@ -11,12 +11,14 @@ This design is intended to use imperial hardware, but I am certain that similar 
 * 2x 3/8" by 10" hex bolts with nuts and washers
 * 2x 1/4" by 5" carriage bolts
 * 4x 1/4" by 3.5" carriage bolts
+
+{Add photos of materials}
  
 ### Step 2: Cut the 2x4s
 
 Cut your three 10" 2x4s and two 8" 2x4s as shown in the picture below. None of these cuts are of a critical length. Small errors in the lengths of any of these parts will not affect the accuracy of the machine.
 
-{cut diagram}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Cut%20List.PNG)
 
 Note that the top 2x4 is a full 10' so no cuts are needed. For the remaining 2x4s some amount will be left over after all cuts. This leftover can be set aside and is not needed.
 
@@ -28,7 +30,7 @@ You should now have 13 cut parts like this:
 
 Drill holes for the bolts in the parts at the locations shown below. Note that the sizes of holes needed are shown to the right of each part. For 1/4 inch holes feel free to use the next size up drill bit to make the bolts go through easier. The same is true for the 3/8ths holes
 
-{drill diagram}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Drill%20List.PNG)
 
 Note that all measurements are referenced to the ends of the parts
 
