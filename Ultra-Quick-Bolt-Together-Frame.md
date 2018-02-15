@@ -31,15 +31,25 @@ You should now have 13 cut parts like this:
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/2x4s%20Cut.jpg)
 
-### Step 3: Drill holes for bolts
+### Step 3: Drill 1/4 inch holes for bolts
 
-Drill holes for the bolts in the parts at the locations shown below. Note that the sizes of holes needed are shown to the right of each part. For 1/4 inch holes feel free to use the next size up drill bit to make the bolts go through easier. The same is true for the 3/8ths holes
+Drill holes for the bolts in the parts at the locations shown below. Feel free to use the next size up drill bit to make the bolts go through easier.
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Drill%20List.PNG)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/1-4%20Drill%20List.PNG)
 
 Note that all measurements are referenced to the ends of the parts and that these holes can be drilled free hand. They do not need to be perfect or drilled on a drill press.
 
-All of your parts should now have holes in them like this:
+{picture of parts with holes}
+
+### Step 4: Drill 3/8ths inch holes for bolts
+
+Drill holes for the bolts in the parts at the locations shown below. Feel free to use the next size up drill bit to make the bolts go through easier. 
+
+Note that the hole through leg part A passes through the beam in the long direction, not the short direction.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8ths%20Drill%20List.PNG)
+
+Your parts should now have holes like this:
 
 {picture of parts with holes}
 
