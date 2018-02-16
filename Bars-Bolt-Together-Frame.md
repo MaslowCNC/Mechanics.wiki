@@ -96,9 +96,31 @@ Attach the motors using the small screws and lock washers.
 
 Attach the Arduino to the back of the plywood using the small screws and standoffs, then reconnect the electronics. If you would like to reference them, the instructions for connecting the electronics are [https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup](here).
 
+{Photo of parts}
 {Photo of Arduino attached with stand offs}
 
-### Step 11: Attach the chains
+### Step 11: Install chain hardware
+
+Attach the two sprockets using the included set screw and Allen wrench.
+
+{Photo of sprocket}
+
+Mark the middle of the top beam and install the two pulleys for the cable system just to either side of the center.
+
+{photo of pulleys installed}
+
+Place a screw in the top beam just to the inside of the motor and on the front of the top beam hammer in one of the small nails in the hardware bag leaving a little more than 1/4 inch protruding. The chain will attach to this nail.
+
+{photo of nail in place}
+
+### Step 12: Hook up the chain
+
+Take the chain and loop it over the sprocket leaving the outside end dangling. Hook the inside end of the chain on the small nail.  Take the stretchy cord and tie a loop in each end and hook the ends over the screw to the inside of the motor. Place the idler sprocket and S hook in the loop of the chain, then pass the loop end of the stretchy cord around the pulley and hook it to the S hook.
+
+{many photos}
+
+
+Now that we have completed building the frame we need to use it to cut the sled. Instructions to build a temporary sled and use it to cut the final version can be found here.
 
 
 Notes to improve the design:
