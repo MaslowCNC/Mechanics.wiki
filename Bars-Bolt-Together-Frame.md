@@ -54,20 +54,52 @@ Your parts should now have holes like this:
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8th%20holes.jpg)
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8ths%20holes%20closeup.jpg)
 
-### Step 4: Cut plywood parts
+### Step 5: Cut plywood spacers
 
-Now we are going to cut the parts we need from the plywood. From the sheet of 3/4 plywood cut the shapes shown below. Note that none of the outside dimensions for these parts are critical, cutting them by hand is OK.
+Cut two 3.5 inch plywood squares from one sheet of plywood and drill a 3/8ths inch or larger hole in the center. 
 
-{Diagram of plywood parts}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Plywood%20Spacer.PNG)
 
-Note that the two 3.5 inch squares have a 3/8ths hole drilled in the center because we will be using them with the spacers.
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Plywood%20Spacer%20Cut.jpg)
 
-### Step 5: Bolt together the legs
+### Step 6: Bolt together the legs
 
-### Step 6: Attach cross beam
+Assemble the legs using one leg piece each of leg piece A, B, and C, one spacer block with a 1/4 inch hole, on 5" bolt and two 3.5" bolts as shown below.
 
-### Step 7: Stand it up and attach the backing plywood
+{photo of legs bolted together}
 
-### Step 8: Attach the motors
+Repeat this process for the other leg. Note that making them mirror images of each other rather than identical will give the final machine symmetry which could be aesthetically pleasing.
 
-### Step 9: Attach the Arduino and electronics
+### Step 7: Attach cross beam
+
+Using the two 10" bolts attach the top beam to the frame with two 2x4 spacers and one 3/4 inch plywood spacer between the beam and the legs. Tighten the bolts well to ensure that there is no play in the connection.
+
+{Photo of top beam in place}
+
+### Step 8: Stand it up and attach the backing plywood
+
+Stand up the legs and screw the backer plywood to the legs. Use one screw in each corner, many screws in the middle are not needed and you may run into them accidentally when routing. 
+
+{Picture of frame stood up}
+
+### Step 9: Attach the motors
+
+Screw the motor mounting brackets to the ends of the beam flush with the front edge using four of the short wood screws.
+
+{photo of motor bracket installed}
+
+Attach the motors using the small screws and lock washers.
+
+{photo of motor installed}
+
+### Step 10: Attach the Arduino and electronics
+
+Attach the Arduino to the back of the plywood using the small screws and standoffs, then reconnect the electronics. If you would like to reference them, the instructions for connecting the electronics are [https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup](here).
+
+{Photo of Arduino attached with stand offs}
+
+### Step 11: Attach the chains
+
+
+Notes to improve the design:
+   It would be way easier to put this together if all the holes were equally distant from each end of the board so that the parts were reversible. 
