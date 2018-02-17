@@ -2,7 +2,7 @@ This frame is designed to go together in a few hours. It is designed to be very 
 
 The completed machine will look like this:
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/CAD%20Overview.PNG)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Design%20Overview.jpg)
 
 ### Step 1: Buy materials
 
