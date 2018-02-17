@@ -66,7 +66,9 @@ Cut two 3.5 inch plywood squares from one sheet of plywood and drill a 3/8ths in
 
 Assemble the legs using one leg piece each of leg piece A, B, and C, one spacer block with a 1/4 inch hole, on 5" bolt and two 3.5" bolts as shown below.
 
-{photo of legs bolted together}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Leg%20Assembly.PNG)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Legs%20Assembled.jpg)
 
 Repeat this process for the other leg. Note that making them mirror images of each other rather than identical will give the final machine symmetry which could be aesthetically pleasing.
 
@@ -74,50 +76,53 @@ Repeat this process for the other leg. Note that making them mirror images of ea
 
 Using the two 10" bolts attach the top beam to the frame with two 2x4 spacers and one 3/4 inch plywood spacer between the beam and the legs. Tighten the bolts well to ensure that there is no play in the connection.
 
-{Photo of top beam in place}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Top%20Beam%20Attached.jpg)
 
 ### Step 8: Stand it up and attach the backing plywood
 
 Stand up the legs and screw the backer plywood to the legs. Use one screw in each corner, many screws in the middle are not needed and you may run into them accidentally when routing. 
 
-{Picture of frame stood up}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Plywood%20Attached.jpg)
 
 ### Step 9: Attach the motors
 
 Screw the motor mounting brackets to the ends of the beam flush with the front edge using four of the short wood screws.
 
-{photo of motor bracket installed}
+![](https://github.com/MaslowCNC/Mechanics/tree/master/Documentation/The%20Bolt%20Together%20Frame)
 
 Attach the motors using the small screws and lock washers.
 
-{photo of motor installed}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Motor%20Attached.jpg)
 
 ### Step 10: Attach the Arduino and electronics
 
 Attach the Arduino to the back of the plywood using the small screws and standoffs, then reconnect the electronics. If you would like to reference them, the instructions for connecting the electronics are [https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup](here).
 
-{Photo of parts}
-{Photo of Arduino attached with stand offs}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Arduino%20Mounting%20Screws.jpeg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Arduino%20In%20Place.jpg)
 
 ### Step 11: Install chain hardware
 
 Attach the two sprockets using the included set screw and Allen wrench.
 
-{Photo of sprocket}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Sprockets%20Installed.jpg)
 
 Mark the middle of the top beam and install the two pulleys for the cable system just to either side of the center.
 
-{photo of pulleys installed}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Bungee%20idlers.jpg)
 
 Place a screw in the top beam just to the inside of the motor and on the front of the top beam hammer in one of the small nails in the hardware bag leaving a little more than 1/4 inch protruding. The chain will attach to this nail.
 
-{photo of nail in place}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Closeup%20of%20Nail%20and%20Screw.jpg)
 
 ### Step 12: Hook up the chain
 
 Take the chain and loop it over the sprocket leaving the outside end dangling. Hook the inside end of the chain on the small nail.  Take the stretchy cord and tie a loop in each end and hook the ends over the screw to the inside of the motor. Place the idler sprocket and S hook in the loop of the chain, then pass the loop end of the stretchy cord around the pulley and hook it to the S hook.
 
-{many photos}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/System%20Overview.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Chain%20Over%20Motor.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Chain%20Idler.jpg)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Bungee%20on%20idlers.jpg)
 
 
 Now that we have completed building the frame we need to use it to cut the sled. Instructions to build a temporary sled and use it to cut the final version can be found here.
