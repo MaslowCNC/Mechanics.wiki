@@ -24,7 +24,7 @@ This design has the greatest number of hours on it and was the default for a lon
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
 
 * Cost: $90
-* Time: 8hr
+* Time: 10hr
 * Tools needed: Saw, Screwdriver, Router
 * Carpentry skill needed: Medium
 * Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
@@ -39,7 +39,7 @@ The strategic use of bolts and factory edges for alignment makes measurements le
 * Time: 4hr
 * Tools needed: Saw, Screwdriver, Socket or Wrench set
 * Carpentry skill needed: Very Low
-* Assembly Guide: [https://github.com/MaslowCNC/Mechanics/wiki/Bars-Bolt-Together-Frame](Here)
+* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Bars-Bolt-Together-Frame)
 
 ## Bee's 80/60 Frame Design
 
