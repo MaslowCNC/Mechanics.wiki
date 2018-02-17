@@ -1,4 +1,3 @@
-# Choose A Frame Design
 
 The Maslow community has created several versions of the machine frame. Each offers different strengths and weakness. Take a look at the options below to choose the one which is right for you, or go with the default frame if you don't want to make a decision.
 
