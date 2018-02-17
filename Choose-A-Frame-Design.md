@@ -13,7 +13,7 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 * Time: 5hr (plus some downtime for glue to dry)
 * Tools needed: Saw, Screwdriver, Square
 * Carpentry skill needed: Medium
-* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Feb-2018-Frame)
+* Assembly Guide: [In progress here](https://github.com/MaslowCNC/Mechanics/wiki/Feb-2018-Frame)
 
 # Alternative Frame Designs
 
@@ -40,7 +40,7 @@ The strategic use of bolts and factory edges for alignment makes measurements le
 * Time: 4hr
 * Tools needed: Saw, Screwdriver, Socket or Wrench set
 * Carpentry skill needed: Very Low
-* Assembly Guide: Coming Soon
+* Assembly Guide: [https://github.com/MaslowCNC/Mechanics/wiki/Bars-Bolt-Together-Frame](Here)
 
 ## Bee's 80/60 Frame Design
 
