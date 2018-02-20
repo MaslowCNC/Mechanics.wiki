@@ -87,5 +87,7 @@ Note that I am paused here while making the calibration process work with the ne
 
 ### Step 8: Cut final sled 
 
+https://vimeo.com/253064466
+
 ### Step 9: Round over edge
 
