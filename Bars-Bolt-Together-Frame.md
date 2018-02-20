@@ -125,8 +125,9 @@ Take the chain and loop it over the sprocket leaving the outside end dangling. H
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Bungee%20on%20idlers.jpg)
 
 
-Now that we have completed building the frame we need to use it to cut the sled. Instructions to build a temporary sled and use it to cut the final version can be found here.
+Now that we have completed building the frame we need to use it to cut the sled. Instructions to build a temporary sled and use it to cut the final version can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/Cut-the-Sled).
 
 
 Notes to improve the design:
+
    It would be way easier to put this together if all the holes were equally distant from each end of the board so that the parts were reversible. 
