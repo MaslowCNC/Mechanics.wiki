@@ -81,7 +81,9 @@ Now it's time to calibrate the machine. Because each machine is built by hand a 
 
 To calibrate the machine launch Ground Control, then click **Action -> Calibrate**
 
-{photo of launching calibration}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Clicking%20the%20calibrate%20button.PNG)
+
+Note that I am paused here while making the calibration process work with the new top beam frame design.
 
 ### Step 8: Cut final sled 
 
