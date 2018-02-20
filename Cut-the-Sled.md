@@ -34,19 +34,54 @@ The base of the router can be used as a template to drill holes for the router m
 
 ### Step 4: Attach the ring and bricks
 
-Attach the two bricks using the bolts and nuts provided and the two wooden brick retainers we cut.
+Attach the two bricks using the bolts and nuts provided and the two wooden brick retainers.
 
-{photo of bricks in place}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Bricks%20attached.jpg)
 
-Attach the ring to the sled. The ring attaches 
+Attach the ring to the sled. The ring attaches using the three adjustable 'L' brackets, the small wood screws, and the small nuts and bolts shown below.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Ring%20parts.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Ring%20hardware.jpg)
+
+First attach the 'L' brackets to the ring using the small nuts and bolts, then attach the ring to the sled using the wood screws such that the ring is concentric around the router. 
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Ring%20floating.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Ring%20bolted%20down.jpg)
+
+For now do your best to make the ring concentric around the router, on the final sled we will use alignment marks to dial the placement in.
+
+Note that the 'L' brackets are designed to let you move the ring up and down to adjust for your router's center of gravity. Your When supported from the ring the router should hang vertically. You can move the ring in and out to account for your router's weight distribution.
 
 ### Step 5: Attach the carriages to the ring
 
+Now we need to assemble and attach the carriages to the ring. To do this we will need the shoulder bolts, bearings, washers, and nuts.
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Carriage%20hardware.jpg)
+
+The completed assembly will have the shoulder bolt sandwiching the washers on either side of the bearing. You should be able to tighten the nut down snugly and still have the bearing rotate freely. If the bearing does not rotate freely, check that the shoulder bolt has not become caught on one of the washers.
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Close%20up%20of%20carriage%20stack.jpg)
+
+Assemble one carriage on either side of the ring.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Carriages%20on%20ring.jpg)
 
 ### Step 6: Attach sled to frame
 
+Next we are ready to hang the sled on the machine! To attach the sled to the machine pass the free end of each chain through the hole in the end of each carriage and secure it with a cotter pin.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Close%20up%20of%20chain%20attaching.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Overview%20of%20chain%20attaching.jpg)
+
 ### Step 7: Calibrate
+
+Now it's time to calibrate the machine. Because each machine is built by hand a calibration step is needed to precisely measure your machine so that it can cut accurately.
+
+To calibrate the machine launch Ground Control, then click **Action -> Calibrate**
+
+{photo of launching calibration}
 
 ### Step 8: Cut final sled 
 
