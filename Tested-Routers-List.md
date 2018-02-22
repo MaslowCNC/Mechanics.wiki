@@ -12,7 +12,7 @@ Testing
 * [Triton TRA001](https://github.com/MaslowCNC/Mechanics/wiki/MaslowCNC-Mechanics-wiki-Triton-TRA001)
 
 Tested but found to be difficult:
-* [Bosch GOF 200 CE](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-GOF-2000-CE)
+* [Bosch GOF 2000 CE](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-GOF-2000-CE)
 
 
 
