@@ -85,9 +85,25 @@ To calibrate the machine launch Ground Control, then click **Action -> Calibrate
 
 Note that I am paused here while making the calibration process work with the new top beam frame design.
 
-### Step 8: Cut final sled 
+### Step 8: Generate Gcode
 
 https://vimeo.com/253064466
 
-### Step 9: Round over edge
+### Step 9: Cut the final sled
+
+Open the gcode file in Ground Control by clicking **Actions -> Open File** and then pressing the green start button when you are ready to begin cutting.
+
+Keep in mind that you can move the gcode file around on your 4x8 sheet by moving the router to the desired starting point and pressing the "Define Home" button.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Cutting%20the%20sled%20in%20GC.PNG)
+
+### Step 10: Re-attach the hardware
+
+Next we need to move the hardware from the the temporary sled to the newly cut sled. All of the hardware attaches in the same why that it did on the temporary sled.
+
+Note that the final sled has alignment holes to accurately position the ring, and that the holes around the bolts for the bricks are countersunk to hide the bolt heads.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Use%20alignment%20holes%20to%20position%20ring.jpg)
+
+### Step 11: Round over edge
 
