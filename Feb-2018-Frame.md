@@ -30,7 +30,7 @@ There are a few common variations on this frame
    1. Check that it is square
    1. Fasten to front leg (screw and glue)
 
-    **IMPORTANT:** This is one of two places in the build where the angles and distancesare critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
+    **IMPORTANT:** This is one of two places in the build where the angles and distances are critical. Make sure that the kickers are as square to the front legs as you can make them. Use the same pieces of wood as spacers for attaching the kicker to each of the front legs.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Attach%20Rear%20Kickers.svg)
 
