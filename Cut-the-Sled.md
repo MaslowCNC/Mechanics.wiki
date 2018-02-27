@@ -87,7 +87,11 @@ Note that I am paused here while making the calibration process work with the ne
 
 ### Step 8: Generate Gcode
 
-https://vimeo.com/253064466
+Next we need to generate the gcode file which Maslow will use to cut the parts. The design files for the sled can be downloaded [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/SledFiles.zip), if you already have a preferred piece of software to generate gcode files.
+
+If you don't have a favorate piece of software already there are step by step instructions to use the free online MakerCAM program [here](https://github.com/MaslowCNC/Mechanics/wiki/Generating-Gcode-Using-MakerCAM).
+
+A video describing how to use the free online Easel software is available [here](https://vimeo.com/253064466).
 
 ### Step 9: Cut the final sled
 
@@ -107,3 +111,8 @@ Note that the final sled has alignment holes to accurately position the ring, an
 
 ### Step 11: Round over edge
 
+Your sled will slide across the work area much more smoothly with a rounded edge. This can be done using either a round-over bit or some sand paper.
+
+{photo of roundover bit}
+
+When your sled is finished re-attach it to the machine and you are ready to start making things!
