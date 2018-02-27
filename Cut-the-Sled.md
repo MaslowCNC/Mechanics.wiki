@@ -93,6 +93,8 @@ If you don't have a favorate piece of software already there are step by step in
 
 A video describing how to use the free online Easel software is available [here](https://vimeo.com/253064466).
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/gcode%20generated.png)
+
 ### Step 9: Cut the final sled
 
 Open the gcode file in Ground Control by clicking **Actions -> Open File** and then pressing the green start button when you are ready to begin cutting.
@@ -112,7 +114,5 @@ Note that the final sled has alignment holes to accurately position the ring, an
 ### Step 11: Round over edge
 
 Your sled will slide across the work area much more smoothly with a rounded edge. This can be done using either a round-over bit or some sand paper.
-
-{photo of roundover bit}
 
 When your sled is finished re-attach it to the machine and you are ready to start making things!
