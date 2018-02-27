@@ -16,7 +16,7 @@ Navigate to [www.MakerCAM.com](www.MakerCAM.com) in your browser, then click **F
 
 ### Step 3: A note about preferences
 
-If you ever get to this step and notice that your file is not the right size especially if the file was saved from inkscape, the issue probably has to do with MakerCAM's preferences. Clicking **Edit -> Preferences** and then changing the value for **SVG Import Default Resolution** to 96 will fix the issue. You shouldn't need to do that in this case, but I want to mention it because it is a common issue.
+If you ever get to this step and notice that your file is not the right size, especially if the file was saved from Inkscape, the issue probably has to do with MakerCAM's preferences. Clicking **Edit -> Preferences** and then changing the value for **SVG Import Default Resolution** to 96 will fix the issue. You shouldn't need to do that in this case, but I want to mention it because it is a common issue.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Change%20preferences.PNG)
 
@@ -27,13 +27,13 @@ There are three types of cutting operations that MakerCAM can do. It can
 2.Cut a profile - When cutting a profile the machine will cut around the edge of a shape on the inside or outside of a line. The width of the bit is accounted for.
 3. Cut a pocket - When cutting a pocket a spiral or zigzag pattern is used to remove all of the material inside a shape
 
-We will use all three of these operations to make the sled. Let's start with the drilling the holes. 
+We will use all three of these operations to make the sled. Let's start with drilling the holes. 
 
 Select each of the eight small holes on the file by holding control and clicking on each one. Tip: It can be easier to drag a small box across each one to select them instead of clicking on them.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Eight%20holes.PNG)
 
-Then to tell MakerCAM that we want to drill a hole at each of these locations click **CAM -> Drill Operation**. For the most part the default settings are fine. I changed the depth I wanted the hole drilled to to .8 inches to be sure it goes all the way through my .75 inch plywood. I also changed the "peck distance" to .8 inches so that the hole will drill in a single pass instead of a number of "pecks". 
+Then to tell MakerCAM that we want to drill a hole at each of these locations click **CAM -> Drill Operation**. For the most part the default settings are fine. I changed the depth of the hole to .8 inches to be sure it goes all the way through my .75 inch plywood. I also changed the "peck distance" to .8 inches so that the hole will drill in a single pass instead of a number of "pecks". 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Drill%20Settings.PNG)
 
@@ -67,7 +67,7 @@ In the settings I changed a couple things from the defaults, most importantly sw
 
 Finally we need to cut around the outside of our parts. 
 
-Select the big circle and the outside edge of the to brick holders, then choose **CAM -> Profile Operation**.
+Select the big circle and the outside edge of the brick holders, then choose **CAM -> Profile Operation**.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Outer%20profile%20select.png)
 
