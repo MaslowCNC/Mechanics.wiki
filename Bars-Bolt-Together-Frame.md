@@ -45,7 +45,7 @@ Note that all measurements are referenced to the ends of the parts and that thes
 
 Drill holes for the bolts in the parts at the locations shown below. Feel free to use the next size up drill bit to make the bolts go through easier.
 
-Note that the hole through leg part A passes through the beam in the long direction, not the short direction.  Drilling straight through the beam in the long direction can be tricky.  Consider using one of[these](https://www.popularmechanics.com/home/how-to-plans/how-to/gmp1534/3-tips-for-drilling-super-straight-holes/) techniques or a drill press if you are concerned you may have difficulty.  Remember, the leg is symmetrical so if you don't like the hole you drilled, you can always flip it and drill a hole in the other end.
+Note that the hole through leg part A passes through the beam in the long direction, not the short direction.  Drilling straight through the beam in the long direction can be tricky.  Consider using one of [these techniques](https://www.popularmechanics.com/home/how-to-plans/how-to/gmp1534/3-tips-for-drilling-super-straight-holes/) or a drill press if you are concerned you may have difficulty.  Remember, the leg is symmetrical so if you don't like the hole you drilled, you can always flip it and drill a hole in the other end.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/3-8ths%20Drill%20List.PNG)
 
