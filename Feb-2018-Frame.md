@@ -1,3 +1,8 @@
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Cut%20List.svg)
+
+
+
+
 TODO: Add a shopping list (what do you need to buy at the hardware store)
 
 Assembly instructions for the Maslow frame. This process deliberately avoids specifying measurements. Instead everything is positions by using other boards that have been cut as spacers. This produces more consistent results
