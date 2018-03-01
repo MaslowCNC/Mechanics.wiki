@@ -18,16 +18,6 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 
 The most critical part of any design is that the motors are spaced apart and held firmly in place, that the chains are kept in plane, and that it be something which you feel comfortable building. Here are some other designs the community has come up with.
 
-## The Original Frame
-This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
-
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
-
-* Cost: $90
-* Time: 10hr
-* Tools needed: Saw, Screwdriver, Router
-* Carpentry skill needed: Medium
-* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
 ## Bar's Bolt Together Design
 The use of bolts to hold this design makes it go together quickly and precisely, but requires additional tools.
@@ -55,6 +45,17 @@ This design created by Bee costs only $80 and goes together in 60 minutes.
 ![](https://www.disciplesofcnc.com/wget/6080.jpg)
 (Link to assembly instructions)
 [Preliminary Build Manual](http://bit.ly/2EJm5PR)
+
+## The Original Frame
+This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Complete%20Machine.jpg)
+
+* Cost: $90
+* Time: 10hr
+* Tools needed: Saw, Screwdriver, Router
+* Carpentry skill needed: Medium
+* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Temporary-Frame)
 
 ## How To Submit Your Design
 
