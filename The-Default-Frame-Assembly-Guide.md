@@ -1,9 +1,42 @@
+This frame was designed as the result of a massive community collaboration. It is designed to replace the old default frame. It is designed to be built anywhere in the world so the dimensions of the lumber are not critical, and no hardware is needed other than screws and glue.
+
+The forum thread which discusses the design process can be found [here](https://forums.maslowcnc.com/t/sun-with-face-new-stock-frame-design-sun-with-face/2025). While 53 people contributed, @dlang and @madgrizzle deserve the bulk of the credit.
+
+The completed machine will look like this:
+
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/CAD%20overview.PNG)
+
+
+### Step 1: Buy Materials
+
+To put together this frame you will need:
+* Six 10' 2x4s 
+* Two 8'  2x4s
+* Two sheets of 3/4 Plywood
+* Two bricks
+* Wood glue
+
+The dimensions of the lumber are not critical, so if 2x4s are not available in your area, the equivalent lumber will work.
+
+{photo of materials}
+
+### Step 2: Cut the 2x4s
+
+Cut your 2x4s as shown in the picture below. None of these cuts are of a critical length. Small errors in the lengths of any of these parts will not affect the accuracy of the machine. Do try to create square ends as much as possible.
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Cut%20List.svg)
 
+### Step 3: Assemble the left leg
 
 
 
-TODO: Add a shopping list (what do you need to buy at the hardware store)
+### Step 4: Assemble the right leg
+
+### In progress here...the rest below is copied directly from the forum thread
+
+
+
 
 Assembly instructions for the Maslow frame. This process deliberately avoids specifying measurements. Instead everything is positions by using other boards that have been cut as spacers. This produces more consistent results
 
