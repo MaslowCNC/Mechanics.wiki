@@ -19,13 +19,19 @@ To put together this frame you will need:
 
 The dimensions of the lumber are not critical, so if 2x4s are not available in your area, the equivalent lumber will work.
 
-{photo of materials}
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/2x4s%20Uncut.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Bricks%20and%20glue.jpg)
 
 ### Step 2: Cut the 2x4s
 
 Cut your 2x4s as shown in the picture below. None of these cuts are of a critical length. Small errors in the lengths of any of these parts will not affect the accuracy of the machine. Do try to create square ends as much as possible.
 
+You will want to choose your straightest ten foot 2x4 to be the top beam.
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Cut%20List.svg)
+
+{photo of cut wood}
 
 ### Step 3: Assemble the left leg
 
