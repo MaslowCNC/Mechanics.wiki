@@ -12,7 +12,7 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 * Time: 5hr (plus some downtime for glue to dry)
 * Tools needed: Saw, Screwdriver, Square
 * Carpentry skill needed: Medium
-* Assembly Guide: [In progress here](https://github.com/MaslowCNC/Mechanics/wiki/Feb-2018-Frame)
+* Assembly Guide: [In progress here](https://github.com/MaslowCNC/Mechanics/wiki/The-Default-Frame-Assembly-Guide)
 
 # Alternative Frame Designs
 
