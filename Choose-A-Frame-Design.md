@@ -6,7 +6,7 @@ Note that many of these designs are community contributions and we have not test
 ## The Default Frame
 Designed by the Maslow community and in particular dlang and madgrizzle this frame is sturdier, quicker to build, and requires fewer tools than the old default design.
 
-(Photo of new design here)
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/CAD%20overview.PNG)
 
 * Cost: $90
 * Time: 5hr (plus some downtime for glue to dry)
