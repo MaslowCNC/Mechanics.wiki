@@ -35,9 +35,44 @@ You will want to choose your straightest ten foot 2x4 to be the top beam.
 
 ### Step 3: Assemble the left leg
 
+To put together the left leg we will need:
 
+* one Spacer
+* one Front Leg
+* one Kicker
+* one Back Leg
+
+The default frame is designed to use a combination of glue and screws to hold it together. The screws hold the parts in place while the glue dries and the glue will provide a very rigid connection once it dries.
+
+First we will attach the kicker to the front leg. It should be positioned 10 inches (250mm) from the bottom of the front leg and protrude past the front leg by 1.5 inches (40mm). This is one of the few connections in this design which requires some care and measuring so take your time.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Left%20Leg%20Closeup.PNG)
+
+Place the spacer under the other end of the kicker to hold everything level.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/left%20leg%20begin.jpg)
+
+Next, screw the spacer in place under the other end of the kicker.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/left%20leg%20with%20spacer%20attached.jpg)
+
+Flip that entire assembly over and add the Back Leg by placing it so that it completes the triangle. Note that no measuring is needed, it simply connects the end of the spacer to the front leg in such a way that it doesn't extend past either one.
+
+Using one of the extra spacers to keep everything level during this step can help.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Back%20Leg%20Diagram.PNG)
+
+Screw and glue both sides, and you are all done with the left leg.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/left%20leg%20complete.jpg)
 
 ### Step 4: Assemble the right leg
+
+Repeat that process for the right leg keeping in mind that it is the mirror image. 
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Right%20leg%20flip.jpg)
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Both%20legs%20as%20mirors.jpg)
 
 ### In progress here...the rest below is copied directly from the forum thread
 
