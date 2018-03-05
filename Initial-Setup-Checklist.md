@@ -8,6 +8,7 @@ A list of necessary tools and supplies for assembly of the MaslowCNC not include
 * If using Ridgid model R2200 you will also need a total of three 10-32 x 1in. machine screws
 (Other models/brands may use a different screw to attach the baseplate to the router body so adjust diameter/thread of screw accordingly)
 * Router Bits (recommended starter spiral up bit) See: [Tested Bits List](https://github.com/MaslowCNC/Mechanics/wiki/Tested-Router-Bits-Guide)
+* Computer to control Maslow (Desktop, Laptop or Raspberry Pi)
 * C-Clamps or wood screws (for holding the plywood you’re cutting to the frame)
 * _Sandpaper or rounding bit (for smoothing cut pieces)_ 
 * USB cable long enough to keep your computer away from the cutting surface and from dust
@@ -43,3 +44,8 @@ A list of necessary tools and supplies for assembly of the MaslowCNC not include
 ## **Optional Additions**
 * _Sacrificial 4x8’ sheet material to place over frame (for example, MDF, particle board, etc.)_
 * _1 ½” (outer diameter) flexible hose (8-12’ long) for dust collection into a wet/dry vac (this assumes you’re using a Rigid r2200 series router)_
+* Dust collection of some kind (shop vacuum, etc)
+* Power strip to mount to frame to easily control power to entire machine.
+* Uninterruptible Power Supply
+
+
