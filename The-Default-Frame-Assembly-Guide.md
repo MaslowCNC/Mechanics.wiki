@@ -91,9 +91,11 @@ In this step we will be adding the the two front crossmembers.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Crossmembers%20highlighted.PNG)
 
-First place the lower cross member so that it rests on the legs and screw it into place by screwing through the crossmember into the kicker of the leg, and by screwing through the front leg and into the crossmember.
+First place the lower crossmember so that it rests on the kicker and screw the crossmember into place by screwing through the crossmember into the kicker.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/lower%20crossmember%20screwed%20on%20the%20inside.jpg)
+
+Then attach the crossmember further by screwing through the front leg and into the crossmember from the side.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Lower%20crossmember%20screwed%20on%20the%20outside.jpg)
 
@@ -118,7 +120,7 @@ Attach the diagonal bracing.
 
 ### Step 8: Attach rear crossmember
 
-Attach the rear crossmember about 8 inches (200mm) up from the bottom of the back legs.
+Attach the rear crossmember.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Add%20rear%20crossmember.jpg)
 
@@ -134,11 +136,9 @@ Attach the top bar by screwing through it and into the two beams.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Add%20top%20beam.jpg)
 
-### In progress here
-
 ### Step 11: Stand up the frame and attach plywood
 
-Stand up the frame and attach the sheet of plywood which will makeup the back of the machine.
+Stand up the frame and attach the sheet of plywood which will makeup the back of the machine. Attach the plywood using a few screws near the edges of the plywood. It is not structural and having too many screws especially in the center of the sheet increases the odds of hitting one accidentally while cutting.
 
 Congratulations! You've built the mechanical part of your machine. Now it's time to attach the electronics.
 
