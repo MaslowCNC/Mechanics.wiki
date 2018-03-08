@@ -31,6 +31,8 @@ Cut your 2x4s as shown in the picture below. None of these cuts are of a critica
 
 You will want to choose your straightest ten foot 2x4 to be the top beam.
 
+It can help to label the parts as you cut them.
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Cut%20List.PNG)
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/2x4s%20Cut.jpg)
