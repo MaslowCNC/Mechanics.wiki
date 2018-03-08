@@ -60,13 +60,17 @@ Next, screw the spacer in place under the other end of the kicker.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/left%20leg%20with%20spacer%20attached.jpg)
 
-Flip that entire assembly over and we will attach the back leg. To position the back leg in the right location, we're going to put it on top of the front leg, then rotate it into position. 
+Flip the entire assembly over and we will attach the back leg. 
 
-Place the back leg on top of the front leg with their bottom edges aligned. Put one screw through the top of back leg into the front leg.
+To position the back leg in the right location, we're going to put it on top of the front leg, then rotate it into position. 
 
-![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Back%20of%20leg%20one%20screw%20close.jpg)
+Place the back leg on top of the front leg with their bottom edges aligned. 
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Back%20of%20leg%20one%20screw%20far.jpg)
+
+Put one screw through the top of back leg into the front leg.
+
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Back%20of%20leg%20one%20screw%20close.jpg)
 
 Then, using that screw as a pivot point rotate the back leg out until it intersects with the lower edge of the kicker.
 
@@ -91,7 +95,7 @@ In this step we will be adding the the two front crossmembers.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Crossmembers%20highlighted.PNG)
 
-First place the lower crossmember so that it rests on the kicker and screw the crossmember into place by screwing through the crossmember into the kicker.
+First place the lower crossmember so that it rests on the kicker and screw the crossmember into place by screwing through the crossmember into the kicker. Using some scrap blocks to keep everything in place can help here.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/lower%20crossmember%20screwed%20on%20the%20inside.jpg)
 
