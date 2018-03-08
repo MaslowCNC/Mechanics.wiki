@@ -60,7 +60,9 @@ Next, screw the spacer in place under the other end of the kicker.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/left%20leg%20with%20spacer%20attached.jpg)
 
-Flip that entire assembly over and we will attach the back leg. To position the back leg in the right location, first place it on top of the front leg even with the bottom of the front leg and put one screw through the top of back leg into the front leg.
+Flip that entire assembly over and we will attach the back leg. To position the back leg in the right location, we're going to put it on top of the front leg, then rotate it into position. 
+
+Place the back leg on top of the front leg with their bottom edges aligned. Put one screw through the top of back leg into the front leg.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Back%20of%20leg%20one%20screw%20close.jpg)
 
