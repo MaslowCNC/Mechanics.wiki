@@ -48,7 +48,7 @@ To put together the left leg we will need:
 
 The default frame is designed to use a combination of glue and screws to hold it together. The screws hold the parts in place while the glue dries and the glue will provide a very rigid connection once it dries.
 
-First we will attach the kicker to the front leg. It should be positioned 10 inches (250mm) from the bottom of the front leg and protrude past the front leg by 1.5 inches (40mm). This is one of the few connections in this design which requires some care and measuring so take your time.
+First we will attach the kicker to the front leg. It should be positioned 11.5 inches (290mm) from the bottom of the front leg and protrude past the front leg by 1.75 inches (45mm). This is one of the few connections in this design which requires some care and measuring so take your time.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Left%20Leg%20Closeup.PNG)
 
