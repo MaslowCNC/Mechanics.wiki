@@ -144,6 +144,8 @@ Attach the top bar by screwing through it and into the two beams.
 
 Stand up the frame and attach the sheet of plywood which will makeup the back of the machine. Attach the plywood using a few screws near the edges of the plywood. It is not structural and having too many screws especially in the center of the sheet increases the odds of hitting one accidentally while cutting.
 
+![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Default%20Frame/Plywood%20in%20place.jpg)
+
 Congratulations! You've built the mechanical part of your machine. Now it's time to attach the electronics.
 
 ### Step 12: Attach the motors
