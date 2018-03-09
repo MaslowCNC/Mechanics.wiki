@@ -190,12 +190,3 @@ Take the chain and loop it over the sprocket leaving the outside end dangling. H
 
 
 Now that we have completed building the frame we need to use it to cut the sled. Instructions to build a temporary sled and use it to cut the final version can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/Cut-the-Sled).
-
-
-Notes to improve the design:
-
-I think this frame is pretty over-built. It's rock solid, but I think we could make it easier and cheaper by removing some material.
-
-
-
-
