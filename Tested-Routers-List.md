@@ -4,6 +4,8 @@
 
  A collection of routers tested by the community:
 
+In addition to the details below, a matrix of the different routers, their features, compatibility with the different triangular linkage kits etc is available [here](https://docs.google.com/spreadsheets/d/1VN0Rkgktcac89uxZQUB2bRFZ1BjOTE48H-e4OvfrWLg/edit?usp=sharing)
+
 Recommended:
 * [Ridgid R22002](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) 
 * [AEG MF 1400 KE](https://github.com/MaslowCNC/Mechanics/wiki/AEG-MF-1400-KE) (European re-brand of Ridgid R22002)
