@@ -83,8 +83,6 @@ To calibrate the machine launch Ground Control, then click **Action -> Calibrate
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Clicking%20the%20calibrate%20button.PNG)
 
-Note that I am paused here while making the calibration process work with the new top beam frame design.
-
 ### Step 8: Generate Gcode
 
 Next we need to generate the gcode file which Maslow will use to cut the parts. The design files for the sled can be downloaded [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/SledFiles.zip), if you already have a preferred piece of software to generate gcode files.
