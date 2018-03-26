@@ -57,6 +57,10 @@ https://github.com/MaslowCNC/Mechanics/wiki/Z-Axis
 
 http://www.maslowcnc.com/assemblyguide/
 
+note: As of 3/15/2018 kits default to including a Ring Kit, information -
+
+https://forums.maslowcnc.com/t/triangulation-linkage-kits-explained/2736
+
 https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instructions-for-Triangulation-Linkage-Kit
 
 
