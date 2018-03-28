@@ -39,12 +39,12 @@ This design created by Bee costs only $80 and goes together in 60 minutes.
 * Time: 1hr
 * Tools needed: Saw, Screwdriver (*cordless optional), Pen/Pencil
 * Carpentry skill needed: Low
-* Assembly Guide: Final copy - [Build Manual](http://bit.ly/2EJm5PR)
+* Assembly Guide: Final copy - [Build Manual](https://bit.ly/2E2aCqi)
 
 (Photo of frame design)
 ![](https://www.disciplesofcnc.com/wget/6080.jpg)
 (Link to assembly instructions)
-[Preliminary Build Manual](https://bit.ly/2E2aCqi)
+[Build Manual](https://bit.ly/2E2aCqi)
 
 ## The Original Frame
 This design has the greatest number of hours on it and was the default for a long time, however it's lack of a top beam makes this frame somewhat outdated and nolonger recommend.
