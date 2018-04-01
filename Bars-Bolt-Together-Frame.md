@@ -96,7 +96,7 @@ Attach the motors using the small screws and lock washers.
 
 ### Step 10: Attach the Arduino and electronics
 
-Attach the Arduino to the back of the plywood using the small screws and standoffs, then reconnect the electronics. If you would like to reference them, the instructions for connecting the electronics are [https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup](here).
+Attach the Arduino to the back of the plywood using the small screws and standoffs, then reconnect the electronics. Make sure to allow for the length of the cables for the motors. If you would like to reference them, the instructions for connecting the electronics are [https://github.com/MaslowCNC/Electronics/wiki/Electronics-Setup](here).
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Arduino%20Mounting%20Screws.jpeg)
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Arduino%20In%20Place.jpg)
@@ -111,7 +111,7 @@ Mark the middle of the top beam and install the two pulleys for the cable system
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Bungee%20idlers.jpg)
 
-Place a screw in the top beam just to the inside of the motor and on the front of the top beam hammer in one of the small nails in the hardware bag leaving a little more than 1/4 inch protruding. The chain will attach to this nail.
+Place a screw in the top beam just to the inside of the motor and on the front of the top beam hammer in one of the small nails in the hardware bag leaving a little more than 1/4 inch protruding. The chain will attach to this nail. (If the chain won't fit over the nail you might want to delay the putting in the nails until the next step).
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/The%20Bolt%20Together%20Frame/Closeup%20of%20Nail%20and%20Screw.jpg)
 
