@@ -10,7 +10,7 @@ You can download the files for the most up to date version of the sled by clicki
 
 ### Step 2: Open svg file in MakerCAM
 
-Navigate to [www.MakerCAM.com](www.MakerCAM.com) in your browser, then click **File -> Open**
+Navigate to [www.MakerCAM.com](http://www.MakerCAM.com) in your browser, then click **File -> Open**
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Opening%20File.PNG)
 
