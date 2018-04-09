@@ -86,7 +86,7 @@ Stand up the legs and screw the backer plywood to the legs. Use one screw in eac
 
 ### Step 9: Attach the motors
 
-Screw the motor mounting brackets to the ends of the beam flush with the front edge using four of the short wood screws.
+Screw the motor mounting brackets to the ends of the beam flush with the front edge using four of the short wood screws. Srew these down tightly - a lot of torque is applied to these when calibrating the motors later - you don't want them to move.
 
 ![](https://github.com/MaslowCNC/Mechanics/tree/master/Documentation/The%20Bolt%20Together%20Frame)
 
