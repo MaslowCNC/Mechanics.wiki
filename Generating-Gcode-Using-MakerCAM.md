@@ -81,7 +81,9 @@ Before we export our gcode, let's make sure everything looks right. To do that c
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/gcode%20generated.png)
 
-If everything looks good click **CAM -> Export Gcode ** then press **All** to select all of the paths and **Export Selected** to export them to a file.
+**Note:** if you would like to add tabs to hold the part in place you can do so now. Select the green cut line for the part you would like to add tabs to and click **CAM -> Add tabs to selected**. You can choose the width of the tabs (which must be greater than the width of your router bit), the thickness of the tabs, and how often you want them placed. Once the tabs are generated you can click and drag to move them around.
+
+If everything looks good click **CAM -> Export Gcode** then press **All** to select all of the paths and **Export Selected** to export them to a file.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/export%20selected.png)
 
