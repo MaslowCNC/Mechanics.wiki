@@ -15,7 +15,6 @@ Navigate to [www.MakerCAM.com](http://www.MakerCAM.com) in your browser, then cl
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/MakerCAM/Opening%20File.PNG)
 
 ### Step 3: A note about preferences
-**As of 4/9/2018 the shipped `new sled.svg` requires the step below!**
 
 If you ever get to this step and notice that your file is not the right size, especially if the file was saved from Inkscape, the issue probably has to do with MakerCAM's preferences. Clicking **Edit -> Preferences** and then changing the value for **SVG Import Default Resolution** to 96 will fix the issue. You shouldn't need to do that in this case, but I want to mention it because it is a common issue.
 
