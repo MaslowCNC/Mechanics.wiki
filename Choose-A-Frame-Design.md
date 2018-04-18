@@ -13,6 +13,8 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 * Tools needed: Saw, Screwdriver, Square
 * Carpentry skill needed: Medium
 * Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/The-Default-Frame-Assembly-Guide)
+* Digital OnShape Model [Here](https://cad.onshape.com/documents/bb4070d4347a04156066aecd/w/cc700f50fb591efdcf3dff27/e/5fe97348d45b2bf22a29a1ce)
+
 
 # Alternative Frame Designs
 
@@ -30,6 +32,7 @@ The strategic use of bolts and factory edges for alignment makes measurements le
 * Tools needed: Saw, Screwdriver, Socket or Wrench set
 * Carpentry skill needed: Very Low
 * Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Bars-Bolt-Together-Frame)
+* Digital OnShape Model [Here](https://cad.onshape.com/documents/541f931ef1cd300726f54cf3/w/2e46e46e415d8c274b77c05c/e/bbd5cb914ffed6d673f649a3)
 
 ## Bee's 80/60 Frame Design
 
