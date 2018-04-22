@@ -11,7 +11,7 @@ This guide is a starting place to identify and solve issues with your machine. I
 | Seeing "unable to resolve position" error             |  Run **Actions->Calibrate Chain Lengths**                   |
 | Inaccurate cutting after previously accurate test shape (you may have had subsequent chain slippage) |  Redo **Actions->Calibrate Chain Lengths**                   |
 | Timeout Errors uploading firmware             |  Make sure to quit GroundControl                  |
-| Connection timed out error | Download latest versions of Ground Control and firmware; load blink sketch to arduino; install GC and firmware |
+| Connection timed out error | Download latest versions of Ground Control and firmware; load blink sketch to arduino; install GC and firmware <br> re-route your USB cable away from the power cord <br> add RF chokes to your power cord <br> turn off all power-saving options on your laptop to prevent loss of power to the USB port |
 | Sled veers off course during cut | Check for anything that could pull on the sled: a lip on the work piece, something catching the cord or vacuum hose <br> Check the gcode file for anomalies <br> Reduce the depth of the cut <br> Try a different router bit <br> Wax sled surface |
 |  | Check balance of sled by holding sled by chains and seeing if the top or bottom tilts toward work piece |
 
