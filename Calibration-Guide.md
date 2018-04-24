@@ -11,10 +11,10 @@ Frame:
 3. Ensure Chain guide is in place.
 
 Z-axis:
-Ensure Z-axis slop is removed.
- 1. Ensure Z-axis down-pressure. (Bungie/Rubberbands)
- 2. Prevent Z-axis Slider flex. (washer/retainer)
- 3. Tighten Ridgid Screw-Retainer. (plastic cylinder)
+1. Ensure Z-axis slop is removed.
+2. Ensure Z-axis down-pressure. (Bungie/Rubberbands)
+3. Prevent Z-axis Slider flex. (washer/retainer)
+4. Tighten Ridgid Screw-Retainer. (plastic cylinder)
  
 Sled:
 1. Ensure Chain Parallel-ism.
