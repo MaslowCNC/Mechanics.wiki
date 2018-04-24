@@ -12,7 +12,9 @@ This is a place meant to serve as a repository for information about the Mechani
 ---
 ### [Initial Setup Checklist](https://github.com/MaslowCNC/Mechanics/wiki/Initial-Setup-Checklist)
 
-### [MaslowCNC Assembly Instructions](https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instruction-List) 
+### MaslowCNC [Assembly Instructions](https://github.com/MaslowCNC/Mechanics/wiki/Assembly-Instruction-List)
+
+### MaslowCNC [Calibration Guide](https://github.com/MaslowCNC/Mechanics/wiki/Calibration-Guide)
 ---
 ### Considerations for highest machine accuracy 
 * [The Router Sled](https://github.com/MaslowCNC/Mechanics/wiki/The-Router-Sled)
