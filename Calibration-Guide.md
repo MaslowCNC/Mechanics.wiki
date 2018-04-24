@@ -19,15 +19,15 @@ Do NOT adjust machine in any manner while router is plugged in. Do NOT rely on a
 4. Tighten Ridgid Screw-Retainer. (plastic cylinder)
  
 ### Sled:
-1. Ensure Chain Parallel-ism.
-2. Ensure Linkage Kit Clearance.
-3. Ensure Sled Balance. 
+1. Ensure [Chain Parallel-ism].
+2. Ensure [Linkage Kit Clearance].
+3. Ensure [Sled Balance]. 
 
 ### Linkage Kits:
-1. Ring Linkage Kit
-1a. Original MaslowCNC Kit (depreciated)
-2. 45deg Pantograph Linkage Kit
-3. Vertical Pantograph Kit
+1. [Ring Linkage Kit]
+1a. [Original MaslowCNC Kit] (depreciated)
+2. [45deg Pantograph Kit]
+3. [Vertical Pantograph Kit]
 
 ## Calibration:
 
