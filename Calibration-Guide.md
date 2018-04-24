@@ -25,7 +25,7 @@ Do NOT adjust machine in any manner while router is plugged in. Do NOT rely on a
 
 ### Linkage Kits:
 1. [Ring Linkage Kit]
-1a. [Original MaslowCNC Kit] (depreciated)
+  1a. [Original MaslowCNC Kit] (depreciated)
 2. [45deg Pantograph Kit]
 3. [Vertical Pantograph Kit]
 
