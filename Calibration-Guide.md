@@ -23,7 +23,7 @@ Do NOT adjust machine in any manner while router is plugged in. Do NOT rely on a
 2. Ensure Linkage Kit Clearance.
 3. Ensure Sled Balance. 
 
-## Linkage Kits:
+### Linkage Kits:
 1. Ring Linkage Kit
 1a. Original MaslowCNC Kit (depreciated)
 2. 45deg Pantograph Linkage Kit
@@ -33,6 +33,6 @@ Do NOT adjust machine in any manner while router is plugged in. Do NOT rely on a
 
 
 
-# First Cuts:
+## First Cuts:
 
 
