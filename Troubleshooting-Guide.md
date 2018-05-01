@@ -19,5 +19,5 @@ This guide is a starting place to identify and solve issues with your machine. I
 # Bad Cuts
 | Description                        | Picture                                  | Cause & Solution                    | 
 | -----------------------------------|------------------------------------------|------------------------------------:|
-| ‘hooking’ on horizontal cuts at the top of the build area | https://discourse-cdn-sjc2.com/standard11/uploads/maslowcnc/optimized/2X/5/5922d5f2b5fb31118ab6f8df3cefbe01dba684a1_1_666x499.jpg | sled too heavy or power supply not keeping up; try lowering the feed rate |
+| ‘hooking’ on horizontal cuts at the top of the build area | ![hooking](https://discourse-cdn-sjc2.com/standard11/uploads/maslowcnc/optimized/2X/5/5922d5f2b5fb31118ab6f8df3cefbe01dba684a1_1_666x499.jpg) | sled too heavy or power supply not keeping up; try lowering the feed rate |
 | downward cut wanders instead of being straight |                | sled sticks; sand it, wax it, add a layer of HDPE |
