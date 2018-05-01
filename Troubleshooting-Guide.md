@@ -9,18 +9,15 @@ This guide is a starting place to identify and solve issues with your machine. I
 | All motors fail test                                  |  Check power, check that power is plugged into Maslow shield, not the arduino|
 | One motor fails test                                  |  Swap motors to see if problem moves with motor, if not try swapping the motor cables to see if problem moves with cable. Check that motors are in the correct plugs              |
 | Seeing "unable to resolve position" error             |  Run **Actions->Calibrate Chain Lengths**                   |
-| Inaccurate cutting after previously accurate test shape (you may have had subsequent chain slippage) |  Redo **Actions->Calibrate Chain Lengths**                   |
-| Timeout Errors uploading firmware             |  Make sure to quit GroundControl                  |
-| Connection timed out error | * Download latest versions of Ground Control and firmware; load blink sketch to arduino; install GC and firmware <br> * re-route your USB cable away from the power cord <br> * add RF chokes to your power cord <br> * turn off all power-saving options on your laptop to prevent loss of power to the USB port (Hint: some may be in BIOS) |
-| Sled tips (not flat against work piece) | Adjust height of sled connections to chain |
-| Sled veers off course during cut | * Check for anything that could pull on the sled: a lip on the work piece, something catching the cord or vacuum hose <br> * Check the gcode file for anomalies <br> * Reduce the depth of the cut <br> * Try a different (sharper) router bit <br> * Wax sled surface <br> * Check balance of sled by holding sled by chains and seeing if the top or bottom tilts toward work piece |
-| Lose power or USB connection during a cut | See instructions below |
+| Inaccurate cutting after previously accurate test shape (you may have had subsequent chain slippage) |  Redo **Actions->Calibrate Chain Lengths** |
+| Timeout Errors uploading firmware                     |  Make sure to quit GroundControl                            |
+| Connection timed out error                            | * Download latest versions of Ground Control and firmware; load blink sketch to arduino; install GC and firmware <br> * re-route your USB cable away from the power cord <br> * add RF chokes to your power cord <br> * turn off all power-saving options on your laptop to prevent loss of power to the USB port (Hint: some may be in BIOS) |
+| Sled tips (not flat against work piece)               | Adjust height of sled connections to chain                  |
+| Sled veers off course during cut                      | * Check for anything that could pull on the sled: a lip on the work piece, something catching the cord or vacuum hose <br> * Check the gcode file for anomalies <br> * Reduce the depth of the cut <br> * Try a different (sharper) router bit <br> * Wax sled surface <br> * Check balance of sled by holding sled by chains and seeing if the top or bottom tilts toward work piece |
+| Lose power or USB connection during a cut              | Losing power while the machine is moving is going to mess up your home position. The position is saved to nonvolatile memory two seconds after the machine stops so a power outage while the machine is stopped won’t cause any loss of position <br> When you turn the computer back on and launch Ground Control the file you were cutting and it’s position on the sheet will be saved. To resume the cut you will need to do Actions -> Calibrate Chain Lengths Automatic to restore the home position. You can then use these buttons: <br> ![buttons](https://discourse-cdn-sjc2.com/standard11/uploads//maslowcnc/original/2X/4/43e594d6b18e6f7102a1dbadac779690d7a32963.png) <br> to fast forward through the file until the point you want to resume. |
 
-Losing power while the machine is moving is going to mess up your home position. The position is saved to nonvolatile memory two seconds after the machine stops so a power outage while the machine is stopped won’t cause any loss of position
-
-When you turn the computer back on and launch Ground Control the file you were cutting and it’s position on the sheet will be saved. To resume the cut you will need to do Actions -> Calibrate Chain Lengths Automatic to restore the home position. You can then use these buttons:
-
-![buttons](https://discourse-cdn-sjc1.com/standard5/uploads/maslowcnc/original/2X/4/43e594d6b18e6f7102a1dbadac779690d7a32963.png)
-
-to fast forward through the file until the point you want to resume.
-
+# Bad Cuts
+| Description                        | Picture                                  | Cause & Solution                    | 
+| -----------------------------------|------------------------------------------|------------------------------------:|
+| ‘hooking’ on horizontal cuts at the top of the build area | https://discourse-cdn-sjc2.com/standard11/uploads/maslowcnc/optimized/2X/5/5922d5f2b5fb31118ab6f8df3cefbe01dba684a1_1_666x499.jpg | sled too heavy or power supply not keeping up; try lowering the feed rate |
+| downward cut wanders instead of being straight |                | sled sticks; sand it, wax it, add a layer of HDPE |
