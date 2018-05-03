@@ -130,13 +130,15 @@ Reconnect the machine's electronics. You can review the instructions to assemble
 Round over the edges of the sled using either a [round over router bit](http://www.woodmagazine.com/woodworking-tips/techniques/routing/round-over-bits-basics), or sand paper.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Round%20Over%20Sled%20Edge.jpg)
-
 ### Step 18: Attach sled hardware
 
 Attach the hardware to the sled using the provided bolts and nuts. The bricks are held in place with the two long bolts each and the wooden brick holders, while the chain brackets will function identically to on the temporary sled.
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Assembling%20The%20Final%20Frame/Attach%20Hardware.jpg)
 
+### Step 19: Recalibrate
+
+With the new sled, you should do a recalibration.  If you still have your measurements, you can skip the motor distance measurement using the skip button and manually enter the following measurements in Ground Control: motor-to-motor distance, rotational distance, motor-to-top-of-work-piece distance.
 
 ### You now have a complete machine! It's time to build something amazing!
 
