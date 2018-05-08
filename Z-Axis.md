@@ -8,6 +8,8 @@
 ---
 ### [Z-Axis Motor Specifications](https://m.alibaba.com/product/60662670600/ET-SGM37F-E-CNC-machine-12V.html#show_specifications) 
   
+NEED NEW LINK OR DELETE ENTRY
+
   This is a link to the specification sheet for the Z-axis motor included in kits from the [MaslowCNC Store](http://www.maslowcnc.com/store/)
 
 
