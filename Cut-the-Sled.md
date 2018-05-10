@@ -107,6 +107,8 @@ Next, we need to move the hardware from the temporary sled to the newly cut sled
 
 Note that the final sled has alignment holes to accurately position the ring and that the holes around the bolts for the bricks are countersunk to hide the bolt heads.
 
+Instructions to install the z-axis if you have one can be found [here](https://github.com/MaslowCNC/Mechanics/wiki/How-To-Assemble-The-Z-Axis)
+
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20The%20Sled/Use%20alignment%20holes%20to%20position%20ring.jpg)
 
 ### Step 11: Round over edge
