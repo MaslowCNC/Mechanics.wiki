@@ -70,9 +70,11 @@ Enable the z-axis in the settings panel. You may also need to adjust the setting
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Installing%20The%20Z-Axis/Settings.JPG)
 
-### Step 11: Tighten shaft coupler
+### Step 11: Tighten shaft coupler and loosen router clamp
 
-Tighten any of the set screws or clamping screws on the shaft coupler that you were unable to reach earlier. Rotate the shaft coupler to access them using the z-axis buttons in Ground Control
+Tighten any of the set screws or clamping screws on the shaft coupler that you were unable to reach earlier. Rotate the shaft coupler to access them using the z-axis buttons in Ground Control.
+
+Depending on which type of router you are using you may need to adjust the clamping mechanism to allow the router to move in and out. On the ridgid router this is done by loosening the screw on the inside of the clamp. The correct tension will allow the router to move freely but not permit it to wiggle.
 
 
 That's it, your ready to start using your new automated z-axis!
