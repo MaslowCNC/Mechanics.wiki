@@ -19,6 +19,7 @@ This guide is a starting place to identify and solve issues with your machine. I
 | “Sled not keeping up…” error, one motor unresponsive     | **Advanced Settings -> Position Error** Limit to a large number |
 | “Sled not keeping up…” error, both motors unresponsive   | Check blue light on power supply and green light on motor shield |
 | Not cutting to full depth   | Check to make sure the z-axis motor mount is not interfering with the movement of the router.  For the R22002 router, the head is larger than the body and depending upon how you position the z-axis, the part of the mount that the motor attaches to can ever so slightly catch the head of the router stopping it from lowering.  In this case, the height adjustment "arm" will pop out of the groove in the router body and continue downward but the router won't.  As you raise the height adjustment, the "arm" will pop back into the groove so it may appear everything is working but if you hear a pop or something as you lower the router, check to see if it's not caused by the router head getting hung up on the z-axis bracket.  |
+| z-axis moves randomly                 | Check that the z-axis motor cable is not too close to the router power cord |
 # Bad Cuts
 | Description                        | Picture                                  | Cause & Solution                    | 
 | -----------------------------------|------------------------------------------|------------------------------------:|
