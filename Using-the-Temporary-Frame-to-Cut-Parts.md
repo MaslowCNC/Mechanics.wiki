@@ -40,7 +40,7 @@ Attach the second sheet of plywood to the frame, ready to cut. This can be done 
 
 ### Step 6: Download the design files
 
-Download the design files for the frame of the machine from (https://github.com/MaslowCNC/Mechanics/releases/tag/v1.2).
+Download the design files for the frame of the machine from (https://github.com/MaslowCNC/Mechanics/releases/tag/v1.3).
 
 
 ### Step 7: Plan the layout
