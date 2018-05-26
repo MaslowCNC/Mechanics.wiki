@@ -62,7 +62,7 @@ You can plan to place your parts any way you would like, but I'm going to place 
 
 ### Step 8: Generate g-code
 
-Next, we need to generate g-code to let us cut the parts for the rest of the machine. We are going to generate gcode for our parts using the website www.MakerCAM.com and the .svg files available [here](https://github.com/MaslowCNC/Mechanics/blob/master/SVG%20Files/AllPartsSVG.zip). You can find a complete walk through for how to generate gcode for each part [here](https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM)
+Next, we need to generate g-code to let us cut the parts for the rest of the machine. We are going to generate gcode for our parts using the website www.MakerCAM.com and the .svg files available [here](https://github.com/MaslowCNC/Mechanics/releases/tag/v1.3). You can find a complete walk through for how to generate gcode for each part [here](https://github.com/MaslowCNC/GroundControl/wiki/MakerCAM)
 
 ![](https://github.com/MaslowCNC/Mechanics/blob/master/Documentation/Cutting%20Parts%20With%20Temporary%20Frame/Gcode%20in%20GC.JPG)
 
