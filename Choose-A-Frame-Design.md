@@ -74,3 +74,6 @@ Here is how to go about doing that.
     If the process of creating a pull request is too complicated if you email your photos to info@maslowcnc.com we will upload them for you.
 3. Add estimates for cost, time to build, tools needed, and skill level. Because Maslow is an international project the cost and time to build will very by location but assume $35 dollars for a sheet of 3/4 plywood and $5 for a 10 foot 2x4.
 4. Give yourself a pat on the back for contributing to an open source project
+
+
+Next Step: [Sled](https://github.com/MaslowCNC/Mechanics/wiki/Cut-the-Sled)
