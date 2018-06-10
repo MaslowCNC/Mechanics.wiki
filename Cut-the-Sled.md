@@ -12,7 +12,7 @@ If you have not already done so, cut the following shapes from a sheet of plywoo
 
 Next, we need to drill holes in these parts. Adding a hole in the center of the sled will let the router pass through. Adding holes at the bottom of the sled and in the brick holders will let us use bolts to hold the bricks in place.
 
-Using your router route out an approximately 1.5" by 1.5" hole in the center of the sled. 
+Using your router, route out an approximately 1.5" by 1.5" hole in the center of the sled. 
 
 Then place the two brick holders in the lower corners of the sled and drill through them using a 1/4 inch drill bit (7mm).
 
