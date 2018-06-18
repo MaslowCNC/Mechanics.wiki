@@ -12,7 +12,7 @@ Designed by the Maslow community and in particular dlang and madgrizzle this fra
 * Time: 5hr (plus some downtime for glue to dry)
 * Tools needed: Saw, Screwdriver, Square
 * Carpentry skill needed: Medium
-* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/The-Default-Frame-Assembly-Guide)
+* Assembly Guide: [Here](http://maslowcommunitygarden.org/The-Default-Frame.html?instructions=True)
 * Digital OnShape Model: [Here](https://cad.onshape.com/documents/bb4070d4347a04156066aecd/w/cc700f50fb591efdcf3dff27/e/5fe97348d45b2bf22a29a1ce)
 
 
