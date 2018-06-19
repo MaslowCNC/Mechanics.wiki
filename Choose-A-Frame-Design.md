@@ -31,7 +31,7 @@ The strategic use of bolts and factory edges for alignment makes measurements le
 * Time: 4hr
 * Tools needed: Saw, Screwdriver, Socket or Wrench set
 * Carpentry skill needed: Very Low
-* Assembly Guide: [Here](https://github.com/MaslowCNC/Mechanics/wiki/Bars-Bolt-Together-Frame)
+* Assembly Guide: [Here](http://maslowcommunitygarden.org/Bolt-Together-Maslow-Frame.html?instructions=true)
 * Digital OnShape Model: [Here](https://cad.onshape.com/documents/541f931ef1cd300726f54cf3/w/2e46e46e415d8c274b77c05c/e/bbd5cb914ffed6d673f649a3)
 
 ## Bee's 80/60 Frame Design
