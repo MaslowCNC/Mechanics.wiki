@@ -9,7 +9,7 @@ Note: This page was copied from the Bosch GOF 2000 CE page, as a starter.  Every
 | Feature                       | Value         | Checked? |
 | ------------------------------|:-------------:|:--------:|
 | Model #                       |  POF 1200 AE  |   Yes    |
-| Cost (approx)                 | $485.35 USD   |    No    |
+| Cost (approx)                 | €110, $129aud |   Yes    |
 | Collet size                   |     6mm       |   Yes    |
 | Ease of attaching Z-axis      |   Possible    |    No    |
 | Shaft connector size          |     8mm       |    No    |
@@ -30,6 +30,7 @@ Watts (W)	Mechanic horsepower (hp(I))	Electric horsepower (hp(E))
 [Bosch Do It](https://www.bosch-do-it.com/gb/en/diy/tools/pof-1200-ae-3165140451659-199905.jsp)
 
 ### Pro: 
+Ned's modification for the z-axis, available just about everywhere.
   
 ### Con: 
 Spindle fix knob is blocking the path for z-motor mount (solved by turning it), spindle shaft close to router housing, over powered, over priced, power on the right handle. It is high, so a modification of the Z-Axis mount is required.
