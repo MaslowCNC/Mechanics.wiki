@@ -14,6 +14,7 @@ Testing
 * [Triton TRA001](https://github.com/MaslowCNC/Mechanics/wiki/MaslowCNC-Mechanics-wiki-Triton-TRA001)
 * [Bosch POF 1200 AE](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-POF-1000-AE)
 * [Bosch 1617](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-1617)
+* [Kobalt K11RTA-03](https://github.com/MaslowCNC/Mechanics/wiki/Kobalt-K11RTA-03)
 
 Tested but found to be difficult:
 * [Bosch GOF 2000 CE](https://github.com/MaslowCNC/Mechanics/wiki/Bosch-GOF-2000-CE)
