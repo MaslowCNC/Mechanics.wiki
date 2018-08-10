@@ -9,6 +9,7 @@ In addition to the details below, a matrix of the different routers, their featu
 Recommended:
 * [Ridgid R22002](https://github.com/MaslowCNC/Mechanics/wiki/Ridgid-R22002) 
 * [AEG MF 1400 KE](https://github.com/MaslowCNC/Mechanics/wiki/AEG-MF-1400-KE) (European re-brand of Ridgid R22002)
+* [Ubermann UBNEW20] Latin America re-brand of Ridgid R22002
   
 Testing
 * [Triton TRA001](https://github.com/MaslowCNC/Mechanics/wiki/MaslowCNC-Mechanics-wiki-Triton-TRA001)
