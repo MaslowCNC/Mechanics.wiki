@@ -21,3 +21,7 @@ The Following is a list of hardware parts and fasteners equivalent to those incl
 | Stretchy Tensioning Cord||8858T5|McMaster|3 Meters|
 | #25 Roller Chain||6261K171|McMaster|2|
 | M4x8 Screws|Used to mount motor to bracket|94500A226|McMaster|8|
+
+Approximate cost of above supplies (minus the chains) on 8/11/18 is $160 from Mcmaster. 
+The chains from Mcmaster are over $100. I recommend buying them off ebay for abobut $20 instead.
+
