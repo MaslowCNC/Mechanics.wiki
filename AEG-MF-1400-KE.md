@@ -25,4 +25,15 @@ Available in EU. Comes with additional plunge base. Exactly the same specs as th
 Slightly expensive as it comes from the same assembly line as the R2200
 ### General comments:
 [AEG Combo router (MF-1400-KE)](https://www.aeg-powertools.eu/en-gb/products/woodworking/routers/mf-1400-ke), Cheapest option so far: [www.rotopino.de](http://www.rotopino.de/oberfraesmaschine-aeg-mf-1400-ke,34018)
-  
+
+
+The RPM can go in between 10.000 and 23.000 
+
+### Speed recommendations (from the manual)
+* 3-6 mm HSS (SoftWood>23000) (HardWood>20400) (Plastics>15200) (ALUMINIUM>15200)
+* 6-8 mm HSS (SoftWood>20400) (HardWood>17800) (Plastics>15200) (ALUMINIUM>12600)
+* 8-10 mm HSS (SoftWood>17800) (HardWood>15200) (Plastics>12600) (ALUMINIUM>10000)
+* 10-12 mm HM (SoftWood>17800) (HardWood>12600) (Plastics>10000) (ALUMINIUM>10000)
+* 12-20 mm HM (SoftWood>15200) (HardWood>12600) (Plastics>10000) (ALUMINIUM>10000)
+* 20-25 mm HM (SoftWood>15200) (HardWood>12600) (Plastics>10000) (ALUMINIUM>10000)
+* 25-40 mm HM (SoftWood>15200) (HardWood>12600) (Plastics>10000) (ALUMINIUM>10000)
