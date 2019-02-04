@@ -57,6 +57,6 @@ Multiple paths of research are being undertaken by many MaslowCNC users and this
   
   Unfortunately, when in the opposite situation near the top of the work surface, Router Sled weight creates torque on the chains that can have similar detrimental effects on accuracy. 
    
-  Ideal sled weight currently is somewhere near 18lbs, as described in the Assembly instructions, but developers and builders have experimented with weights much lower, approaching only the weight of the Ridgid 22002 router and sled alone. (approx 8-9lbs)
+  Ideal sled weight currently is somewhere near 18lbs (8.2 KG), as described in the Assembly instructions, but developers and builders have experimented with weights much lower, approaching only the weight of the Ridgid 22002 router and sled alone. (approx 8-9lbs (3.6-4.1 KG)
   
   Sled weight isn't a huge problem, and the standard design is sufficient, but operators should be aware of these considerations when determining the amount of weight they add (as bricks or other forms of weight) to their Router Sled. 
