@@ -7,12 +7,16 @@
   
 ---
 ### [Z-Axis Motor Specifications](https://m.alibaba.com/product/60662670600/ET-SGM37F-E-CNC-machine-12V.html#show_specifications) 
+![](https://discourse-cdn-sjc2.com/standard11/uploads/maslowcnc/original/2X/3/3bdf49f04ddd8f6e095e7a79c35357ed9e026a15.png)
   
-NEED NEW LINK OR DELETE ENTRY
+Please check the market garden [MaslowCNC Market Garden](http://maslowcommunitygarden.org/?market=true)
 
-  This is a link to the specification sheet for the Z-axis motor included in kits from the [MaslowCNC Store](http://www.maslowcnc.com/store/)
+Also some other person found a [semi-replacable one](https://forums.maslowcnc.com/t/buy-motors-for-z-axis-in-europe/3532/10) in germany. That motor has these specs:12V , 250mA , 168:1 ,58.9 kg/cm , encoder 3.3-24v Hall
 
+All in all, it better to wait for the shop.
 
+---
+### [Z motor bracket](https://a360.co/2UGIQbz)
 ---
 ### Adjusting the Router Housing
   
