@@ -98,3 +98,15 @@ Because the gears on the maslow are always loaded in one direction, any backlash
 
 ### Motor inconsistency
 Since we have encoders on the motor before the gearbox, we have extremely high numbers of encoder steps to detect motor position (8148 steps/rotation)
+
+### Forum: 
+
+https://forums.maslowcnc.com/t/holey-triangular-calibration/6240/176
+
+https://forums.maslowcnc.com/t/most-critical-measured-dimensions/4263/5
+
+https://forums.maslowcnc.com/t/list-of-sources-of-error/7523/33
+
+https://forums.maslowcnc.com/t/accurate-maslowcnc-manual-calibration-how-to/8458/2
+
+https://forums.maslowcnc.com/t/accuracy-issues/5855/13
