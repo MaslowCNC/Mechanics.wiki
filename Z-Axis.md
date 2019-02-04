@@ -15,6 +15,8 @@ Also some other person found a [semi-replacable one](https://forums.maslowcnc.co
 
 All in all, it better to wait for the shop.
 
+Here is a basic version for the motor in the form of a [Fusion 360 file](https://a360.co/2GljJa9)
+
 ---
 ### [Z motor bracket](https://a360.co/2UGIQbz)
 ---
