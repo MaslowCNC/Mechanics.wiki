@@ -10,7 +10,7 @@ The Following is a list of hardware parts and fasteners equivalent to those incl
 | 1.5mm Pully||3083T14|McMaster|6|
 | S-hooks||9381T23|McMaster|2|
 | Idler Sprocket||6663K11|McMaster|2|
-| Drive Sprocket|10T #25 roller chain with 8mm shaft|2737T2|McMaster|2|
+| Drive Sprocket|10T #25 roller chain with 8mm shaft|B07KXK83SD|Amazon.com|2|
 | Motor/Gearbox/Encoder|(291:1 reduction gearbox with worm gear to prevent back driving motor, 30kg/cm torque, 20 rpm, 12 volts)|ET-WGM58A-1260|Etonm|2|
 | Motor Mount|Search terms "WORM GEAR MOTOR MOUNTING BRACKET FOR GW31ZY OR GW370"||http://alexnld.com or [Amazon.com](https://www.amazon.com/Bringsmart-Mounting-Bracket-Fastener-Single-side/dp/B073NZ81M9/ref=sr_1_8?ie=UTF8&qid=1527872055&sr=8-8&keywords=gear+motor+bracket)|2|
 | 2.5"x3" U-Bolt||3201T35|McMaster|2|
