@@ -1,3 +1,10 @@
+⚠️⚠️⚠️
+> Due to the deprecation of Adobe Flash, MakerCAM no longer functions. Please refer to the list of GCode generation applications at [CAM (G code generation) programs
+](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs)
+
+⚠️⚠️⚠️
+
+
 Maslow (and almost all other CNC routers) use a file type called Gcode. A gcode file is a set of very simple instructions which tell the machine how to move as it cuts out your parts. There are a lot of programs out there which can generate gcode. You can find a list of free programs that our community is using [here](https://github.com/MaslowCNC/GroundControl/wiki/CAM-(G-code-generation)-programs).
 
 These instructions will show you how to generate gcode to cut out your sled using an online gcode generating program called MakerCAM.
