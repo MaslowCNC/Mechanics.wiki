@@ -1,1 +1,1 @@
-I cannot get my M2 to cut. I am using Easel. Nothing happens when I select export
+ 
